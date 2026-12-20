@@ -1,0 +1,34 @@
+// Point the app at local data instead of the dead API. Usage: node patch.mjs <siteDir>
+import fs from 'node:fs';
+import path from 'node:path';
+
+const SITE = process.argv[2];
+const f = path.join(SITE, 'bundle_42d1a298f2defda48b21.js');
+let s = fs.readFileSync(f, 'utf8');
+const swaps = [
+  // API base -> local data folder (relative, so it works in any subfolder)
+  ['t.apiBase="https://api.mihoyo.com/bh3-event-e20190831sword/api/"', 't.apiBase="data/"'],
+  // chapter list -> static JSON file
+  ['(0,a.get)("index",r({},s,{isPreview:n,isPublish:o}))', '(0,a.get)("index.json",{})'],
+  ['(0,a.get)("index",{isPreview:n,isPublish:o})', '(0,a.get)("index.json",{})'],
+  // achievements were saved on the server: no server now, just succeed
+  ['(0,a.post)(n,{achievement_key:e})', 'Promise.resolve({})'],
+];
+for (const [a, b] of swaps) {
+  const n = s.split(a).length - 1;
+  if (n === 0) continue; // already patched
+  if (n !== 1) throw new Error(`expected 1 match, got ${n}: ${a}`);
+  s = s.replace(a, b);
+}
+fs.writeFileSync(f, s);
+
+// share image in the page code -> local copy
+for (const name of fs.readdirSync(SITE).filter((x) => x.endsWith('.js'))) {
+  const p = path.join(SITE, name);
+  const t = fs.readFileSync(p, 'utf8');
+  const u = t.replace('https://uploadstatic.mihoyo.com/bh3/upload/event/201912/share_1576030133_4870.png',
+    'res/uploadstatic/bh3/upload/event/201912/share_1576030133_4870.png');
+  if (u !== t) fs.writeFileSync(p, u);
+}
+// (the vconsole <script> tag stays: the code removes it itself, and only loads it in debug mode)
+console.log('patched');
