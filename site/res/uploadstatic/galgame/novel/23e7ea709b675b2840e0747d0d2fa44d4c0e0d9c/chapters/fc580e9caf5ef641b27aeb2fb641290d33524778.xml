@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <data>
   <scripts>
-    <scene id="00" title="楔子" root="true">
+    <scene id="00" title="Tiết tử" root="true">
       <transition mode="fade" in="0" stop="0.5" out="3" color="#000000"/>
       <bg img="PureBlack"/>
       <delay t="2"/>
       <mono pageend="true">
         <p/>
-        <p>这是我有记忆以来的第一个春季。</p>
+        <p>Đó là mùa xuân đầu tiên kể từ khi ta có ký ức.</p>
       </mono>
       <event action="hide_ui"/>
       <bgm id="仙灵岛（水灵笛）"/>
@@ -16,7 +16,7 @@
       <event action="show_ui"/>
       <mono inline="true">
         <p/>
-        <p>那个春天的事情，我至今仍记得清清楚楚。</p>
+        <p>Những chuyện của mùa xuân năm ấy, đến nay ta vẫn nhớ rõ mồn một.</p>
       </mono>
       <event action="hide_ui"/>
       <bg img="太虚山1" duration="3"/>
@@ -25,18 +25,18 @@
       <mono inline="true">
         <p/>
         <p/>
-        <p>一场雨落在太虚山上，一连下了十天，</p>
+        <p>Một trận mưa đổ xuống núi Thái Hư, dai dẳng suốt mười ngày,</p>
       </mono>
-      <mono pageend="true">师父一反常态地没有出门，闭不见客。大师姊和二师姊在她的住处进进出出，不知忙些什么。</mono>
+      <mono pageend="true">sư phụ trái hẳn với thường lệ, không ra khỏi cửa, đóng cửa chẳng tiếp khách. Đại sư tỷ và nhị sư tỷ ra ra vào vào chỗ ở của người, chẳng biết bận rộn những gì.</mono>
       <mono inline="true">
         <p/>
         <p/>
-        <p>那是一场并不大却很绵长的雨，年幼的我一度以为，春雨就是这样一直下个不停，下遍整个春天——但是不出数日，雨就渐渐小了。</p>
+        <p>Đó là một trận mưa không lớn nhưng triền miên, ta khi ấy còn nhỏ, từng ngỡ rằng mưa xuân cứ thế rơi mãi không ngừng, rơi suốt cả mùa xuân —— nhưng chẳng được mấy hôm, mưa đã dần ngớt.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>雨歇之后，师父走出屋门，带大师姊下了山。</p>
+        <p>Mưa tạnh rồi, sư phụ bước ra khỏi phòng, dẫn đại sư tỷ xuống núi.</p>
       </mono>
       <event action="hide_ui"/>
       <motion chara="011" action="show" pos="400,0" img="马彦卿-标准-幼年-远景" duration="1"/>
@@ -44,20 +44,20 @@
       <motion chara="003" action="show" pos="left" img="朝雨-温柔-标准-远景" duration="1"/>
       <delay t="1"/>
       <event action="show_ui"/>
-      <dialog chara="000">「朝雨，走了。」</dialog>
-      <text>师父头也不回地掷下这句话。</text>
+      <dialog chara="000">「Triều Vũ, đi thôi.」</dialog>
+      <text>Sư phụ không ngoảnh đầu lại, buông ra một câu như vậy.</text>
       <event action="hide_ui"/>
       <motion chara="003" action="hide" duration="1.5"/>
       <delay t="1.5"/>
       <event action="show_ui"/>
       <mono inline="true">
         <p/>
-        <p>大师姊向我们挥挥手，跟着师父步下山阶。两个身影越来越远，越来越小，别了个弯后不见了。</p>
+        <p>Đại sư tỷ vẫy tay với chúng ta, theo sư phụ bước xuống bậc đá. Hai bóng người mỗi lúc một xa, mỗi lúc một nhỏ, rẽ qua một khúc quanh rồi khuất hẳn.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>我转过身，看着一同来送行的三、四师姊往房里回去，踌躇该不该跟上；身旁的六师兄拉着二师姊的衣角，好似和我一样犹豫。</p>
+        <p>Ta quay người lại, nhìn tam sư tỷ, tứ sư tỷ vừa cùng ra tiễn đang trở về phòng, lưỡng lự chẳng biết có nên theo sau; lục sư huynh bên cạnh níu vạt áo nhị sư tỷ, dường như cũng do dự giống ta.</p>
       </mono>
       <event action="hide_ui"/>
       <motion chara="004" action="hide"/>
@@ -67,126 +67,126 @@
       <motion chara="009" action="show" pos="right" img="秦素衣-标准-幼年-中景"/>
       <delay t="0.1"/>
       <event action="show_ui"/>
-      <dialog chara="009">「师父……要去……多久？」</dialog>
+      <dialog chara="009">「Sư phụ…… đi…… bao lâu?」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-环视-幼年-中景"/>
-      <text>我问二师姊。</text>
-      <text>被师父带回山时，我什么也不记得，连话都忘了怎么说。即使现在，我说话还是很慢。</text>
-      <dialog chara="004">「我可不晓得——少则三五天，多则两三月吧。」</dialog>
-      <text>二师姊苏湄回答。</text>
+      <text>Ta hỏi nhị sư tỷ.</text>
+      <text>Lúc được sư phụ mang về núi, ta chẳng nhớ gì cả, đến nói thế nào cũng quên mất. Ngay cả bây giờ, ta nói năng vẫn còn rất chậm.</text>
+      <dialog chara="004">「Ta đâu có biết —— ít thì ba năm hôm, nhiều thì vài ba tháng chăng.」</dialog>
+      <text>Nhị sư tỷ Tô My đáp.</text>
       <motion chara="004" action="img_trans" img="苏湄-凝视-幼年-中景"/>
       <mono pageend="true">
         <p/>
-        <p>师父和大师姊林朝雨不在时，太虚山就由二师姊管理。她才十三岁，就已深得师父信任。太虚座下七个弟子，就只她和大师姊获准与师父一同外出。</p>
+        <p>Khi sư phụ và đại sư tỷ Lâm Triều Vũ vắng mặt, núi Thái Hư do nhị sư tỷ cai quản. Nàng mới mười ba tuổi mà đã được sư phụ hết mực tin cậy. Trong bảy đệ tử dưới trướng Thái Hư, chỉ có nàng và đại sư tỷ được phép cùng sư phụ ra ngoài.</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>这样的师姊，面无表情地注视着远处的山林。</p>
+        <p>Một sư tỷ như thế, giờ đây đang lặng lẽ không chút biểu cảm, dõi mắt về phía rừng núi xa xa.</p>
         <p/>
-        <p>往她的视线望去，我什么也看不见。[em italic]但或许她是能见到什么的，[/em]我想：说不得她正望着师父与朝雨姊姊的身影，一步步远去。</p>
+        <p>Nhìn theo ánh mắt nàng, ta chẳng thấy gì cả. [em italic]Nhưng có lẽ nàng nhìn thấy được điều gì đó,[/em] ta nghĩ: không chừng nàng đang dõi theo bóng sư phụ và tỷ tỷ Triều Vũ, từng bước một xa dần.</p>
       </mono>
       <motion chara="004" action="img_trans" img="苏湄-标准-幼年-中景"/>
-      <dialog chara="004">「你想下山吗？」</dialog>
-      <text>冷不丁地，二师姊问。</text>
+      <dialog chara="004">「Muội muốn xuống núi không?」</dialog>
+      <text>Bất thình lình, nhị sư tỷ hỏi.</text>
       <motion chara="004" action="img_trans" img="苏湄-笑-幼年-中景"/>
-      <dialog chara="009">「咦……我……」</dialog>
-      <dialog chara="004">「……讶异什么。咱们六个活蹦乱跳的，总不能成年前一直闷在山里吧？如果你嫌这儿厌了，就跟我说，我带你出去走走。」</dialog>
+      <dialog chara="009">「Ơ…… muội……」</dialog>
+      <dialog chara="004">「…… Có gì mà ngạc nhiên. Sáu đứa chúng ta đứa nào cũng nhảy nhót tung tăng, chẳng lẽ cứ bí bách trong núi đến tận lúc trưởng thành sao? Nếu muội thấy chán chỗ này rồi thì cứ nói với ta, ta dẫn muội ra ngoài dạo một vòng.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-认真-幼年-中景"/>
-      <dialog chara="009">「可……师父……」</dialog>
-      <text>只有林朝雨和苏湄可以下山，这似是一条默认的规矩。</text>
-      <dialog chara="004">「喔，她应该知道吧。」</dialog>
+      <dialog chara="009">「Nhưng…… sư phụ……」</dialog>
+      <text>Chỉ có Lâm Triều Vũ và Tô My mới được xuống núi, đó dường như là một quy củ ngầm.</text>
+      <dialog chara="004">「Ồ, chắc người cũng biết thôi.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-环视-幼年-中景"/>
       <dialog chara="004">
-        <p>「不过，师父是不会理会的；孩子们大了，早晚要出去见识见识。但外面的世界可险恶得多呵，盖世武功怎奈何人心歹毒？</p>
-        <p>要么让师妹们溜出去惹祸，要么由我领着看着——想来师父也会选后者罢。」</p>
+        <p>「Có điều, sư phụ sẽ không để tâm đâu; bọn trẻ lớn rồi, sớm muộn gì cũng phải ra ngoài mở mang tầm mắt. Nhưng thế giới bên ngoài hiểm ác hơn nhiều đấy, võ công cái thế làm sao địch nổi lòng người độc ác?</p>
+        <p>Hoặc để mấy sư muội lén chuồn ra ngoài gây họa, hoặc để ta dẫn đi trông chừng —— nghĩ hẳn sư phụ cũng sẽ chọn vế sau thôi.」</p>
       </dialog>
       <mono inline="true">
         <p/>
-        <p>听起来，二师姊的说话轻描淡写，胸有成竹。</p>
+        <p>Nghe thì thấy lời nhị sư tỷ nói thật nhẹ nhàng, như đã liệu trước mọi bề.</p>
       </mono>
-      <mono inline="true">一件有违常理的事情，在她说来竟是那么顺理成章，连我也不由得有些信服。</mono>
-      <mono pageend="true">下山……啊，我来到太虚山已三个月了，这儿的一砖一瓦，一草一木，都不再新鲜，渐渐变得乏善无趣了起来。拜师之前的事情，我全都不记得了，这座太虚山就是我所知的整个世界，在那以外……</mono>
+      <mono inline="true">Một việc trái với lẽ thường, qua miệng nàng lại hóa ra thuận lý thành chương đến thế, ngay cả ta cũng bất giác có phần tin phục.</mono>
+      <mono pageend="true">Xuống núi…… à, ta đến núi Thái Hư đã ba tháng, từng viên gạch mảnh ngói, từng ngọn cỏ gốc cây nơi đây đều chẳng còn mới mẻ, dần trở nên tẻ nhạt vô vị. Những chuyện trước khi bái sư, ta đều không nhớ nữa, ngọn núi Thái Hư này chính là cả thế giới mà ta biết, còn bên ngoài nó……</mono>
       <motion chara="004" action="hide"/>
       <motion chara="009" action="hide"/>
       <bgm looptimes="0"/>
       <mono inline="true">
         <p/>
         <p/>
-        <p>……在那以外……</p>
+        <p>…… còn bên ngoài nó……</p>
       </mono>
       <mono inline="true">
         <p/>
         <p/>
-        <p>……可险恶得多呵……</p>
+        <p>…… hiểm ác hơn nhiều đấy……</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>二师姊随口的一句话流入脑海，忽然，我想起了海边。</p>
+        <p>Câu nói buột miệng của nhị sư tỷ trôi vào tâm trí, bỗng nhiên, ta nhớ đến bờ biển.</p>
       </mono>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <cg img="CG_回忆篇_秦素衣"/>
       <mono inline="true">
         <p/>
-        <p>唰——</p>
+        <p>Ào ——</p>
         <p/>
-        <p>呀——哑哑——</p>
+        <p>Quác —— quác quác ——</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>那时候，师父在做什么呢？</p>
+        <p>Khi ấy, sư phụ đang làm gì nhỉ?</p>
       </mono>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <bg img="PureBlack"/>
       <cg/>
-      <text>我的身体颤抖起来，这奇怪的战栗毫无来由，全然无法抑止。我低下头，抱住自己的臂膀……</text>
-      <dialog chara="099">「喂——」</dialog>
-      <text>（师父不会做没意义的事，所以不要记起来，不要记起来。）</text>
-      <dialog chara="099">「喂！」</dialog>
+      <text>Thân thể ta bắt đầu run rẩy, cơn run lạ lùng này chẳng biết từ đâu tới, hoàn toàn không sao kìm nén. Ta cúi đầu, ôm chặt lấy hai cánh tay mình……</text>
+      <dialog chara="099">「Này ——」</dialog>
+      <text>(Sư phụ không làm việc vô nghĩa, cho nên đừng nhớ lại, đừng nhớ lại.)</text>
+      <dialog chara="099">「Này!」</dialog>
       <transition mode="dissolve" in="1" stop="0.5" out="1" color="#FFFFFF"/>
       <bg img="太虚山1"/>
       <motion chara="004" action="show" pos="center" img="苏湄-哀伤-幼年-近景"/>
-      <text>二师姊的叫嚷声让我惊醒。苏湄蹲在我面前，紧张地瞪着我。</text>
+      <text>Tiếng gọi lớn của nhị sư tỷ làm ta bừng tỉnh. Tô My ngồi xổm trước mặt ta, căng thẳng trừng mắt nhìn ta.</text>
       <bgm id="月下昆仑（慢灵）"/>
-      <dialog chara="004">「你还好吗？」</dialog>
-      <dialog chara="009">「没事……」</dialog>
+      <dialog chara="004">「Muội không sao chứ?」</dialog>
+      <dialog chara="009">「Không sao……」</dialog>
       <motion chara="004" action="hide"/>
       <motion chara="004" action="show" pos="left" img="苏湄-凝视-幼年-中景"/>
       <motion chara="009" action="show" pos="right" img="秦素衣-笑-幼年-中景"/>
-      <text>我摇摇头。苏湄呼了口气，显是放松了下来。</text>
+      <text>Ta lắc đầu. Tô My thở hắt ra, rõ ràng đã nhẹ nhõm.</text>
       <motion chara="004" action="img_trans" img="苏湄-宿命-幼年-中景"/>
-      <dialog chara="004">「对不住，我不该……唉，其实是太早了。你才刚刚入门，连山上也没待习惯呢。」</dialog>
-      <dialog chara="009">「不会，师姊……谢谢。」</dialog>
+      <dialog chara="004">「Xin lỗi, ta không nên…… haiz, thật ra là còn quá sớm. Muội vừa mới nhập môn, đến ở trên núi còn chưa quen nữa mà.」</dialog>
+      <dialog chara="009">「Không đâu, sư tỷ…… cảm ơn.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-哀伤-幼年-中景"/>
       <motion chara="009" action="img_trans" img="秦素衣-标准-幼年-中景"/>
-      <dialog chara="004">「你害怕吗？」</dialog>
-      <text>二师姊问，</text>
-      <dialog chara="004">「你害怕外面的世界吗？」</dialog>
-      <text>不怕。我想说。但，我却点了点头。</text>
+      <dialog chara="004">「Muội sợ à?」</dialog>
+      <text>Nhị sư tỷ hỏi,</text>
+      <dialog chara="004">「Muội sợ thế giới bên ngoài sao?」</dialog>
+      <text>Không sợ. Ta muốn nói vậy. Thế nhưng, ta lại gật đầu.</text>
       <motion chara="004" action="img_trans" img="苏湄-凝视-幼年-中景"/>
-      <dialog chara="004">「这样啊。」</dialog>
-      <text>苏湄思忖道，</text>
+      <dialog chara="004">「Ra vậy.」</dialog>
+      <text>Tô My trầm ngâm,</text>
       <motion chara="004" action="img_trans" img="苏湄-笑-幼年-中景"/>
-      <dialog chara="004" inline="true">「那，你就跟在师父身边好了。</dialog>
-      <dialog chara="004">我会去跟师父说……如果你想离山，我就请师父带着你。」</dialog>
+      <dialog chara="004" inline="true">「Thế thì, muội cứ ở bên cạnh sư phụ là được.</dialog>
+      <dialog chara="004">Ta sẽ đi nói với sư phụ…… nếu muội muốn rời núi, ta sẽ xin sư phụ dẫn muội theo.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-环视-幼年-中景"/>
-      <dialog chara="009">「不…不想！」</dialog>
-      <text>我连忙摇手。怎能让这种小事叨扰师父？而我极力拒绝的模样，在二师姊看来却是另一番光景。</text>
+      <dialog chara="009">「Không… không muốn!」</dialog>
+      <text>Ta vội xua tay. Sao có thể đem chuyện vặt vãnh thế này đi làm phiền sư phụ? Nhưng dáng vẻ ra sức từ chối của ta, trong mắt nhị sư tỷ lại mang một ý nghĩa khác.</text>
       <motion chara="004" action="img_trans" img="苏湄-宿命-幼年-中景"/>
-      <dialog chara="004">「是吗？那也依你。可是素衣，你不能永远留在这座山上……那不是你我的价值。」</dialog>
-      <dialog chara="004">「或早或晚，你会明白这一点：人要是没了价值，就什么也得不到。你与我，我们只有出了这太虚山……」</dialog>
-      <text>她的声音渐渐低了下去。</text>
-      <dialog chara="004">「……只有出了这太虚山。」</dialog>
-      <text inline="true">啾——我听见奇怪的声音，原来是师姊吹了声口哨。</text>
+      <dialog chara="004">「Vậy sao? Thế thì cũng tùy muội. Nhưng Tố Y à, muội không thể ở mãi trên ngọn núi này được…… đó không phải là giá trị của muội và ta.」</dialog>
+      <dialog chara="004">「Sớm hay muộn, muội cũng sẽ hiểu điều này: con người nếu không có giá trị, thì sẽ chẳng có được gì cả. Muội và ta, chúng ta chỉ có ra khỏi núi Thái Hư này……」</dialog>
+      <text>Giọng nàng dần dần nhỏ lại.</text>
+      <dialog chara="004">「…… chỉ có ra khỏi núi Thái Hư này.」</dialog>
+      <text inline="true">Víu —— ta nghe thấy một âm thanh lạ, hóa ra là sư tỷ vừa huýt sáo một tiếng.</text>
       <text>
         <p/>
-        <p>她看着我，像是有什么话要说却阻住，迟疑了一下才开口：</p>
+        <p>Nàng nhìn ta, như có điều muốn nói mà lại ngừng, ngập ngừng một thoáng mới mở lời:</p>
       </text>
-      <dialog chara="004" inline="true">「……外面的世界很可怖。既残酷又危险，绝非此间这般乐土；</dialog>
-      <dialog chara="004">但它却也很美妙。」</dialog>
+      <dialog chara="004" inline="true">「…… Thế giới bên ngoài rất đáng sợ. Vừa tàn khốc vừa hiểm nguy, tuyệt chẳng phải chốn yên vui như nơi đây;</dialog>
+      <dialog chara="004">nhưng nó cũng rất tuyệt diệu.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-认真-幼年-中景"/>
-      <dialog chara="004">「别怕，素衣，只要待在师父身边，所有可怖、残酷和危险都会离你远去。」</dialog>
-      <dialog chara="004">「只要待在师父身边，你就什么都不用怕。」</dialog>
+      <dialog chara="004">「Đừng sợ, Tố Y, chỉ cần ở bên cạnh sư phụ, mọi đáng sợ, tàn khốc và hiểm nguy đều sẽ tránh xa muội.」</dialog>
+      <dialog chara="004">「Chỉ cần ở bên cạnh sư phụ, muội sẽ chẳng phải sợ gì cả.」</dialog>
       <bgm looptimes="0"/>
       <event action="hide_ui"/>
       <motion chara="004" action="hide"/>
@@ -200,7 +200,7 @@
         <p/>
         <p/>
         <p/>
-        <p>只要待在师父身边……</p>
+        <p>Chỉ cần ở bên cạnh sư phụ……</p>
       </mono>
       <event action="hide_ui"/>
       <bg img="BGPureWhite00" duration="3"/>
@@ -211,72 +211,72 @@
       <bgm id="国势倾危（燃）"/>
       <mono inline="true">
         <p/>
-        <p>此时夜过四更，周围却并不清静。</p>
+        <p>Lúc này đêm đã quá canh tư, nhưng xung quanh chẳng hề yên tĩnh.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>身后，熊熊的大火仍在燃烧，冲天火光令太虚山亮如白昼；远处的山林里响起稀疏的人声，想来因着这场大火，附近村镇里的百姓都赶来了吧？还有那些寻仙之人，他们总在山脚徘徊，这时候，脚程快的人兴许已在附近……</p>
-      </mono>
-      <mono pageend="true">
-        <p/>
-        <p/>
-        <p/>
-        <p/>
-        <p>[em italic]（这就是外面的世界，多么可怕啊。）[/em]</p>
-      </mono>
-      <mono inline="true">
-        <p/>
-        <p>若在往常，喧闹的人群只会令我安心；但此刻，我谁也不想见，谁也害怕见到。我不能让任何人看见我，不能让任何人知道——</p>
-      </mono>
-      <mono inline="true">
-        <p/>
-        <p/>
-        <p>不能让任何人发现我，「染香剑」的发面被火烬薰得焦黑。</p>
-      </mono>
-      <mono inline="true">
-        <p/>
-        <p/>
-        <p>不能让任何人发现我，「秦素衣」的双手满是干涸血迹。</p>
-      </mono>
-      <mono pageend="true">
-        <p/>
-        <p/>
-        <p>不能让任何人发现我，「太虚第七徒」怀抱一具尸体。</p>
+        <p>Sau lưng ta, ngọn lửa lớn vẫn đang hừng hực cháy, ánh lửa ngút trời khiến núi Thái Hư sáng rực như ban ngày; trong rừng núi xa xa vang lên lác đác tiếng người, hẳn là vì trận hỏa hoạn này mà bá tánh các thôn trấn lân cận đều đã đổ xô tới? Còn cả những kẻ tầm tiên, bọn họ lúc nào cũng quanh quẩn dưới chân núi, giờ này, kẻ nào chân nhanh có lẽ đã ở gần đây rồi……</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p/>
         <p/>
         <p/>
-        <p>——仙人的尸体。</p>
+        <p>[em italic](Đây chính là thế giới bên ngoài, đáng sợ biết bao.)[/em]</p>
       </mono>
-      <text>[em italic]（如果有人看见我，如果二师姊知道了……我会怎样？）[/em]</text>
-      <text>喧喧人声靠近。火光在远处的林中摇曳，有如流萤夜照。</text>
-      <text>——我很害怕。</text>
       <mono inline="true">
         <p/>
-        <p>我心乱如麻。</p>
+        <p>Nếu là ngày thường, đám đông ồn ã chỉ khiến ta thấy yên lòng; nhưng giờ phút này, ta chẳng muốn gặp ai, cũng sợ gặp phải bất kỳ ai. Ta không thể để bất cứ ai nhìn thấy ta, không thể để bất cứ ai biết được ——</p>
       </mono>
-      <mono inline="true">师父死去时，我仿佛听见剑心破碎的声音——震惊、悔恨与痛苦将我凝练多年的止水心击碎，但慌乱的我并没意识到……</mono>
-      <mono pageend="true">直到此刻，我才恍惚明白：它是彻彻底底地粉碎了，再也凝不回来。</mono>
+      <mono inline="true">
+        <p/>
+        <p/>
+        <p>không thể để bất cứ ai phát hiện, mái tóc của 「Nhiễm Hương Kiếm」 đã bị tro lửa hun cháy sém.</p>
+      </mono>
+      <mono inline="true">
+        <p/>
+        <p/>
+        <p>Không thể để bất cứ ai phát hiện, đôi tay của 「Tần Tố Y」 đầy những vết máu đã khô.</p>
+      </mono>
+      <mono pageend="true">
+        <p/>
+        <p/>
+        <p>Không thể để bất cứ ai phát hiện, 「đệ tử thứ bảy của Thái Hư」 đang ôm trong lòng một thi thể.</p>
+      </mono>
+      <mono pageend="true">
+        <p/>
+        <p/>
+        <p/>
+        <p/>
+        <p>—— thi thể của tiên nhân.</p>
+      </mono>
+      <text>[em italic](Nếu có người nhìn thấy ta, nếu nhị sư tỷ biết được…… ta sẽ ra sao?)[/em]</text>
+      <text>Tiếng người huyên náo đến gần. Ánh lửa chập chờn trong rừng xa, tựa đom đóm soi đêm.</text>
+      <text>—— Ta sợ lắm.</text>
+      <mono inline="true">
+        <p/>
+        <p>Lòng ta rối như tơ vò.</p>
+      </mono>
+      <mono inline="true">Lúc sư phụ chết, ta dường như nghe thấy tiếng kiếm tâm vỡ nát —— kinh hãi, hối hận và đau đớn đã đập tan tâm Chỉ Thủy mà ta dày công tôi luyện bao năm, nhưng trong cơn hoảng loạn ta lại chẳng hề nhận ra……</mono>
+      <mono pageend="true">Mãi đến giờ phút này, ta mới mơ hồ hiểu được: nó đã tan nát hoàn toàn, không bao giờ ngưng tụ lại được nữa.</mono>
       <transition mode="clock" in="0.3" stop="0.3" out="0.3" color="#000000"/>
       <delay t="0.3"/>
       <se id="01-34男沙地重摔"/>
       <motion chara="-4" action="shake" duration="0.3" range="300" direction="default"/>
       <mono inline="true">
         <p/>
-        <p>脚下一个趔趄，我摔倒在地，怀中之人脱离掌握，滚落一旁。</p>
+        <p>Dưới chân lảo đảo, ta ngã nhào xuống đất, người trong lòng tuột khỏi tay, lăn sang một bên.</p>
       </mono>
       <mono inline="true">
         <p/>
         <p/>
-        <p>地面是松软的泥土和散发嫩香的青草，我没有感到痛楚。</p>
+        <p>Mặt đất là lớp bùn đất xốp mềm cùng cỏ xanh tỏa hương non dịu, ta không cảm thấy đau.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>我伸手抓住师父的遗蜕，手指握住一截冰冷的，已无气息的人肉——那是师父的手腕，噢，天下无敌的真仙赤鸢……</p>
+        <p>Ta vươn tay nắm lấy di thể của sư phụ, ngón tay siết lấy một khúc thịt người lạnh băng, đã không còn hơi thở —— đó là cổ tay của sư phụ, ôi, chân tiên Xích Diên thiên hạ vô địch……</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -285,32 +285,32 @@
         <p/>
         <p/>
         <p/>
-        <p>                     师父已死。</p>
+        <p>                     Sư phụ đã chết.</p>
       </mono>
       <text>……</text>
       <mono inline="true">
         <p/>
         <p/>
-        <p>有什么落在我的头上、肩上，仿佛雨水，其实只是灰烬。</p>
+        <p>Có thứ gì đó rơi xuống đầu, xuống vai ta, tựa như nước mưa, thật ra chỉ là tro tàn.</p>
       </mono>
-      <mono inline="true">我抱起师父，小心地走下山。</mono>
-      <mono inline="true">我心想：师父已经死了，但她是仙人，仙人不死不灭。我这么想，是因为我内心惧怕。我惧怕师姊，惧怕外人，惧怕罪孽，惧怕来生，惧怕未来，惧怕眼下……</mono>
-      <mono pageend="true">我惧怕的事情有那么多，就像飘散在天空的燃灰，就像山林路上晃动的夜光，密密麻麻，从四面八方向我落下。</mono>
+      <mono inline="true">Ta bế sư phụ lên, cẩn thận bước xuống núi.</mono>
+      <mono inline="true">Ta thầm nghĩ: sư phụ đã chết rồi, nhưng người là tiên nhân, tiên nhân bất tử bất diệt. Ta nghĩ như thế, là vì trong lòng ta sợ hãi. Ta sợ sư tỷ, sợ người ngoài, sợ tội nghiệt, sợ kiếp sau, sợ tương lai, sợ cả hiện tại……</mono>
+      <mono pageend="true">Những điều ta sợ hãi nhiều đến thế, như tro tàn bay lả tả trên trời, như ánh đèn đêm lay động trên đường núi, dày đặc chi chít, từ bốn phương tám hướng rơi xuống người ta.</mono>
       <mono inline="true">
         <p/>
         <p/>
-        <p>但是只要待在师父身边……</p>
+        <p>Nhưng chỉ cần ở bên cạnh sư phụ……</p>
       </mono>
       <mono inline="true">
         <p/>
         <p/>
-        <p>只要待在师父身边……</p>
+        <p>Chỉ cần ở bên cạnh sư phụ……</p>
       </mono>
-      <text>我抱着师父，继续走着，小心翼翼，小心翼翼，避开所有人。</text>
+      <text>Ta ôm sư phụ, tiếp tục bước đi, cẩn thận từng chút, cẩn thận từng chút, tránh khỏi tất cả mọi người.</text>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>只要待在师父身边，我就什么都不用怕。</p>
+        <p>Chỉ cần ở bên cạnh sư phụ, ta sẽ chẳng phải sợ gì cả.</p>
       </mono>
       <transition mode="fade" in="2" stop="0.5" out="0" color="#000000"/>
       <bgm looptimes="0"/>

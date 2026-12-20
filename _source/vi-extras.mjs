@@ -4,7 +4,7 @@ import fs from 'node:fs';
 
 // ---------- speaker names (name plates). Chinese -> Vietnamese
 export const NAMES = {
-  '赤鸢': 'Xích Diên', '罗刹人': 'Người La Sát', '李素裳': 'Lý Tố Thường', '林朝雨': 'Lâm Triều Vũ',
+  '赤鸢': 'Xích Diên', '罗刹人': 'La Sát', '李素裳': 'Lý Tố Thường', '林朝雨': 'Lâm Triều Vũ',
   '苏湄': 'Tô My', '江婉兮': 'Giang Uyển Hề', '江婉如': 'Giang Uyển Như', '凌霜': 'Lăng Sương',
   '马非马': 'Mã Phi Mã', '秦素衣': 'Tần Tố Y', '李绅': 'Lý Thân', '马彦卿': 'Mã Ngạn Khanh',
   '枕玉': 'Chẩm Ngọc', '柳君衍': 'Liễu Quân Diễn', '阎世罗': 'Diêm Thế La', '老鹰': 'Lão Ưng',
@@ -26,16 +26,16 @@ const MA_COMMON = [
   '{WEAPON}',
 ].join('\n\n');
 
-const LA_SAT_COFFIN = '▣ ？？ ▣ : 「Quan tài khổng lồ」\nHiện vẫn chưa biết trong quan tài chứa gì, chỉ biết người La Sát cực kỳ coi trọng nó.';
+const LA_SAT_COFFIN = '▣ ？？ ▣ : 「Quan tài khổng lồ」\nHiện vẫn chưa biết trong quan tài chứa gì, chỉ biết La Sát cực kỳ coi trọng nó.';
 
 export const ARCHIVE = {
-  1: { name: 'Xích Diên', desc: `Nữ tử bí ẩn hồi sinh trong một gian thạch thất, sở hữu năng lực hồi phục kỳ lạ.
+  1: { name: 'Xích Diên', desc: `Cô gái bí ẩn hồi sinh trong một gian thạch thất, sở hữu năng lực hồi phục kỳ lạ.
 
 Đầu bị trọng thương khiến nàng mất đi ký ức, tứ chi cũng bị thương nặng ở nhiều mức độ; dù trải qua thời gian hồi phục dài đằng đẵng, thương thế trên thân thể đã lành hẳn, nhưng ký ức vẫn là một mớ hỗn độn.
 
-Nữ tử nhớ mình mang tên “Xích Diên”. Nàng đến từ một quá khứ rất, rất xa xưa, gánh trên vai sứ mệnh giám hộ sự trưởng thành của nhân loại. Nay thời thế đổi thay, chiến hữu và đồng đội năm xưa đều đã khuất bóng, chỉ có dấu ấn sứ mệnh khắc trong linh hồn là ngày càng rõ nét.
+Cô gái nhớ mình mang tên “Xích Diên”. Nàng đến từ một quá khứ rất, rất xa xưa, gánh trên vai sứ mệnh giám hộ sự trưởng thành của nhân loại. Nay thời thế đổi thay, chiến hữu và đồng đội năm xưa đều đã khuất bóng, chỉ có dấu ấn sứ mệnh khắc trong linh hồn là ngày càng rõ nét.
 
-Nữ tử nhớ mình đã bị phản bội: trong những mảnh vụn ký ức, bảy người cùng bảy thanh kiếm đã hợp mưu giết chết nàng. Đó là một trận chiến cực kỳ ngắn ngủi, chỉ trong chớp mắt đã diễn ra những đợt công thủ kịch liệt đặt cược cả tính mạng. Năng lực hồi phục siêu phàm giúp nàng chiếm thượng phong, nhưng một luồng kiếm khí bỗng nhiên bay tới. Nó phá hủy tất cả, hủy diệt tất cả……
+Cô gái nhớ mình đã bị phản bội: trong những mảnh vụn ký ức, bảy người cùng bảy thanh kiếm đã hợp mưu giết chết nàng. Đó là một trận chiến cực kỳ ngắn ngủi, chỉ trong chớp mắt đã diễn ra những đợt công thủ kịch liệt đặt cược cả tính mạng. Năng lực hồi phục siêu phàm giúp nàng chiếm thượng phong, nhưng một luồng kiếm khí bỗng nhiên bay tới. Nó phá hủy tất cả, hủy diệt tất cả……
 
 …………
 
@@ -62,9 +62,9 @@ Kiếm dài hai thước một tấc, thân kiếm màu vàng kim, hai bên đ�
 Chất liệu không rõ, chẳng phải tinh thiết cũng chẳng phải hàn cương, nhưng nhẹ như không, thổi lông đứt tóc, xét về độ sắc bén và cứng rắn thì hoàn toàn xứng với danh kiếm.
 Tương truyền nó có thể cảm ứng kiếm ý của người dùng, biến đổi hình dạng, đạt được dị năng không thể tưởng tượng.` },
 
-  3: { name: 'Người La Sát', desc: `Người phương Tây mang theo một cỗ quan tài khổng lồ, thân phận lẫn mục đích đều là bí ẩn.
+  3: { name: 'La Sát', desc: `Người phương Tây mang theo một cỗ quan tài khổng lồ, thân phận lẫn mục đích đều là bí ẩn.
 
-Vì dung mạo quá giống người các nước cực Bắc, bị bang chủ Kim Sa bang “Lão Ưng” khinh miệt gọi là “người La Sát”.
+Vì dung mạo quá giống người các nước cực Bắc, bị bang chủ Kim Sa bang “Lão Ưng” khinh miệt gọi là “La Sát”.
 
 ${LA_SAT_COFFIN}` },
 
@@ -160,7 +160,7 @@ Năm mười ba tuổi, Lý Thân vì một vụ bê bối khiến cha là Lý C
 Năm mười tám tuổi, Lý Thân trở về Xuyên Trung, nhanh chóng nổi danh giang hồ. Hắn tướng mạo anh tuấn, phong thái tiêu sái, tiêu tiền hào phóng, giao du rộng rãi, là thiếu hiệp mà ai cũng muốn kết giao. Giang hồ xếp hắn cùng “Yến công tử” Triệu Quân, “Tương công tử” Hoa Tạ, gọi chung là “Tam công tử”.
 Bạn bè vừa mang lại danh tiếng cho Lý Thân, vừa gây cho hắn phiền phức: một người bạn thân hắn cho ở nhờ trong phủ bị tố cáo cưỡng hiếp phụ nữ, buôn bán người, vụ án lớn này suýt nữa liên lụy Lý gia. Lý Chấn Mi quất trưởng tử mười roi, lại đuổi hắn ra khỏi nhà lần nữa, cấm bước chân vào cổng Lý gia. Lão đương chủ không muốn vạch áo cho người xem lưng, nên trên giang hồ ít ai biết chuyện này.
 
-Lý Thân dọn khỏi Lý trạch, hành xử có phần thu liễm, hình tượng thiếu niên hào hiệp dần in sâu vào lòng người, chuyện tình cảm của “Tam công tử” trở thành đề tài bàn tán sôi nổi chốn phố phường, nào ngờ Lý Thân đột nhiên tuyên bố thành thân với một nữ tử bí ẩn, lại đổi tên chỗ ở thành Ức Kiếm sơn trang, rút lui khỏi giang hồ, khiến võ lâm xôn xao. Hai năm sau, con gái Lý Thân chào đời, chính là Lý Tố Thường.
+Lý Thân dọn khỏi Lý trạch, hành xử có phần thu liễm, hình tượng thiếu niên hào hiệp dần in sâu vào lòng người, chuyện tình cảm của “Tam công tử” trở thành đề tài bàn tán sôi nổi chốn phố phường, nào ngờ Lý Thân đột nhiên tuyên bố thành thân với một cô gái bí ẩn, lại đổi tên chỗ ở thành Ức Kiếm sơn trang, rút lui khỏi giang hồ, khiến võ lâm xôn xao. Hai năm sau, con gái Lý Thân chào đời, chính là Lý Tố Thường.
 
 Tại tiệc mừng trăm ngày của bé Tố Thường, Lý Chấn Mi đích thân đến thăm con dâu và cháu gái, cha con xóa bỏ hiềm khích. Lý Thân cũng nhân cơ hội này công khai thân phận của vợ: nàng chính là đệ tử thứ bảy của Xích Diên chân nhân, “Nhiễm Hương Kiếm” Tần Tố Y. Bách tính Thần Châu kính ngưỡng tiên nhân, đối với đệ tử của người cũng hết mực tôn sùng, Ức Kiếm sơn trang vì thế danh tiếng vang dội.
 
@@ -201,7 +201,7 @@ Nổi tiếng cương mãnh, nội ngoại công pháp đều có chỗ phi phà
 
   18: { name: 'Tiên nhân', desc: `Còn gọi là “Xích Diên chân nhân”, trường sinh bất lão, dung nhan tiên tử mãi không phai. Bách tính coi người là thần hộ mệnh của Thần Châu; còn trên giang hồ, người là đệ nhất võ lâm được công nhận suốt nghìn trăm năm.
 
-Lai lịch của tiên nhân có nhiều thuyết khác nhau, thần thoại truyền thuyết về người càng nhiều không kể xiết. Sử chép “Tóc đỏ mắt đỏ, cưỡi lửa ngự phượng, thoắt cái cuốn gió, bay vút trời mây”; trong truyện dân gian, người lại thường được miêu tả là nữ tử xinh đẹp tóc xám mắt xanh, hóa thành phàm nhân đi lại nhân gian. Đến nay, người ta đã không còn phân biệt được chuyện nào là lịch sử có thật, chuyện nào là lời đồn đầu đường xó chợ. Còn bản thân Xích Diên thì im lặng không nói, thờ ơ với tất cả.
+Lai lịch của tiên nhân có nhiều thuyết khác nhau, thần thoại truyền thuyết về người càng nhiều không kể xiết. Sử chép “Tóc đỏ mắt đỏ, cưỡi lửa ngự phượng, thoắt cái cuốn gió, bay vút trời mây”; trong truyện dân gian, người lại thường được miêu tả là cô gái xinh đẹp tóc xám mắt xanh, hóa thành phàm nhân đi lại nhân gian. Đến nay, người ta đã không còn phân biệt được chuyện nào là lịch sử có thật, chuyện nào là lời đồn đầu đường xó chợ. Còn bản thân Xích Diên thì im lặng không nói, thờ ơ với tất cả.
 
 Tiên nhân Xích Diên hành sự tùy tâm sở dục, không theo lẽ thường. Người thường vân du tứ hải, trảm yêu trừ ma, có khi làm ngơ trước biến động của Thần Châu, có khi lại tích cực nhúng tay vào. Ngoài bảy đồ đệ thân thiết nhất, chẳng ai hiểu Xích Diên nhìn nhận phép tắc và giới hạn của sự vật ra sao.
 
@@ -218,7 +218,7 @@ Tuyệt học của Xích Diên chân nhân núi Thái Hư, gồm năm uẩn Tâ
 Tên gốc của môn võ học này trúc trắc khó đọc, cực kỳ kỳ quái. Xích Diên nhờ sự giúp đỡ của cố nhân, dùng văn hóa truyền thống Thần Châu chỉnh lý và viết lại, khiến nó phù hợp hơn với bối cảnh bản địa.
 ` },
 
-  19: { name: 'Người La Sát', desc: `Người phương Tây mang theo một cỗ quan tài khổng lồ, đến Thần Châu tìm tiên, có thể thi triển pháp thuật thần kỳ.
+  19: { name: 'La Sát', desc: `Người phương Tây mang theo một cỗ quan tài khổng lồ, đến Thần Châu tìm tiên, có thể thi triển pháp thuật thần kỳ.
 
 Trên đường đến Trung Nguyên bị Kim Sa bang cướp bóc, không hề chống cự mà trở thành tù binh; sau khi gặp Lý Tố Thường, cùng nàng trốn khỏi hắc lao.
 Dùng pháp khí trong nháy mắt đoạt đi nội lực của bang chủ Kim Sa bang “Lão Ưng”, khiến hắn thảm bại dưới tay Lý Tố Thường.
@@ -226,18 +226,18 @@ Dùng pháp khí trong nháy mắt đoạt đi nội lực của bang chủ Kim 
 ${LA_SAT_COFFIN.replace('『', '「').replace('』', '」')}
 
 ▣ Pháp khí ▣ : 「Lời thề của Judas」
-Vật trang sức hình chữ thập bằng vàng trong tay người La Sát, có buộc dây xích.
+Vật trang sức hình chữ thập bằng vàng trong tay La Sát, có buộc dây xích.
 Sở hữu sức mạnh kỳ diệu phong tỏa chân khí.
 
 ▣ Pháp khí ▣ : 「Hắc Uyên Bạch Hoa」
-Món đồ kỳ quái người La Sát dùng để chữa thương cho Tố Thường.
+Món đồ kỳ quái La Sát dùng để chữa thương cho Tố Thường.
 Theo lời hắn: “Chỉ cần chưa chết, vết thương nào cũng chữa được”.
 
 ▣ Pháp khí ▣ : 「Hư Không Vạn Tàng」
-Pháp khí bí ẩn ẩn giấu trong đầu người La Sát, đến cả Thiên Mệnh phái cũng không biết đến sự tồn tại của nó.
+Pháp khí bí ẩn ẩn giấu trong đầu La Sát, đến cả Thiên Mệnh phái cũng không biết đến sự tồn tại của nó.
 Có năng lực mô phỏng, hóa hình những sự vật đã “hiểu rõ”.` },
 
-  20: { name: 'Người La Sát', desc: `Người phương Tây mang theo một cỗ quan tài khổng lồ, thân phận lẫn mục đích đều là bí ẩn, có thể thi triển tiên thuật/yêu pháp thần kỳ.
+  20: { name: 'La Sát', desc: `Người phương Tây mang theo một cỗ quan tài khổng lồ, thân phận lẫn mục đích đều là bí ẩn, có thể thi triển tiên thuật/yêu pháp thần kỳ.
 
 Trên đường đến Trung Nguyên bị Kim Sa bang cướp bóc, không hề chống cự mà trở thành tù binh; sau khi gặp Lý Tố Thường, cùng nàng trốn khỏi hắc lao.
 Dùng pháp thuật trong nháy mắt đoạt đi nội lực của bang chủ Kim Sa bang “Lão Ưng”, khiến hắn thảm bại dưới tay Lý Tố Thường.
@@ -245,14 +245,14 @@ Dùng pháp thuật trong nháy mắt đoạt đi nội lực của bang chủ K
 ${LA_SAT_COFFIN.replace('『', '「').replace('』', '」')}
 
 ▣ ？？ ▣ : 「Thập tự vàng」
-Vật trang sức hình chữ thập bằng vàng trong tay người La Sát, có buộc dây xích.
+Vật trang sức hình chữ thập bằng vàng trong tay La Sát, có buộc dây xích.
 Dường như có năng lực kỳ diệu phong tỏa chân khí.
 
 ▣ ？？ ▣ : 「Chiếc ô trắng dài」
-Món đồ kỳ quái người La Sát dùng để chữa thương cho Tố Thường.
+Món đồ kỳ quái La Sát dùng để chữa thương cho Tố Thường.
 Theo lời hắn: “Chỉ cần chưa chết, vết thương nào cũng chữa được”.` },
 
-  17: { name: 'Kallen', desc: `Nữ tử phương Tây xuất hiện trong giấc mơ của người La Sát khi hắn hôn mê.
+  17: { name: 'Kallen', desc: `Cô gái phương Tây xuất hiện trong giấc mơ của La Sát khi hắn hôn mê.
 
 Tên thật là Kallen Kaslana, thành viên đội Valkyrie thuộc tổ chức tôn giáo châu Âu “Thiên Mệnh”.
 
@@ -263,6 +263,11 @@ Qua đời năm 1477 Công nguyên vì bảo vệ dân thường.` },
 if (import.meta.url === `file:///${process.argv[1].replace(/\\/g, '/')}` || process.argv[1].endsWith('vi-extras.mjs')) {
   const root = new URL('../site/', import.meta.url);
   const src = new URL('./', import.meta.url);
+
+  // edits made in Excel (written by tools/excel.mjs import) take priority over the text above
+  const over = (f) => { const u = new URL(f, src); return fs.existsSync(u) ? JSON.parse(fs.readFileSync(u, 'utf8')) : null; };
+  const ovNames = over('vi-names.json'); if (ovNames) Object.assign(NAMES, ovNames);
+  const ovArch = over('vi-archive.json'); if (ovArch) for (const [id, v] of Object.entries(ovArch)) ARCHIVE[id] = { ...ARCHIVE[id], ...v };
 
   // archive
   const idxFile = new URL('data/index.json', root);

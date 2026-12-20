@@ -2,55 +2,199 @@
   "_note": "Vietnamese chapter list. chapters: by chapter id; parts: by part_id. Edit, then run apply-vi-chapters.mjs.",
   "novel_name": "Thần Châu Chiết Kiếm Lục",
   "chapters": {
-    "103": { "name": "Hồi ức: Tần Tố Y", "tips": "" },
-    "93": { "name": "Hồi ức: Lý Tố Thường", "tips": "" },
-    "4": { "name": "Tiểu kịch trường", "tips": "" },
-    "7": { "name": "Hồi thứ ba 「Ức Kiếm」", "tips": "Xích Diên đến Xuyên Trung, thầy trò năm xưa rốt cuộc trùng phùng,\nvà rồi, tại Ức Kiếm sơn trang, một sinh mệnh đã đi đến hồi kết……\nHồi thứ ba: 「Ức Kiếm」 — cập nhật không định kỳ" },
-    "6": { "name": "Hồi thứ hai 「Thần Kiếm」", "tips": "Ánh lửa bốc lên ngút trời, thiêu rụi cả sơn trang.\nCuộc tái ngộ giữa Tần Tố Y và Xích Diên, rốt cuộc đã xảy ra chuyện gì……?\nHồi thứ ba: 「Ức Kiếm」 — mời đón xem" },
-    "5": { "name": "Hồi thứ nhất 「Thí Kiếm」", "tips": "Tô My leo lên Thiên Khung Phong, rốt cuộc định làm gì?\nMã Phi Mã tìm đến Lăng Sương, liệu có toại nguyện?\nSự trở về của Xích Diên sẽ ảnh hưởng thế nào đến Lý Tố Thường……\nHồi thứ hai: 《Thần Kiếm》 — mời đón xem" }
+    "4": {
+      "name": "Tiểu kịch trường",
+      "tips": ""
+    },
+    "5": {
+      "name": "Hồi thứ nhất 「Thí Kiếm」",
+      "tips": "Tô My leo lên Thiên Khung Phong, rốt cuộc định làm gì?\nMã Phi Mã tìm đến Lăng Sương, liệu có toại nguyện?\nSự trở về của Xích Diên sẽ ảnh hưởng thế nào đến Lý Tố Thường……\nHồi thứ hai: 《Thần Kiếm》 — mời đón xem"
+    },
+    "6": {
+      "name": "Hồi thứ hai 「Thần Kiếm」",
+      "tips": "Ánh lửa bốc lên ngút trời, thiêu rụi cả sơn trang.\nCuộc tái ngộ giữa Tần Tố Y và Xích Diên, rốt cuộc đã xảy ra chuyện gì……?\nHồi thứ ba: 「Ức Kiếm」 — mời đón xem"
+    },
+    "7": {
+      "name": "Hồi thứ ba 「Ức Kiếm」",
+      "tips": "Xích Diên đến Xuyên Trung, thầy trò năm xưa rốt cuộc trùng phùng,\nvà rồi, tại Ức Kiếm sơn trang, một sinh mệnh đã đi đến hồi kết……\nHồi thứ ba: 「Ức Kiếm」 — cập nhật không định kỳ"
+    },
+    "93": {
+      "name": "Hồi ức: Lý Tố Thường",
+      "tips": ""
+    },
+    "103": {
+      "name": "Hồi ức: Tần Tố Y",
+      "tips": ""
+    }
   },
   "parts": {
-    "49": { "name": "Hồi ức: Tần Tố Y", "intro": "" },
-    "23": { "name": "Hồi ức: Lý Tố Thường", "intro": "" },
-    "50": { "name": "Giờ kể chuyện!", "intro": "(Mừng hoàn thành Hồi thứ hai 「Thần Kiếm」 kiêm giai thoại võ lâm — 31/5/2020.)" },
-    "22": { "name": "Giờ giải đáp!", "intro": "(Mừng hoàn thành Hồi thứ nhất 「Thí Kiếm」 kiêm hỏi đáp độc giả — 16/2/2020.)" },
-    "5": { "name": "Khởi động đăng truyện!", "intro": "(Phát sóng trực tiếp phiên bản 3.5 「Bỉ Ngạn Song Sinh」 — 13/10/2019.)" },
-    "51": { "name": "Tiết tử", "intro": "Ta thầm nghĩ: sư phụ đã chết rồi, nhưng người là tiên nhân, mà tiên nhân thì bất tử bất diệt." },
-    "45": { "name": "Vĩ thanh", "intro": "「Người tự do rồi. Thiên hạ rộng lớn, muốn đi đâu thì đi, muốn làm gì thì làm. Người tự do rồi.」" },
-    "46": { "name": "Sống tiếp", "intro": "Lý Tố Thường nhìn sư phụ, theo bản năng nở nụ cười, như muốn xua đi một đám mây u ám mãi không tan." },
-    "47": { "name": "Nhận Bất Phá", "intro": "Đệ tử thứ năm của Thái Hư lạnh lùng nhìn chằm chằm thanh cự kiếm, ánh mắt chập chờn, như có ngàn lời vạn ý giấu kín bên trong." },
-    "48": { "name": "Đệ tử thứ năm của Thái Hư", "intro": "Cả đời Lăng Sương, hóa tâm trì kiếm ba mươi bảy năm, nhưng chưa từng thực sự bước vào cõi nhân gian này." },
-    "40": { "name": "Lửa tắt, hỏa diệt", "intro": "……Lửa đã tắt, ngọn lửa đã tàn." },
-    "41": { "name": "Lửa và băng", "intro": "Khai Kiếm đối Khai Kiếm — kiếm xuất phi hư, xuất kiếm vô hối!" },
-    "42": { "name": "Tận quy nhất kiếm • Nhị", "intro": "Nhất ngôn cửu đỉnh — nói một chiêu Khai Kiếm Sơn Băng, thì chỉ một chiêu Khai Kiếm Sơn Băng!" },
-    "43": { "name": "Tận quy nhất kiếm • Nhất", "intro": "Thái Hư tứ hình hai mươi mốt thức, tựa như tùy tâm sở dục, ngân vang trong tay, vừa gọi đã xuất." },
-    "44": { "name": "Sương và lửa", "intro": "Bởi vì…… giữa nhân thế mịt mù như khói như sương này, Mã Phi Mã cô độc đến thế." },
-    "33": { "name": "Thiên • Địa • Xoáy ốc", "intro": "Trong thế giới méo mó ấy, thứ duy nhất nàng có thể nắm lấy là đôi mắt như ngọc phỉ thúy của người La Sát." },
-    "34": { "name": "Một lần thử, rõ thực hư", "intro": "Cảm giác kích thích mang tên cái chết nở rộ trong lòng, như một đóa hoa bung nở giữa đêm lạnh, trong khoảnh khắc xua tan hơi lạnh khắp người." },
-    "29": { "name": "Kiếm Thần?", "intro": "Hắn giơ tay, lòng bàn tay trống không, vậy mà kiếm quang tỏa ra bốn phía!" },
-    "30": { "name": "Vô Thượng Tự Tại", "intro": "Nhấc tay nhấc chân đều là luyện võ, tĩnh lặng bất động cũng là luyện kiếm, ấy gọi là 『hồn nhiên thiên thành』." },
-    "31": { "name": "Chân khí", "intro": "Nghe nói điều chân nhân kiêng kỵ nhất trong đời chính là tẩu hỏa nhập ma——" },
-    "32": { "name": "Biển thông tin", "intro": "Thủy triều lên, thủy triều xuống……" },
-    "28": { "name": "Trục Câu Kiếm", "intro": "Cũng không ngủ được, trên biển cát mênh mông này còn có một người, một ngựa." },
-    "24": { "name": "Thiên Mệnh phái", "intro": "Thiên Mệnh phái do ba người cùng sáng lập, nghe nói tổ sư võ công cái thế, vô địch hoàn vũ." },
-    "25": { "name": "Giang hồ phương Tây", "intro": "Đêm dài đằng đẵng, hai kẻ không ngủ được ngồi cạnh nhau, hồn vía lơ đãng, cho đến khi trời sáng rõ." },
-    "26": { "name": "Tiết tử", "intro": "「Nếu sư phụ đến giết ta, thì cũng là lẽ đương nhiên thôi, kẻ bị giết vốn có quyền báo thù mà.」" },
-    "19": { "name": "Vĩ thanh", "intro": "「Sư phụ đã trở về.」" },
-    "20": { "name": "Hắc uyên bạch hoa", "intro": "Lý Tố Thường không biết quá khứ của hắn, cũng chẳng biết nỗi đau của hắn, chỉ biết người La Sát này lúc này đang cười rất vui vẻ." },
-    "21": { "name": "「Là ngươi」", "intro": "Bóng tối từ nửa hộp sọ vỡ nát tràn đến ôm lấy hắn, nhưng hắn gắng sức chống cự……" },
-    "12": { "name": "Đồng quy", "intro": "Thiếu nữ chưa từng chạm đến cái chết, vào khoảnh khắc sắp lìa đời, lại thấy trống rỗng đến thế." },
-    "13": { "name": "Sơ hở", "intro": "Cán cân thắng bại sẽ không mãi nghiêng về một phía, quả cân tượng trưng cho ưu thế luôn thay đổi từng khắc." },
-    "14": { "name": "Hổ gầm kinh phi yến", "intro": "Hai người đều đang tìm sơ hở của đối phương, khiến kẻ thứ ba có phần mất kiên nhẫn." },
-    "15": { "name": "Nhất ngôn vi định", "intro": "\"Lão Ưng\" chợt nổi sát tâm, hắn không chỉ muốn giết Lý Tố Thường, mà còn muốn nàng chết thê thảm vô cùng." },
-    "9": { "name": "Kiếm vũ dưới trăng", "intro": "Lúc này, trăng sáng sao thưa. Những chiếc bóng do ánh nến chập chờn hắt lên nền đá xanh cuồng vũ không ngừng, chính là thời cơ tốt để giải quyết vấn đề." },
-    "10": { "name": "Người La Sát xấu xa", "intro": "Trong bóng tối, Tố Thường không nhìn rõ nét mặt hắn, chỉ thấy giọng nói thê lương, buồn bã khôn tả." },
-    "11": { "name": "Hai cái tát", "intro": "\"Lão Ưng\" lại tát cô bé một cái, lần này lực rất mạnh, Tố Thường suýt nữa ngã quỵ xuống đất." },
-    "6": { "name": "Kiếm tâm", "intro": "Thanh kiếm bay lên rồi rơi xuống, chẳng qua chỉ trong khoảng một giây. Nhưng trong mắt Tố Thường, đó là một giây dài vô tận." },
-    "7": { "name": "Quan tài và người La Sát", "intro": "Giây tiếp theo, người La Sát sẽ nghiền nát hạt bụi này, tự nhiên như đang dạo bước." },
-    "8": { "name": "Một trận toàn thắng", "intro": "Mọi thứ dường như chẳng thay đổi, nhưng mọi thứ lại hoàn toàn đảo lộn……" },
-    "4": { "name": "Mai phục", "intro": "Đôi tròng mắt ấy không còn canh chừng nữa, chúng bắt đầu chuyển động, chậm rãi đảo một vòng — đó là tín hiệu săn mồi." },
-    "3": { "name": "Cô bé", "intro": "Tiếc thay, cô bé không hề biết \"lẽ thường\" ấy, còn sư phụ vốn tính bạc bẽo của nàng lại càng chẳng hay biết gì." },
-    "2": { "name": "Dịch trạm", "intro": "Văn minh trỗi dậy, rồi diệt vong; con người đến rồi đi, cuối cùng chìm vào dòng sông lịch sử xa xăm." },
-    "1": { "name": "Tiết tử", "intro": "Giữa bóng tối vô biên vô tận, vị tiên nhân đã chết bắt đầu có ý thức……" }
+    "1": {
+      "name": "Tiết tử",
+      "intro": "Giữa bóng tối vô biên vô tận, vị tiên nhân đã chết bắt đầu có ý thức……"
+    },
+    "2": {
+      "name": "Dịch trạm",
+      "intro": "Văn minh trỗi dậy, rồi diệt vong; con người đến rồi đi, cuối cùng chìm vào dòng sông lịch sử xa xăm."
+    },
+    "3": {
+      "name": "Cô bé",
+      "intro": "Tiếc thay, cô bé không hề biết \"lẽ thường\" ấy, còn sư phụ vốn tính bạc bẽo của nàng lại càng chẳng hay biết gì."
+    },
+    "4": {
+      "name": "Mai phục",
+      "intro": "Đôi tròng mắt ấy không còn canh chừng nữa, chúng bắt đầu chuyển động, chậm rãi đảo một vòng — đó là tín hiệu săn mồi."
+    },
+    "5": {
+      "name": "Khởi động đăng truyện!",
+      "intro": "(Phát sóng trực tiếp phiên bản 3.5 「Bỉ Ngạn Song Sinh」 — 13/10/2019.)"
+    },
+    "6": {
+      "name": "Kiếm tâm",
+      "intro": "Thanh kiếm bay lên rồi rơi xuống, chẳng qua chỉ trong khoảng một giây. Nhưng trong mắt Tố Thường, đó là một giây dài vô tận."
+    },
+    "7": {
+      "name": "Quan tài và La Sát",
+      "intro": "Giây tiếp theo, La Sát sẽ nghiền nát hạt bụi này, tự nhiên như đang dạo bước."
+    },
+    "8": {
+      "name": "Một trận toàn thắng",
+      "intro": "Mọi thứ dường như chẳng thay đổi, nhưng mọi thứ lại hoàn toàn đảo lộn……"
+    },
+    "9": {
+      "name": "Kiếm vũ dưới trăng",
+      "intro": "Lúc này, trăng sáng sao thưa. Những chiếc bóng do ánh nến chập chờn hắt lên nền đá xanh cuồng vũ không ngừng, chính là thời cơ tốt để giải quyết vấn đề."
+    },
+    "10": {
+      "name": "La Sát xấu xa",
+      "intro": "Trong bóng tối, Tố Thường không nhìn rõ nét mặt hắn, chỉ thấy giọng nói thê lương, buồn bã khôn tả."
+    },
+    "11": {
+      "name": "Hai cái tát",
+      "intro": "\"Lão Ưng\" lại tát cô bé một cái, lần này lực rất mạnh, Tố Thường suýt nữa ngã quỵ xuống đất."
+    },
+    "12": {
+      "name": "Đồng quy",
+      "intro": "Thiếu nữ chưa từng chạm đến cái chết, vào khoảnh khắc sắp lìa đời, lại thấy trống rỗng đến thế."
+    },
+    "13": {
+      "name": "Sơ hở",
+      "intro": "Cán cân thắng bại sẽ không mãi nghiêng về một phía, quả cân tượng trưng cho ưu thế luôn thay đổi từng khắc."
+    },
+    "14": {
+      "name": "Hổ gầm kinh phi yến",
+      "intro": "Hai người đều đang tìm sơ hở của đối phương, khiến kẻ thứ ba có phần mất kiên nhẫn."
+    },
+    "15": {
+      "name": "Nhất ngôn vi định",
+      "intro": "\"Lão Ưng\" chợt nổi sát tâm, hắn không chỉ muốn giết Lý Tố Thường, mà còn muốn nàng chết thê thảm vô cùng."
+    },
+    "19": {
+      "name": "Vĩ thanh",
+      "intro": "「Sư phụ đã trở về.」"
+    },
+    "20": {
+      "name": "Hắc uyên bạch hoa",
+      "intro": "Lý Tố Thường không biết quá khứ của hắn, cũng chẳng biết nỗi đau của hắn, chỉ biết La Sát này lúc này đang cười rất vui vẻ."
+    },
+    "21": {
+      "name": "「Là ngươi」",
+      "intro": "Bóng tối từ nửa hộp sọ vỡ nát tràn đến ôm lấy hắn, nhưng hắn gắng sức chống cự……"
+    },
+    "22": {
+      "name": "Giờ giải đáp!",
+      "intro": "(Mừng hoàn thành Hồi thứ nhất 「Thí Kiếm」 kiêm hỏi đáp độc giả — 16/2/2020.)"
+    },
+    "23": {
+      "name": "Hồi ức: Lý Tố Thường",
+      "intro": ""
+    },
+    "24": {
+      "name": "Thiên Mệnh phái",
+      "intro": "Thiên Mệnh phái do ba người cùng sáng lập, nghe nói tổ sư võ công cái thế, vô địch hoàn vũ."
+    },
+    "25": {
+      "name": "Giang hồ phương Tây",
+      "intro": "Đêm dài đằng đẵng, hai kẻ không ngủ được ngồi cạnh nhau, hồn vía lơ đãng, cho đến khi trời sáng rõ."
+    },
+    "26": {
+      "name": "Tiết tử",
+      "intro": "「Nếu sư phụ đến giết ta, thì cũng là lẽ đương nhiên thôi, kẻ bị giết vốn có quyền báo thù mà.」"
+    },
+    "28": {
+      "name": "Trục Câu Kiếm",
+      "intro": "Cũng không ngủ được, trên biển cát mênh mông này còn có một người, một ngựa."
+    },
+    "29": {
+      "name": "Kiếm Thần?",
+      "intro": "Hắn giơ tay, lòng bàn tay trống không, vậy mà kiếm quang tỏa ra bốn phía!"
+    },
+    "30": {
+      "name": "Vô Thượng Tự Tại",
+      "intro": "Nhấc tay nhấc chân đều là luyện võ, tĩnh lặng bất động cũng là luyện kiếm, ấy gọi là 『hồn nhiên thiên thành』."
+    },
+    "31": {
+      "name": "Chân khí",
+      "intro": "Nghe nói điều chân nhân kiêng kỵ nhất trong đời chính là tẩu hỏa nhập ma——"
+    },
+    "32": {
+      "name": "Biển thông tin",
+      "intro": "Thủy triều lên, thủy triều xuống……"
+    },
+    "33": {
+      "name": "Thiên • Địa • Xoáy ốc",
+      "intro": "Trong thế giới méo mó ấy, thứ duy nhất nàng có thể nắm lấy là đôi mắt như ngọc phỉ thúy của La Sát."
+    },
+    "34": {
+      "name": "Một lần thử, rõ thực hư",
+      "intro": "Cảm giác kích thích mang tên cái chết nở rộ trong lòng, như một đóa hoa bung nở giữa đêm lạnh, trong khoảnh khắc xua tan hơi lạnh khắp người."
+    },
+    "40": {
+      "name": "Lửa tắt, hỏa diệt",
+      "intro": "……Lửa đã tắt, ngọn lửa đã tàn."
+    },
+    "41": {
+      "name": "Lửa và băng",
+      "intro": "Khai Kiếm đối Khai Kiếm — kiếm xuất phi hư, xuất kiếm vô hối!"
+    },
+    "42": {
+      "name": "Tận quy nhất kiếm • Nhị",
+      "intro": "Nhất ngôn cửu đỉnh — nói một chiêu Khai Kiếm Sơn Băng, thì chỉ một chiêu Khai Kiếm Sơn Băng!"
+    },
+    "43": {
+      "name": "Tận quy nhất kiếm • Nhất",
+      "intro": "Thái Hư tứ hình hai mươi mốt thức, tựa như tùy tâm sở dục, ngân vang trong tay, vừa gọi đã xuất."
+    },
+    "44": {
+      "name": "Sương và lửa",
+      "intro": "Bởi vì…… giữa nhân thế mịt mù như khói như sương này, Mã Phi Mã cô độc đến thế."
+    },
+    "45": {
+      "name": "Vĩ thanh",
+      "intro": "「Người tự do rồi. Thiên hạ rộng lớn, muốn đi đâu thì đi, muốn làm gì thì làm. Người tự do rồi.」"
+    },
+    "46": {
+      "name": "Sống tiếp",
+      "intro": "Lý Tố Thường nhìn sư phụ, theo bản năng nở nụ cười, như muốn xua đi một đám mây u ám mãi không tan."
+    },
+    "47": {
+      "name": "Nhận Bất Phá",
+      "intro": "Đệ tử thứ năm của Thái Hư lạnh lùng nhìn chằm chằm thanh cự kiếm, ánh mắt chập chờn, như có ngàn lời vạn ý giấu kín bên trong."
+    },
+    "48": {
+      "name": "Đệ tử thứ năm của Thái Hư",
+      "intro": "Cả đời Lăng Sương, hóa tâm trì kiếm ba mươi bảy năm, nhưng chưa từng thực sự bước vào cõi nhân gian này."
+    },
+    "49": {
+      "name": "Hồi ức: Tần Tố Y",
+      "intro": ""
+    },
+    "50": {
+      "name": "Giờ kể chuyện!",
+      "intro": "(Mừng hoàn thành Hồi thứ hai 「Thần Kiếm」 kiêm giai thoại võ lâm — 31/5/2020.)"
+    },
+    "51": {
+      "name": "Tiết tử",
+      "intro": "Ta thầm nghĩ: sư phụ đã chết rồi, nhưng người là tiên nhân, mà tiên nhân thì bất tử bất diệt."
+    }
   }
 }
