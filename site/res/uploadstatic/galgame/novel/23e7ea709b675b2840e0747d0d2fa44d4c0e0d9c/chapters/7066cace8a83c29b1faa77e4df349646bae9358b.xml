@@ -1,88 +1,88 @@
 <?xml version="1.0" encoding="utf-8"?>
 <data>
   <scripts>
-    <scene id="000" title="回忆篇1">
+    <scene id="000" title="Hồi ức 1">
       <transition mode="fade" in="0" stop="0.5" out="3" color="#000000"/>
       <bgm id="秋恋古道（慢抒情）"/>
       <bg img="PureBlack"/>
       <mono>
         <p/>
-        <p>李素裳出生时重仅二斤三两，与一柄剑的重量差相仿佛。</p>
-        <p>庄里的人见了都大摇其头，父亲李绅更是直接对母亲说：</p>
+        <p>Khi Lý Tố Thường chào đời, nàng chỉ nặng hai cân ba lạng, xấp xỉ sức nặng của một thanh kiếm.</p>
+        <p>Người trong sơn trang trông thấy đều lắc đầu ngán ngẩm, phụ thân Lý Thân lại càng thẳng thừng nói với mẫu thân:</p>
         <p/>
-        <p>「这孩子养不活。」</p>
+        <p>「Đứa bé này không nuôi nổi đâu.」</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>当时还坐着月子的秦素衣回答：</p>
+        <p>Tần Tố Y khi ấy còn đang ở cữ đáp:</p>
       </mono>
       <mono>
         <p/>
-        <p>「素裳活不了，那是她的命数。</p>
-        <p>我不怨命，但也休想我怀第二个；</p>
-        <p>你李家要是绝了后，也是命数使然。」</p>
+        <p>「Tố Thường không sống được, đó là số mệnh của nó.</p>
+        <p>Ta không oán mệnh, nhưng cũng đừng mơ ta mang thai đứa thứ hai;</p>
+        <p>Lý gia nhà ngươi nếu tuyệt hậu, cũng là số mệnh an bài.」</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>据说，父亲当时便脸色发青，拂袖而去。</p>
+        <p>Nghe nói lúc ấy phụ thân mặt mày tái xanh, phất tay áo bỏ đi.</p>
       </mono>
       <bg img="忆剑山庄" duration="2"/>
       <mono pageend="true">
         <p/>
-        <p>幸亏经侍母和娘亲的照顾，李素裳还是活了，而且活得很好。</p>
+        <p>May nhờ nhũ mẫu và mẹ chăm sóc, Lý Tố Thường vẫn sống, hơn nữa còn sống rất khỏe.</p>
       </mono>
       <event action="hide_ui" duration="2"/>
       <bg img="忆剑山庄门外" duration="2"/>
       <delay t="2"/>
       <mono>
         <p/>
-        <p>素裳满月那天，李绅请了知名的算命先生“小半仙”来山庄作客。</p>
+        <p>Ngày Tố Thường đầy tháng, Lý Thân mời thầy bói có tiếng “Tiểu Bán Tiên” đến sơn trang làm khách.</p>
         <p/>
-        <p>小半仙装模作样掐诀念咒，绕着素裳端详半晌，高声道：</p>
+        <p>Tiểu Bán Tiên làm bộ bấm quyết niệm chú, đi vòng quanh Tố Thường ngắm nghía hồi lâu, rồi cao giọng nói:</p>
         <p/>
-        <p>「少庄主天生剑胎，命格不凡，乃人中龙凤，至尊之相！」</p>
+        <p>「Thiếu trang chủ trời sinh kiếm thai, mệnh cách phi phàm, là rồng phượng trong loài người, mang tướng chí tôn!」</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>这话的解释有许多，大喜过望的李绅则觉得这是预言女儿将来能圆他的梦，成为武林至尊，于是设宴摆席，很是风光庆祝了一番。</p>
+        <p>Câu ấy có thể hiểu theo nhiều cách, nhưng Lý Thân mừng rỡ khôn xiết lại cho rằng đó là lời tiên tri con gái sau này sẽ thực hiện giấc mộng của ông, trở thành võ lâm chí tôn, bèn bày tiệc thết đãi, ăn mừng một phen rình rang.</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>而宴席的主角却不在席上。</p>
+        <p>Thế nhưng nhân vật chính của bữa tiệc lại không có mặt.</p>
         <p/>
-        <p>真正的「仙人」弟子秦素衣冷冷瞧着闹剧落幕，抱起小女儿就走。</p>
+        <p>Đệ tử chân chính của 「tiên nhân」, Tần Tố Y, lạnh lùng nhìn màn kịch hạ màn, rồi bế con gái nhỏ bỏ đi.</p>
         <p/>
-        <p>她回到寝房，让女儿坐在软软的垫子上，一旁摆上数把小木剑。</p>
+        <p>Nàng trở về phòng ngủ, đặt con gái ngồi lên tấm đệm mềm, bên cạnh bày mấy thanh kiếm gỗ nhỏ.</p>
         <p/>
-        <p>小素裳伸手够剑，却握不住；秦素衣也不说话，就静静地瞧着。</p>
+        <p>Bé Tố Thường vươn tay với lấy kiếm, nhưng cầm không nổi; Tần Tố Y cũng chẳng nói gì, chỉ lặng lẽ nhìn.</p>
       </mono>
       <cg img="氛围_通用_轩辕剑" duration="2"/>
       <mono pageend="true">
         <p/>
-        <p>有记忆时，李素裳就与剑相伴，所以她识剑的时候，怕是比懂事时更早。</p>
+        <p>Từ khi biết nhớ, Lý Tố Thường đã có kiếm bầu bạn, nên e rằng nàng biết kiếm còn sớm hơn cả biết chuyện.</p>
         <p/>
-        <p>母亲教她背诵奇怪的心法口诀，父亲则一招一式地传授十二路忆心剑谱。</p>
+        <p>Mẹ dạy nàng học thuộc những khẩu quyết tâm pháp kỳ lạ, cha thì truyền thụ từng chiêu từng thức mười hai lộ Ức Tâm kiếm phổ.</p>
         <p/>
-        <p>就这样，李素裳的童年在练武习剑中度过，一晃就是四年。</p>
+        <p>Cứ thế, tuổi thơ của Lý Tố Thường trôi qua trong luyện võ tập kiếm, thoắt cái đã bốn năm.</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>小素裳自问练功也很刻苦，家传的忆心剑法也掌握得不错，可母亲仍是一心要把她送去大漠「拜师」。</p>
+        <p>Bé Tố Thường tự thấy mình luyện công rất chăm chỉ, Ức Tâm Kiếm Pháp gia truyền cũng nắm khá vững, vậy mà mẹ vẫn một lòng muốn đưa nàng đến đại mạc 「bái sư」.</p>
         <p/>
-        <p>对此，小素裳象征性地哭哭闹闹，也就作罢了。</p>
-        <p>她年纪本就小，对于漠北，南疆等等地方毫无概念，也不知离家千里是什么滋味。</p>
+        <p>Chuyện này, bé Tố Thường chỉ khóc lóc làm mình làm mẩy chiếu lệ một chút rồi thôi.</p>
+        <p>Nàng vốn còn nhỏ, chẳng có khái niệm gì về Mạc Bắc, Nam Cương, cũng chẳng biết xa nhà nghìn dặm là mùi vị thế nào.</p>
       </mono>
       <cg duration="2"/>
       <mono pageend="true">
         <p/>
-        <p>定下大漠之行的数日后，陕中德高望重的石砚道人前来忆剑山庄作客。贵客到访，父亲不许素裳乱跑，叫侍母带她去后院练剑。</p>
+        <p>Vài ngày sau khi định xong chuyến đi đại mạc, Thạch Nghiễn đạo nhân đức cao vọng trọng vùng Thiểm Trung đến Ức Kiếm sơn trang làm khách. Khách quý ghé thăm, phụ thân không cho Tố Thường chạy lung tung, sai nhũ mẫu dẫn nàng ra hậu viện luyện kiếm.</p>
         <p/>
-        <p>侍母年纪大了，腿脚不好，素裳趁她不备溜出后院，饶有兴致地躲在惯常的位置偷窥大堂。</p>
+        <p>Nhũ mẫu đã lớn tuổi, chân cẳng không tốt, Tố Thường nhân lúc bà không để ý lẻn ra khỏi hậu viện, hào hứng nấp ở chỗ quen thuộc nhìn trộm đại sảnh.</p>
       </mono>
       <bg img="忆剑山庄内" duration="2"/>
       <mono>
         <p/>
-        <p>「李庄主，别来无恙。」</p>
+        <p>「Lý trang chủ, lâu ngày không gặp, vẫn khỏe chứ.」</p>
       </mono>
       <event action="hide_ui" duration="2"/>
       <motion chara="010" action="show" pos="center" img="李绅-温柔-标准-远景" duration="2"/>
@@ -90,241 +90,241 @@
       <event action="show_ui"/>
       <mono>
         <p/>
-        <p>李绅微笑拱手，寒暄几句便坐下品茶，将谈话交由妻子继续。</p>
+        <p>Lý Thân mỉm cười chắp tay, hàn huyên vài câu rồi ngồi xuống thưởng trà, để vợ tiếp tục câu chuyện.</p>
       </mono>
       <motion chara="010" action="move" pos="left" duration="1"/>
-      <mono>因为他很清楚，这偌大的忆剑山庄在江湖上能享有极高声誉，原因并不在他李绅。</mono>
+      <mono>Bởi ông hiểu rất rõ, Ức Kiếm sơn trang to lớn này có được danh tiếng lẫy lừng trên giang hồ, nguyên do không nằm ở Lý Thân ông.</mono>
       <event action="hide_ui" duration="3"/>
       <motion chara="009" action="show" pos="right" duration="3" img="秦素衣-标准-标准-远景"/>
       <delay t="3"/>
       <event action="show_ui"/>
       <mono pageend="true">
         <p/>
-        <p>——而在他的妻子，太虚山上仙赤鸢真人第七徒，「染香剑」秦素衣。</p>
+        <p>——Mà nằm ở vợ ông, đệ tử thứ bảy của thượng tiên Xích Diên chân nhân núi Thái Hư, 「Nhiễm Hương Kiếm」 Tần Tố Y.</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>想当年，赤鸢真人未飞升时，若论神州武林执牛耳者，再不作第二人想。</p>
-        <p>江湖传说赤鸢乃是真仙下凡，说她长生不死，容颜不老，武功造诣更是震古烁今。</p>
+        <p>Nhớ năm xưa, khi Xích Diên chân nhân chưa phi thăng, nếu bàn về người cầm trịch võ lâm Thần Châu, tuyệt không ai nghĩ đến người thứ hai.</p>
+        <p>Giang hồ đồn rằng Xích Diên là chân tiên hạ phàm, trường sinh bất tử, dung nhan bất lão, võ công tạo nghệ càng là chấn cổ thước kim.</p>
         <p/>
-        <p>不料十年前，太虚山突然金光大现，仙人驾鹤飞升而去，一把凡火将太虚山烧了个干净。</p>
-        <p>武林为之震动，人人都想知道仙人何故驻守凡间千年，一朝白日飞升？</p>
+        <p>Nào ngờ mười năm trước, núi Thái Hư bỗng rực rỡ kim quang, tiên nhân cưỡi hạc phi thăng mà đi, một mồi lửa phàm thiêu núi Thái Hư thành bình địa.</p>
+        <p>Võ lâm chấn động, ai ai cũng muốn biết vì cớ gì tiên nhân trấn giữ nhân gian nghìn năm, lại một sớm bạch nhật phi thăng?</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>仙人既已离世，这问题的答案，便着落在仙人的七个徒弟「太虚七剑」身上。</p>
+        <p>Tiên nhân đã rời thế gian, lời giải cho câu hỏi ấy đành trông vào bảy đồ đệ của người — 「Thái Hư Thất Kiếm」.</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>当——</p>
-        <p>老道士抿了口茶，杯盖在杯沿敲了敲，先说些武林的闲散事儿，最终还是把话题引到仙人身上。</p>
+        <p>Keng——</p>
+        <p>Lão đạo sĩ nhấp một ngụm trà, gõ nắp chén lên miệng chén, nói vài chuyện vặt vãnh trong võ lâm trước, rốt cuộc vẫn lái câu chuyện về phía tiên nhân.</p>
         <p/>
-        <p>「不瞒秦女侠，贫道年轻时曾蒙尊师仗义相助，感念至今，只恨不能当面言谢。唉，不知赤鸢真人何日再下凡间。」</p>
+        <p>「Không dám giấu Tần nữ hiệp, thuở trẻ bần đạo từng được lệnh sư trượng nghĩa ra tay tương trợ, đến nay vẫn ghi lòng tạc dạ, chỉ hận không thể đích thân nói lời cảm tạ. Ôi, chẳng biết ngày nào Xích Diên chân nhân mới lại hạ phàm.」</p>
       </mono>
       <motion chara="009" action="img_trans" img="秦素衣-温柔-标准-远景"/>
       <mono pageend="true">
         <p/>
-        <p>秦素衣也端起茶杯，笑道：</p>
+        <p>Tần Tố Y cũng nâng chén trà, cười nói:</p>
         <p/>
-        <p>「神仙之事，凡人岂可猜测？道长若有仙缘，他日自有再见之时。」</p>
+        <p>「Chuyện thần tiên, phàm nhân sao có thể đoán được? Đạo trưởng nếu có tiên duyên, ngày sau ắt có lúc tương phùng.」</p>
         <p/>
-        <p>道人大笑，连连称是，再没提过赤鸢真人半句。</p>
+        <p>Đạo nhân cười lớn, liên tục gật gù phải phải, không nhắc đến Xích Diên chân nhân thêm nửa câu.</p>
       </mono>
       <motion chara="010" action="hide"/>
       <motion chara="009" action="hide"/>
       <mono pageend="true">
         <p/>
-        <p>一盏清茶饮毕，道长起身告辞。</p>
+        <p>Uống cạn một chén trà, đạo trưởng đứng dậy cáo từ.</p>
         <p/>
-        <p>父亲送客出庄，回来时脸色阴沉。</p>
+        <p>Phụ thân tiễn khách ra khỏi sơn trang, lúc trở về sắc mặt u ám.</p>
       </mono>
       <motion chara="010" action="show" pos="right" img="李绅-邪笑-标准-中景"/>
-      <dialog chara="010">「你猜这老东西干嘛来了？我告诉你，他盯上了咱们的太虚剑气。」</dialog>
+      <dialog chara="010">「Bà đoán xem lão già ấy đến làm gì? Ta nói cho bà biết, lão nhắm vào Thái Hư kiếm khí của chúng ta đấy.」</dialog>
       <motion chara="009" action="show" pos="left" img="秦素衣-冷漠-标准-中景"/>
-      <dialog chara="009">「……咱们的？」</dialog>
+      <dialog chara="009">「……Của chúng ta?」</dialog>
       <motion chara="010" action="img_trans" img="李绅-阴沉-标准-中景"/>
       <mono pageend="true">
         <p/>
-        <p>李素裳被母亲说话中的轻蔑吓了一跳。</p>
+        <p>Lý Tố Thường giật mình trước vẻ khinh miệt trong lời mẹ.</p>
         <p/>
-        <p>在她的记忆里，爹娘之间总是很亲密，就像……所有的夫妻一样。</p>
+        <p>Trong ký ức của nàng, cha mẹ lúc nào cũng thân mật, giống như……mọi cặp vợ chồng khác.</p>
         <p/>
-        <p>她还从未见过这样说话的父亲与母亲。</p>
+        <p>Nàng chưa từng thấy cha mẹ nói chuyện với nhau như thế.</p>
       </mono>
       <motion chara="009" action="img_trans" img="秦素衣-阴沉-标准-中景"/>
       <dialog chara="009">
-        <p>「他若是贪图太虚剑气的『老东西』……</p>
-        <p>你又是什么？」</p>
+        <p>「Nếu lão là 『lão già』 thèm muốn Thái Hư kiếm khí……</p>
+        <p>thì ông là gì?」</p>
       </dialog>
       <motion chara="010" action="img_trans" img="李绅-标准-标准-中景"/>
-      <dialog chara="010">「我？素衣，我……我对你一片真心，日月可鉴——」</dialog>
+      <dialog chara="010">「Ta? Tố Y, ta……ta đối với bà một lòng chân thành, có nhật nguyệt chứng giám——」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-温柔-标准-中景"/>
-      <dialog chara="009">「叫日月省省心吧，我已不是那时的小姑娘了。」</dialog>
-      <text>秦素衣淡淡道：</text>
+      <dialog chara="009">「Bảo nhật nguyệt bớt bận tâm đi, ta không còn là cô bé năm ấy nữa.」</dialog>
+      <text>Tần Tố Y thản nhiên nói:</text>
       <motion chara="009" action="img_trans" img="秦素衣-苦笑-标准-中景"/>
-      <dialog chara="009">「你当初救我脱困，对我是很好，好到让我同意委身嫁你，好到我答应教你太虚剑气；那是虚情假意也好，真心实意也罢——我不在乎。」</dialog>
+      <dialog chara="009">「Năm đó ông cứu ta thoát nạn, đối xử với ta rất tốt, tốt đến mức ta bằng lòng gả cho ông, tốt đến mức ta đồng ý dạy ông Thái Hư kiếm khí; dù đó là giả tình giả ý hay chân tình thật lòng——ta cũng không để tâm.」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-冷漠-标准-中景"/>
       <dialog chara="009">
-        <p>「可时间久了，是什么居心终究藏不住。还记得你练不成剑心的时候是怎么说的？这些年又是怎么做的？李绅，你我夫妻一场，不必无谓作态了。</p>
-        <p>你救我是伪，爱我是假，想要太虚剑气，才是真。」</p>
+        <p>「Nhưng thời gian lâu dần, lòng dạ thế nào rốt cuộc cũng chẳng giấu được. Còn nhớ lúc ông không luyện thành kiếm tâm đã nói những gì không? Mấy năm nay lại làm những gì? Lý Thân, ta với ông dù sao cũng là vợ chồng một thời, chẳng cần làm bộ làm tịch vô ích nữa.</p>
+        <p>Ông cứu ta là giả, yêu ta là giả, muốn Thái Hư kiếm khí mới là thật.」</p>
       </dialog>
       <motion chara="010" action="img_trans" img="李绅-冷漠-标准-中景"/>
-      <dialog chara="010">「素衣……」</dialog>
+      <dialog chara="010">「Tố Y……」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-苦笑-标准-中景"/>
-      <dialog chara="009">「呵，算了，这有什么打紧。说你的事吧。」</dialog>
-      <text>父亲沉默片刻。</text>
+      <dialog chara="009">「Hừ, thôi bỏ đi, chuyện đó có gì quan trọng. Nói chuyện của ông đi.」</dialog>
+      <text>Phụ thân im lặng một lúc.</text>
       <motion chara="010" action="img_trans" img="李绅-阴沉-标准-中景"/>
       <dialog chara="010">
-        <p>「匹夫无罪，怀璧其罪。你身怀太虚剑气奇功，江湖上觊觎者不在少数。</p>
-        <p>现下赤鸢真人威名尚在，七剑的名头还压得住人，可长此以往……」</p>
+        <p>「Thất phu vô tội, hoài bích kỳ tội. Bà mang trong mình kỳ công Thái Hư kiếm khí, kẻ dòm ngó trên giang hồ không phải ít.</p>
+        <p>Hiện giờ uy danh Xích Diên chân nhân vẫn còn, danh tiếng Thất Kiếm vẫn đè được người ta, nhưng cứ thế mãi……」</p>
       </dialog>
       <motion chara="010" action="img_trans" img="李绅-愤怒-标准-中景"/>
       <dialog chara="010">
-        <p>「……假象毕竟是幻非真，就如纸上墨香，日久即散。</p>
-        <p>一旦你的秘密被武林中人发现……」</p>
+        <p>「……Giả tượng dù sao cũng là ảo chứ chẳng phải thật, như hương mực trên giấy, lâu ngày ắt phai.</p>
+        <p>Một khi bí mật của bà bị người trong võ lâm phát hiện……」</p>
       </dialog>
-      <dialog chara="009">「我知道你的意思。是，忆剑山庄护不住我，你也不行。」</dialog>
+      <dialog chara="009">「Ta hiểu ý ông. Phải, Ức Kiếm sơn trang không bảo vệ nổi ta, ông cũng không.」</dialog>
       <motion chara="010" action="img_trans" img="李绅-阴沉-标准-中景"/>
       <dialog chara="010">
-        <p>「对，此事现在只有你知我知，但纸里终究包不住火。</p>
-        <p>譬如你那位师兄……上次来访时，你可注意过他的眼神？</p>
-        <p>我若说他看出来了，你会笑我多疑么？」</p>
+        <p>「Đúng thế, chuyện này giờ chỉ có bà biết ta biết, nhưng giấy rốt cuộc không gói được lửa.</p>
+        <p>Như vị sư huynh của bà chẳng hạn……lần trước ghé thăm, bà có để ý ánh mắt của hắn không?</p>
+        <p>Nếu ta nói hắn đã nhìn ra rồi, bà có cười ta đa nghi không?」</p>
       </dialog>
       <motion chara="009" action="img_trans" img="秦素衣-阴沉-标准-中景"/>
-      <text>秦素衣沉吟不语，李绅接着说道：</text>
-      <dialog chara="010">「依你的说法，剑心我是终身无望了，但素裳可以学完整的太虚剑气；我知道你对素裳寄予厚望——」</dialog>
-      <dialog chara="009">「是你对素裳寄予厚望。」</dialog>
+      <text>Tần Tố Y trầm ngâm không đáp, Lý Thân nói tiếp:</text>
+      <dialog chara="010">「Theo lời bà, kiếm tâm thì cả đời này ta vô vọng rồi, nhưng Tố Thường có thể học trọn vẹn Thái Hư kiếm khí; ta biết bà đặt kỳ vọng rất lớn vào Tố Thường——」</dialog>
+      <dialog chara="009">「Là ông đặt kỳ vọng rất lớn vào Tố Thường.」</dialog>
       <motion chara="010" action="img_trans" img="李绅-温柔-标准-中景"/>
-      <dialog chara="010">「好，好……唉，那又怎样？」</dialog>
+      <dialog chara="010">「Được, được……ài, thế thì đã sao?」</dialog>
       <dialog chara="010">
-        <p>「她是你我的女儿，天生剑胎，资质卓绝，由你授她太虚剑气还不够么？</p>
-        <p>何苦送她去那么远的地方，万一有个三长两短，你我都不在她身边……」</p>
+        <p>「Nó là con gái của bà và ta, trời sinh kiếm thai, tư chất xuất chúng, để bà truyền Thái Hư kiếm khí cho nó còn chưa đủ sao?</p>
+        <p>Hà tất phải đưa nó đến nơi xa xôi như thế, lỡ có mệnh hệ gì, cả bà lẫn ta đều không ở bên nó……」</p>
       </dialog>
       <motion chara="009" action="img_trans" img="秦素衣-冷漠-标准-中景"/>
-      <dialog chara="010">「再说你那五师姊……她有什么本事，非得把素裳送去她那里？！」</dialog>
-      <text>秦素衣待他说完，才开口道：</text>
-      <dialog chara="009">「太虚剑气共有五蕴。」</dialog>
+      <dialog chara="010">「Huống hồ vị ngũ sư tỷ kia của bà……ả có bản lĩnh gì mà nhất định phải đưa Tố Thường đến chỗ ả?!」</dialog>
+      <text>Tần Tố Y đợi ông nói xong mới lên tiếng:</text>
+      <dialog chara="009">「Thái Hư kiếm khí có tất cả năm uẩn.」</dialog>
       <motion chara="010" action="img_trans" img="李绅-标准-标准-中景"/>
-      <dialog chara="010">「……嗯？？」</dialog>
+      <dialog chara="010">「……Hả??」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-厌恶-标准-中景"/>
       <dialog chara="009">
-        <p>「心，形，意，魂，神——剑心和剑形你知道的。</p>
-        <p>后三蕴我从没和你提过，也没有这个必要。」</p>
+        <p>「Tâm, Hình, Ý, Hồn, Thần——kiếm tâm và kiếm hình thì ông biết rồi.</p>
+        <p>Ba uẩn sau ta chưa từng nhắc với ông, cũng chẳng cần thiết.」</p>
       </dialog>
-      <text>秦素衣蔑夷地哼了声：</text>
+      <text>Tần Tố Y khinh miệt hừ một tiếng:</text>
       <motion chara="009" action="img_trans" img="秦素衣-温柔-标准-中景"/>
-      <dialog chara="009">「嘿，倒也不是故意瞒你，只是你剑心都练不成，后三蕴与你终生无缘，何必多此一举？」</dialog>
-      <dialog chara="009">「剑心是我太虚剑派的根基，剑形则是太虚剑气的入门……这，我们七个都谙练。」</dialog>
+      <dialog chara="009">「Hừ, cũng không phải cố ý giấu ông, chỉ là ngay cả kiếm tâm ông còn không luyện thành, ba uẩn sau cả đời vô duyên với ông, cần gì phải nói thừa?」</dialog>
+      <dialog chara="009">「Kiếm tâm là căn cơ của Thái Hư kiếm phái ta, kiếm hình là bước nhập môn của Thái Hư kiếm khí……hai thứ này, bảy người chúng ta đều thuần thục.」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-恍然-标准-中景"/>
-      <text>母亲的声音忽然多了些飘渺，少了些冷淡。</text>
+      <text>Giọng mẹ bỗng thêm phần phiêu diêu, bớt đi vài phần lạnh nhạt.</text>
       <dialog chara="009">
-        <p>「我的『墨染香』，它那神奇的异能……就是剑意。</p>
-        <p>师父赐了我们每人一柄轩辕剑，悟得的剑意不同，变化的形貌也不一样。</p>
-        <p>师兄姊们只有五师姊没有领悟意蕴，那是因为……她不需要……」</p>
+        <p>「『Mặc Nhiễm Hương』 của ta, dị năng thần kỳ của nó……chính là kiếm ý.</p>
+        <p>Sư phụ ban cho mỗi người chúng ta một thanh kiếm Hiên Viên, kiếm ý lĩnh ngộ được khác nhau thì hình dạng biến hóa cũng khác nhau.</p>
+        <p>Trong các sư huynh sư tỷ, chỉ có ngũ sư tỷ không lĩnh ngộ ý uẩn, đó là vì……tỷ ấy không cần……」</p>
       </dialog>
-      <text>母亲仿佛陷入了过往的回忆中，良久才续道：</text>
+      <text>Mẹ dường như chìm vào hồi ức xưa, hồi lâu mới nói tiếp:</text>
       <dialog chara="009">
-        <p>「所谓剑魂，即是剑术的本质。</p>
-        <p>剑之道，包罗万千，剑本身不过是凭依之物罢了；」</p>
+        <p>「Cái gọi là kiếm hồn, chính là bản chất của kiếm thuật.</p>
+        <p>Kiếm đạo bao la vạn tượng, bản thân thanh kiếm chẳng qua chỉ là vật để nương tựa mà thôi;」</p>
       </dialog>
       <motion chara="010" action="img_trans" img="李绅-贪婪-标准-中景"/>
       <dialog chara="009">
-        <p>「领悟魂蕴之后，使世间万般兵器均如使剑，出手更不必拘泥剑形，</p>
-        <p>到如此境界，方可称剑术大成。」</p>
+        <p>「Sau khi lĩnh ngộ hồn uẩn, dùng mọi binh khí trên đời đều như dùng kiếm, ra tay chẳng cần câu nệ kiếm hình,</p>
+        <p>đạt đến cảnh giới ấy mới có thể gọi là kiếm thuật đại thành.」</p>
       </dialog>
-      <dialog chara="010">「使万般兵器如使剑……」</dialog>
-      <text>李绅不禁神往。</text>
+      <dialog chara="010">「Dùng mọi binh khí như dùng kiếm……」</dialog>
+      <text>Lý Thân không khỏi say mê mơ tưởng.</text>
       <motion chara="010" action="img_trans" img="李绅-邪笑-标准-中景"/>
-      <dialog chara="010">「太虚剑气，太虚剑气！果然是神功！」</dialog>
+      <dialog chara="010">「Thái Hư kiếm khí, Thái Hư kiếm khí! Quả nhiên là thần công!」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-冷漠-标准-中景"/>
-      <dialog chara="009">「嗯。」</dialog>
-      <text>秦素衣像是如梦初醒，飘渺之音忽去，又回归了本来的冷淡声调：</text>
+      <dialog chara="009">「Ừ.」</dialog>
+      <text>Tần Tố Y như vừa tỉnh mộng, giọng phiêu diêu chợt tan biến, trở lại vẻ lạnh nhạt vốn có:</text>
       <motion chara="010" action="img_trans" img="李绅-阴沉-标准-中景"/>
-      <dialog chara="009">「然而，在魂蕴之上，还有神蕴。」</dialog>
+      <dialog chara="009">「Thế nhưng, trên hồn uẩn còn có thần uẩn.」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-阴沉-标准-中景"/>
-      <dialog chara="009">「所谓神者——无招胜有招，无剑亦有剑；剑气由意，凭神化剑，即是剑神。」</dialog>
-      <dialog chara="009">「领悟神蕴者，五千年来寥寥无几。我们师徒八人之中，就只有师父与五师姊登临剑神境界。」</dialog>
+      <dialog chara="009">「Cái gọi là thần——vô chiêu thắng hữu chiêu, vô kiếm diệc hữu kiếm; kiếm khí theo ý, nương thần hóa kiếm, đó chính là kiếm thần.」</dialog>
+      <dialog chara="009">「Người lĩnh ngộ thần uẩn, năm nghìn năm nay chỉ lác đác vài người. Trong tám thầy trò chúng ta, chỉ có sư phụ và ngũ sư tỷ đạt tới cảnh giới kiếm thần.」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-厌恶-标准-中景"/>
-      <dialog chara="009">「师父乃上仙之体，自不出奇；五师姊以凡俗之身练得无上自在剑神，这份天资……呵呵，我是心悦诚服的。」</dialog>
-      <dialog chara="009">「所以……」</dialog>
+      <dialog chara="009">「Sư phụ là thân thượng tiên, tự nhiên chẳng có gì lạ; ngũ sư tỷ lấy thân phàm tục luyện thành Vô Thượng Tự Tại kiếm thần, thiên tư ấy……hà hà, ta tâm phục khẩu phục.」</dialog>
+      <dialog chara="009">「Cho nên……」</dialog>
       <motion chara="009" action="hide"/>
       <motion chara="010" action="hide"/>
-      <text>小素裳透过窗户的小孔，看见母亲缓步走到父亲身前。</text>
+      <text>Qua lỗ nhỏ trên cửa sổ, bé Tố Thường thấy mẹ chậm rãi bước đến trước mặt cha.</text>
       <motion chara="009" action="show" pos="left" img="秦素衣-阴沉-标准-远景" duration="2"/>
       <motion chara="010" action="show" pos="center" img="李绅-愤怒-标准-远景" duration="2"/>
       <delay t="2"/>
-      <dialog chara="009">「素裳只能跟五师姊学剑。只能是凌霜，别人不配；」</dialog>
-      <dialog chara="009">「我要让素裳跟着最强的剑手，学最好的剑法；我要让她领悟剑神；有了我的轩辕剑，她将是师父身故后，唯一通晓太虚五蕴之人。」</dialog>
+      <dialog chara="009">「Tố Thường chỉ có thể học kiếm với ngũ sư tỷ. Chỉ có thể là Lăng Sương, người khác không xứng;」</dialog>
+      <dialog chara="009">「Ta muốn Tố Thường theo kiếm thủ mạnh nhất, học kiếm pháp tốt nhất; ta muốn nó lĩnh ngộ kiếm thần; có kiếm Hiên Viên của ta, nó sẽ là người duy nhất thông hiểu Thái Hư ngũ uẩn sau khi sư phụ qua đời.」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-温柔-标准-远景"/>
-      <dialog chara="009">「我，要让素裳成为天下第一。」</dialog>
-      <text>李素裳屏住呼吸，心脏扑通疾跳。</text>
+      <dialog chara="009">「Ta muốn Tố Thường trở thành thiên hạ đệ nhất.」</dialog>
+      <text>Lý Tố Thường nín thở, tim đập thình thịch.</text>
       <dialog chara="009">
-        <p>「素裳要学十年，就待漠北十年；</p>
-        <p>要学二十年，就待二十年。」</p>
+        <p>「Tố Thường cần học mười năm thì ở Mạc Bắc mười năm;</p>
+        <p>cần học hai mươi năm thì ở hai mươi năm.」</p>
       </dialog>
       <motion chara="009" action="img_trans" img="秦素衣-厌恶-标准-远景"/>
-      <text>母亲瞪着父亲，眼神中透着不容置喙的执拗。</text>
+      <text>Mẹ trừng mắt nhìn cha, trong ánh mắt lộ ra vẻ cố chấp không cho phép cãi lại.</text>
       <dialog chara="009">
-        <p>「休想把素裳拴在你的忆剑山庄，她的成就远不止于此，懂么？</p>
-        <p>你要如何我不理会，可是离素裳远点，别妄图干涉我女儿的人生。」</p>
+        <p>「Đừng mơ trói Tố Thường ở Ức Kiếm sơn trang của ông, thành tựu của nó còn xa hơn thế nhiều, hiểu chưa?</p>
+        <p>Ông muốn làm gì ta không quản, nhưng tránh xa Tố Thường ra, đừng hòng can thiệp vào cuộc đời con gái ta.」</p>
       </dialog>
-      <dialog chara="009">「别忘了，你是多亏了谁才重回李家的门楣，才有这身武功和这家业。」</dialog>
+      <dialog chara="009">「Đừng quên, nhờ ai mà ông mới khôi phục được môn hộ Lý gia, mới có thân võ công này và cơ nghiệp này.」</dialog>
       <motion chara="009" action="move" pos="-1500,0" duration="3"/>
       <mono pageend="true">
         <p/>
-        <p>母亲撂下这句话，推门出了大堂。</p>
+        <p>Mẹ buông lại câu ấy, đẩy cửa rời khỏi đại sảnh.</p>
         <p/>
-        <p>李绅站在原处，许久不动，双拳却紧攥得格格作响。</p>
+        <p>Lý Thân đứng yên tại chỗ hồi lâu không động đậy, nhưng hai nắm tay siết chặt đến kêu răng rắc.</p>
         <p/>
-        <p>素裳呆呆坐下，既惊，且喜。</p>
+        <p>Tố Thường ngây người ngồi xuống, vừa kinh ngạc, vừa vui mừng.</p>
       </mono>
       <motion chara="009" action="hide"/>
       <motion chara="010" action="hide"/>
       <bg duration="2" img="忆剑山庄"/>
-      <dialog chara="002">（天下第一……？）</dialog>
-      <text inline="true">她从没想到娘对她有如此之大的期望。</text>
+      <dialog chara="002">（Thiên hạ đệ nhất……?）</dialog>
+      <text inline="true">Nàng chưa từng nghĩ mẹ lại đặt kỳ vọng lớn lao đến thế vào mình.</text>
       <text>
         <p/>
-        <p>这或许只是母亲的随口一语，可是，在女孩幼小的心里，却仿佛照出了一道遥远的，若有若无的光芒。</p>
+        <p>Có lẽ đó chỉ là một câu mẹ buột miệng nói ra, nhưng trong trái tim non nớt của cô bé, nó như rọi lên một tia sáng xa xăm, mờ ảo.</p>
       </text>
-      <dialog chara="002">（我……会成为……天下第一吗？）</dialog>
-      <text>她咽了口吐沫，揉揉眼睛，准备站起身，却赫然瞧见一道素白的身影。</text>
+      <dialog chara="002">（Mình……sẽ trở thành……thiên hạ đệ nhất sao?）</dialog>
+      <text>Nàng nuốt nước bọt, dụi mắt, định đứng dậy thì chợt trông thấy một bóng áo trắng muốt.</text>
       <event action="hide_ui" duration="2"/>
       <cg img="CG_回忆篇_李素裳" duration="2"/>
       <delay t="2"/>
-      <text inline="true">抬头仰望，忆剑山庄的女主人秦素衣正站在她面前。</text>
+      <text inline="true">Ngẩng đầu nhìn lên, nữ chủ nhân Ức Kiếm sơn trang, Tần Tố Y, đang đứng trước mặt nàng.</text>
       <text>
         <p/>
-        <p>母亲虽在微笑，神色中却掩不住悲伤与歉疚。</p>
+        <p>Mẹ tuy đang mỉm cười, nhưng nét mặt không giấu nổi nỗi buồn và áy náy.</p>
       </text>
-      <dialog chara="009">「你都听见了？」</dialog>
-      <dialog chara="002">「嗯……」</dialog>
-      <text>素裳忽然有种冲动，想告诉母亲自己不会让她失望，可话到喉头，终未出口。</text>
-      <dialog chara="009">「对不起。」</dialog>
-      <text>母亲蹲下身，伸手轻揉她的头发。</text>
+      <dialog chara="009">「Con nghe hết rồi à?」</dialog>
+      <dialog chara="002">「Vâng……」</dialog>
+      <text>Tố Thường chợt muốn nói với mẹ rằng mình sẽ không làm mẹ thất vọng, nhưng lời đã lên đến cổ họng, rốt cuộc vẫn không thốt ra.</text>
+      <dialog chara="009">「Xin lỗi con.」</dialog>
+      <text>Mẹ ngồi xổm xuống, đưa tay khẽ xoa tóc nàng.</text>
       <dialog chara="009">
-        <p>「年纪这么小，就要你为了娘去塞外学武……真的难为你了。</p>
-        <p>但娘会把一切都安排好。将来，待你学剑有成，这世上谁也不敢欺负咱们。」</p>
+        <p>「Còn nhỏ thế này đã phải vì mẹ mà ra tận ngoài biên ải học võ……thật làm khó con rồi.</p>
+        <p>Nhưng mẹ sẽ sắp xếp mọi chuyện chu toàn. Sau này, đợi con học kiếm thành tài, trên đời này chẳng ai dám bắt nạt mẹ con ta nữa.」</p>
       </dialog>
       <dialog chara="009">
-        <p>「娘有许许多多苦衷，现在便和你说了，你也不会懂。</p>
-        <p>身在这江湖之中，许多事都由不得自己。可……</p>
-        <p>你要活下去，素裳，你要好好地活着。答应我。」</p>
+        <p>「Mẹ có rất nhiều nỗi khổ tâm, bây giờ có nói với con, con cũng chẳng hiểu được.</p>
+        <p>Thân ở chốn giang hồ, nhiều chuyện chẳng do mình định đoạt. Nhưng……</p>
+        <p>con phải sống, Tố Thường, con phải sống thật tốt. Hứa với mẹ.」</p>
       </dialog>
       <text>
-        <p>小素裳望着母亲的眼睛，有点畏缩地点点头。</p>
-        <p>她还不能理解母亲的话，只能稍稍体会到一些情感，</p>
-        <p>仅仅如此，她就已意识到许多在这个年纪尚不该承受的重任落在自己的肩上。</p>
+        <p>Bé Tố Thường nhìn vào mắt mẹ, hơi rụt rè gật đầu.</p>
+        <p>Nàng vẫn chưa thể hiểu lời mẹ, chỉ có thể phần nào cảm nhận được tình cảm trong đó,</p>
+        <p>nhưng chỉ vậy thôi, nàng đã nhận ra rằng có biết bao trọng trách không nên gánh ở tuổi này đã đặt lên vai mình.</p>
       </text>
-      <notification>传略馆解锁：「秦素衣」</notification>
-      <notification>传略馆解锁：「李绅」</notification>
+      <notification>Thông tin mở khóa: 「Tần Tố Y」</notification>
+      <notification>Thông tin mở khóa: 「Lý Thân」</notification>
       <event action="achievement" aid="d37f324061f2598a"/>
       <event action="achievement" aid="f86512558bbf8ac5"/>
       <event action="hide_ui" duration="2"/>
       <cg duration="2"/>
       <delay t="2"/>
-      <text>秦素衣执起小素裳的手掌，温柔地笑了。</text>
-      <dialog chara="009">「跟我来，娘有一件礼物要送给你。」</dialog>
+      <text>Tần Tố Y nắm lấy bàn tay nhỏ của Tố Thường, dịu dàng mỉm cười.</text>
+      <dialog chara="009">「Đi theo mẹ, mẹ có một món quà muốn tặng con.」</dialog>
       <transition mode="fade" in="3" stop="0.5" out="0.1" color="#000000"/>
     </scene>
   </scripts>
