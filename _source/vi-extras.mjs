@@ -10,7 +10,7 @@ export const NAMES = {
   '枕玉': 'Chẩm Ngọc', '柳君衍': 'Liễu Quân Diễn', '阎世罗': 'Diêm Thế La', '老鹰': 'Lão Ưng',
   '卡莲': 'Kallen', '男子': 'Nam tử', '老鹰-特': 'Lão Ưng', '李素裳-特': 'Lý Tố Thường', '物件': 'Vật phẩm',
 };
-const NAME_FONT = "Charm, 楷体, KaiTi, STKaiti, serif"; // Latin from Charm, Chinese still from KaiTi
+const NAME_FONT = "Be Vietnam Pro, Microsoft YaHei, Arial, sans-serif"; // clean sans for readable dialogue
 
 // ---------- archive entries, by id
 const MA_COMMON = [
