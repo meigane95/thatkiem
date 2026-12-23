@@ -16,7 +16,7 @@
       <event action="show_ui"/>
       <mono inline="true">
         <p/>
-        <p>Những chuyện của mùa xuân năm ấy, đến nay ta vẫn nhớ rõ mồn một.</p>
+        <p>Những chuyện của mùa xuân năm ấy, đến nay mình vẫn nhớ rõ mồn một.</p>
       </mono>
       <event action="hide_ui"/>
       <bg img="太虚山1" duration="3"/>
@@ -27,16 +27,16 @@
         <p/>
         <p>Một trận mưa đổ xuống núi Thái Hư, dai dẳng suốt mười ngày,</p>
       </mono>
-      <mono pageend="true">sư phụ trái hẳn với thường lệ, không ra khỏi cửa, đóng cửa chẳng tiếp khách. Đại sư tỷ và nhị sư tỷ ra ra vào vào chỗ ở của người, chẳng biết bận rộn những gì.</mono>
+      <mono pageend="true">Sư phụ trái hẳn với thường lệ, không ra khỏi cửa, đóng cửa chẳng tiếp khách. Đại sư tỷ và Nhị sư tỷ ra ra vào vào chỗ ở của người, chẳng biết bận rộn những gì.</mono>
       <mono inline="true">
         <p/>
         <p/>
-        <p>Đó là một trận mưa không lớn nhưng triền miên, ta khi ấy còn nhỏ, từng ngỡ rằng mưa xuân cứ thế rơi mãi không ngừng, rơi suốt cả mùa xuân —— nhưng chẳng được mấy hôm, mưa đã dần ngớt.</p>
+        <p>Đó là một trận mưa không lớn nhưng triền miên, mình khi ấy còn nhỏ, từng ngỡ rằng mưa xuân cứ thế rơi mãi không ngừng, rơi suốt cả mùa xuân —— nhưng chẳng được mấy hôm, mưa đã dần ngớt.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>Mưa tạnh rồi, sư phụ bước ra khỏi phòng, dẫn đại sư tỷ xuống núi.</p>
+        <p>Mưa tạnh rồi, Sư phụ bước ra khỏi phòng, dẫn Đại sư tỷ xuống núi.</p>
       </mono>
       <event action="hide_ui"/>
       <motion chara="011" action="show" pos="400,0" img="马彦卿-标准-幼年-远景" duration="1"/>
@@ -52,12 +52,12 @@
       <event action="show_ui"/>
       <mono inline="true">
         <p/>
-        <p>Đại sư tỷ vẫy tay với chúng ta, theo sư phụ bước xuống bậc đá. Hai bóng người mỗi lúc một xa, mỗi lúc một nhỏ, rẽ qua một khúc quanh rồi khuất hẳn.</p>
+        <p>Đại sư tỷ vẫy tay với lại, theo Sư phụ bước xuống bậc đá. Hai bóng người mỗi lúc một xa, mỗi lúc một nhỏ, rẽ qua một khúc quanh rồi khuất hẳn.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>Ta quay người lại, nhìn tam sư tỷ, tứ sư tỷ vừa cùng ra tiễn đang trở về phòng, lưỡng lự chẳng biết có nên theo sau; lục sư huynh bên cạnh níu vạt áo nhị sư tỷ, dường như cũng do dự giống ta.</p>
+        <p>Mình quay người lại, nhìn Tam sư tỷ, Tứ sư tỷ vừa cùng ra tiễn đang trở về phòng, lưỡng lự chẳng biết có nên theo sau; Lục sư huynh bên cạnh níu vạt áo Nhị sư tỷ, dường như cũng do dự giống mình.</p>
       </mono>
       <event action="hide_ui"/>
       <motion chara="004" action="hide"/>
@@ -69,42 +69,42 @@
       <event action="show_ui"/>
       <dialog chara="009">「Sư phụ…… đi…… bao lâu?」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-环视-幼年-中景"/>
-      <text>Ta hỏi nhị sư tỷ.</text>
-      <text>Lúc được sư phụ mang về núi, ta chẳng nhớ gì cả, đến nói thế nào cũng quên mất. Ngay cả bây giờ, ta nói năng vẫn còn rất chậm.</text>
-      <dialog chara="004">「Ta đâu có biết —— ít thì ba năm hôm, nhiều thì vài ba tháng chăng.」</dialog>
+      <text>Mình hỏi Nhị sư tỷ.</text>
+      <text>Lúc được Sư phụ mang về núi, mình chẳng nhớ gì cả, đến nói thế nào cũng quên mất. Ngay cả đến tận bây giờ,  nói năng vẫn còn rất chậm.</text>
+      <dialog chara="004">「Ta không biết —— ít thì ba năm hôm, nhiều thì vài ba tháng chăng.」</dialog>
       <text>Nhị sư tỷ Tô My đáp.</text>
       <motion chara="004" action="img_trans" img="苏湄-凝视-幼年-中景"/>
       <mono pageend="true">
         <p/>
-        <p>Khi sư phụ và đại sư tỷ Lâm Triều Vũ vắng mặt, núi Thái Hư do nhị sư tỷ cai quản. Nàng mới mười ba tuổi mà đã được sư phụ hết mực tin cậy. Trong bảy đệ tử dưới trướng Thái Hư, chỉ có nàng và đại sư tỷ được phép cùng sư phụ ra ngoài.</p>
+        <p>Khi Sư phụ và Đại sư tỷ Lâm Triều Vũ vắng mặt, núi Thái Hư do Nhị sư tỷ cai quản. Sư tỷ mới mười ba tuổi mà đã được Sư phụ hết mực tin cậy. Trong bảy đệ tử dưới trướng Thái Hư, chỉ có Nhị sư tỷ và Đại sư tỷ được phép cùng sư phụ ra ngoài.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p>Một sư tỷ như thế, giờ đây đang lặng lẽ không chút biểu cảm, dõi mắt về phía rừng núi xa xa.</p>
         <p/>
-        <p>Nhìn theo ánh mắt nàng, ta chẳng thấy gì cả. [em italic]Nhưng có lẽ nàng nhìn thấy được điều gì đó,[/em] ta nghĩ: không chừng nàng đang dõi theo bóng sư phụ và tỷ tỷ Triều Vũ, từng bước một xa dần.</p>
+        <p>Nhìn theo ánh mắt sư tỷ, mình chẳng thấy gì cả. [em italic]Nhưng có lẽ sư tỷ nhìn thấy được điều gì đó,[/em] mình nghĩ: không chừng sư tỷ đang dõi theo bóng sư phụ và tỷ tỷ Triều Vũ, từng bước một xa dần.</p>
       </mono>
       <motion chara="004" action="img_trans" img="苏湄-标准-幼年-中景"/>
       <dialog chara="004">「Muội muốn xuống núi không?」</dialog>
-      <text>Bất thình lình, nhị sư tỷ hỏi.</text>
+      <text>Bất thình lình, Nhị sư tỷ hỏi.</text>
       <motion chara="004" action="img_trans" img="苏湄-笑-幼年-中景"/>
       <dialog chara="009">「Ơ…… muội……」</dialog>
       <dialog chara="004">「…… Có gì mà ngạc nhiên. Sáu đứa chúng ta đứa nào cũng nhảy nhót tung tăng, chẳng lẽ cứ bí bách trong núi đến tận lúc trưởng thành sao? Nếu muội thấy chán chỗ này rồi thì cứ nói với ta, ta dẫn muội ra ngoài dạo một vòng.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-认真-幼年-中景"/>
-      <dialog chara="009">「Nhưng…… sư phụ……」</dialog>
-      <text>Chỉ có Lâm Triều Vũ và Tô My mới được xuống núi, đó dường như là một quy củ ngầm.</text>
-      <dialog chara="004">「Ồ, chắc người cũng biết thôi.」</dialog>
+      <dialog chara="009">「Nhưng…… Sư phụ……」</dialog>
+      <text>Chỉ có Lâm Triều Vũ và Tô My mới được xuống núi, đó dường như là một quy luật ngầm.</text>
+      <dialog chara="004">「Ồ, chắc Người rồi cũng biết thôi.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-环视-幼年-中景"/>
       <dialog chara="004">
-        <p>「Có điều, sư phụ sẽ không để tâm đâu; bọn trẻ lớn rồi, sớm muộn gì cũng phải ra ngoài mở mang tầm mắt. Nhưng thế giới bên ngoài hiểm ác hơn nhiều đấy, võ công cái thế làm sao địch nổi lòng người độc ác?</p>
-        <p>Hoặc để mấy sư muội lén chuồn ra ngoài gây họa, hoặc để ta dẫn đi trông chừng —— nghĩ hẳn sư phụ cũng sẽ chọn vế sau thôi.」</p>
+        <p>「Có điều, Sư phụ sẽ không để tâm đâu; bọn trẻ lớn rồi, sớm muộn gì cũng phải ra ngoài mở mang tầm mắt. Nhưng thế giới bên ngoài hiểm ác hơn nhiều đấy, võ công cái thế làm sao địch nổi lòng người độc ác?</p>
+        <p>Hoặc để mấy sư muội lén chuồn ra ngoài gây họa, hoặc để ta dẫn đi trông chừng —— nghĩ hẳn Sư phụ cũng sẽ chọn vế sau thôi.」</p>
       </dialog>
       <mono inline="true">
         <p/>
-        <p>Nghe thì thấy lời nhị sư tỷ nói thật nhẹ nhàng, như đã liệu trước mọi bề.</p>
+        <p>Nghe thì thấy lời Nhị sư tỷ nói thật nhẹ nhàng, như đã liệu trước mọi bề.</p>
       </mono>
-      <mono inline="true">Một việc trái với lẽ thường, qua miệng nàng lại hóa ra thuận lý thành chương đến thế, ngay cả ta cũng bất giác có phần tin phục.</mono>
-      <mono pageend="true">Xuống núi…… à, ta đến núi Thái Hư đã ba tháng, từng viên gạch mảnh ngói, từng ngọn cỏ gốc cây nơi đây đều chẳng còn mới mẻ, dần trở nên tẻ nhạt vô vị. Những chuyện trước khi bái sư, ta đều không nhớ nữa, ngọn núi Thái Hư này chính là cả thế giới mà ta biết, còn bên ngoài nó……</mono>
+      <mono inline="true">Một việc trái với lẽ thường, qua miệng Sư tỷ lại hóa ra thuận lý thành chương đến thế, ngay cả mình cũng bất giác có phần tin phục.</mono>
+      <mono pageend="true">Xuống núi…… à, mình đến núi Thái Hư đã ba tháng, từng viên gạch mảnh ngói, từng ngọn cỏ gốc cây nơi đây đều chẳng còn mới mẻ, dần trở nên tẻ nhạt vô vị. Những chuyện trước khi bái sư, mình đều không nhớ nữa, ngọn núi Thái Hư này chính là cả thế giới mà mình biết, còn bên ngoài nó……</mono>
       <motion chara="004" action="hide"/>
       <motion chara="009" action="hide"/>
       <bgm looptimes="0"/>
@@ -121,7 +121,7 @@
       <mono pageend="true">
         <p/>
         <p/>
-        <p>Câu nói buột miệng của nhị sư tỷ trôi vào tâm trí, bỗng nhiên, ta nhớ đến bờ biển.</p>
+        <p>Câu nói buột miệng của Nhị sư tỷ trôi vào tâm trí, bỗng nhiên, mình nhớ đến bờ biển.</p>
       </mono>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <cg img="CG_回忆篇_秦素衣"/>
@@ -134,26 +134,26 @@
       <mono pageend="true">
         <p/>
         <p/>
-        <p>Khi ấy, sư phụ đang làm gì nhỉ?</p>
+        <p>Khi ấy, Sư phụ đang làm gì nhỉ?</p>
       </mono>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <bg img="PureBlack"/>
       <cg/>
-      <text>Thân thể ta bắt đầu run rẩy, cơn run lạ lùng này chẳng biết từ đâu tới, hoàn toàn không sao kìm nén. Ta cúi đầu, ôm chặt lấy hai cánh tay mình……</text>
+      <text>Thân thể mình bắt đầu run rẩy, cơn run lạ lùng này chẳng biết từ đâu tới, hoàn toàn không sao kìm nén. Mình cúi đầu, ôm chặt lấy hai cánh tay mình……</text>
       <dialog chara="099">「Này ——」</dialog>
       <text>(Sư phụ không làm việc vô nghĩa, cho nên đừng nhớ lại, đừng nhớ lại.)</text>
       <dialog chara="099">「Này!」</dialog>
       <transition mode="dissolve" in="1" stop="0.5" out="1" color="#FFFFFF"/>
       <bg img="太虚山1"/>
       <motion chara="004" action="show" pos="center" img="苏湄-哀伤-幼年-近景"/>
-      <text>Tiếng gọi lớn của nhị sư tỷ làm ta bừng tỉnh. Tô My ngồi xổm trước mặt ta, căng thẳng trừng mắt nhìn ta.</text>
+      <text>Tiếng gọi lớn của Nhị sư tỷ làm mình bừng tỉnh. Tô My ngồi xổm trước mặt , căng thẳng trừng mắt nhìn.</text>
       <bgm id="月下昆仑（慢灵）"/>
       <dialog chara="004">「Muội không sao chứ?」</dialog>
       <dialog chara="009">「Không sao……」</dialog>
       <motion chara="004" action="hide"/>
       <motion chara="004" action="show" pos="left" img="苏湄-凝视-幼年-中景"/>
       <motion chara="009" action="show" pos="right" img="秦素衣-笑-幼年-中景"/>
-      <text>Ta lắc đầu. Tô My thở hắt ra, rõ ràng đã nhẹ nhõm.</text>
+      <text>Mình lắc đầu. Tô My thở hắt ra, rõ ràng đã nhẹ nhõm.</text>
       <motion chara="004" action="img_trans" img="苏湄-宿命-幼年-中景"/>
       <dialog chara="004">「Xin lỗi, ta không nên…… haiz, thật ra là còn quá sớm. Muội vừa mới nhập môn, đến ở trên núi còn chưa quen nữa mà.」</dialog>
       <dialog chara="009">「Không đâu, sư tỷ…… cảm ơn.」</dialog>
@@ -162,30 +162,30 @@
       <dialog chara="004">「Muội sợ à?」</dialog>
       <text>Nhị sư tỷ hỏi,</text>
       <dialog chara="004">「Muội sợ thế giới bên ngoài sao?」</dialog>
-      <text>Không sợ. Ta muốn nói vậy. Thế nhưng, ta lại gật đầu.</text>
+      <text>Không sợ. Mình muốn nói vậy. Thế nhưng, mình lại gật đầu.</text>
       <motion chara="004" action="img_trans" img="苏湄-凝视-幼年-中景"/>
       <dialog chara="004">「Ra vậy.」</dialog>
       <text>Tô My trầm ngâm,</text>
       <motion chara="004" action="img_trans" img="苏湄-笑-幼年-中景"/>
-      <dialog chara="004" inline="true">「Thế thì, muội cứ ở bên cạnh sư phụ là được.</dialog>
-      <dialog chara="004">Ta sẽ đi nói với sư phụ…… nếu muội muốn rời núi, ta sẽ xin sư phụ dẫn muội theo.」</dialog>
+      <dialog chara="004" inline="true">「Thế thì, muội cứ ở bên cạnh Sư phụ là được.</dialog>
+      <dialog chara="004">Ta sẽ đi nói với Sư phụ…… nếu muội muốn rời núi, ta sẽ xin sư phụ dẫn muội theo.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-环视-幼年-中景"/>
       <dialog chara="009">「Không… không muốn!」</dialog>
-      <text>Ta vội xua tay. Sao có thể đem chuyện vặt vãnh thế này đi làm phiền sư phụ? Nhưng dáng vẻ ra sức từ chối của ta, trong mắt nhị sư tỷ lại mang một ý nghĩa khác.</text>
+      <text>Mình vội xua tay. Sao có thể đem chuyện vặt vãnh thế này đi làm phiền sư phụ? Nhưng dáng vẻ ra sức từ chối của mình, trong mắt Nhị sư tỷ lại mang một ý nghĩa khác.</text>
       <motion chara="004" action="img_trans" img="苏湄-宿命-幼年-中景"/>
       <dialog chara="004">「Vậy sao? Thế thì cũng tùy muội. Nhưng Tố Y à, muội không thể ở mãi trên ngọn núi này được…… đó không phải là giá trị của muội và ta.」</dialog>
       <dialog chara="004">「Sớm hay muộn, muội cũng sẽ hiểu điều này: con người nếu không có giá trị, thì sẽ chẳng có được gì cả. Muội và ta, chúng ta chỉ có ra khỏi núi Thái Hư này……」</dialog>
-      <text>Giọng nàng dần dần nhỏ lại.</text>
+      <text>Giọng Sư tỷ dần dần nhỏ lại.</text>
       <dialog chara="004">「…… chỉ có ra khỏi núi Thái Hư này.」</dialog>
-      <text inline="true">Víu —— ta nghe thấy một âm thanh lạ, hóa ra là sư tỷ vừa huýt sáo một tiếng.</text>
+      <text inline="true">Víu —— mình nghe thấy một âm thanh lạ, hóa ra là Sư tỷ vừa huýt sáo một tiếng.</text>
       <text>
         <p/>
-        <p>Nàng nhìn ta, như có điều muốn nói mà lại ngừng, ngập ngừng một thoáng mới mở lời:</p>
+        <p>Sư tỷ nhìn mình, như có điều muốn nói mà lại ngừng, ngập ngừng một thoáng mới mở lời:</p>
       </text>
       <dialog chara="004" inline="true">「…… Thế giới bên ngoài rất đáng sợ. Vừa tàn khốc vừa hiểm nguy, tuyệt chẳng phải chốn yên vui như nơi đây;</dialog>
       <dialog chara="004">nhưng nó cũng rất tuyệt diệu.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-认真-幼年-中景"/>
-      <dialog chara="004">「Đừng sợ, Tố Y, chỉ cần ở bên cạnh sư phụ, mọi đáng sợ, tàn khốc và hiểm nguy đều sẽ tránh xa muội.」</dialog>
+      <dialog chara="004">「Đừng sợ, Tố Y, chỉ cần ở bên cạnh Sư phụ, mọi đáng sợ, tàn khốc và hiểm nguy đều sẽ tránh xa muội.」</dialog>
       <dialog chara="004">「Chỉ cần ở bên cạnh sư phụ, muội sẽ chẳng phải sợ gì cả.」</dialog>
       <bgm looptimes="0"/>
       <event action="hide_ui"/>
@@ -216,7 +216,7 @@
       <mono pageend="true">
         <p/>
         <p/>
-        <p>Sau lưng ta, ngọn lửa lớn vẫn đang hừng hực cháy, ánh lửa ngút trời khiến núi Thái Hư sáng rực như ban ngày; trong rừng núi xa xa vang lên lác đác tiếng người, hẳn là vì trận hỏa hoạn này mà bá tánh các thôn trấn lân cận đều đã đổ xô tới? Còn cả những kẻ tầm tiên, bọn họ lúc nào cũng quanh quẩn dưới chân núi, giờ này, kẻ nào chân nhanh có lẽ đã ở gần đây rồi……</p>
+        <p>Sau lưng mình, ngọn lửa lớn vẫn đang hừng hực cháy, ánh lửa ngút trời khiến núi Thái Hư sáng rực như ban ngày; trong rừng núi xa xa vang lên lác đác tiếng người, hẳn là vì trận hỏa hoạn này mà bá tánh các thôn trấn lân cận đều đã đổ xô tới? Còn cả những kẻ tầm tiên, bọn họ lúc nào cũng quanh quẩn dưới chân núi, giờ này, kẻ nào chân nhanh có lẽ đã ở gần đây rồi……</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -227,7 +227,7 @@
       </mono>
       <mono inline="true">
         <p/>
-        <p>Nếu là ngày thường, đám đông ồn ã chỉ khiến ta thấy yên lòng; nhưng giờ phút này, ta chẳng muốn gặp ai, cũng sợ gặp phải bất kỳ ai. Ta không thể để bất cứ ai nhìn thấy ta, không thể để bất cứ ai biết được ——</p>
+        <p>Nếu là ngày thường, đám đông ồn ã chỉ khiến mình thấy yên lòng; nhưng giờ phút này, mình chẳng muốn gặp ai, cũng sợ gặp phải bất kỳ ai. Mình không thể để bất cứ ai nhìn thấy, không thể để bất cứ ai biết được ——</p>
       </mono>
       <mono inline="true">
         <p/>
@@ -249,34 +249,34 @@
         <p/>
         <p/>
         <p/>
-        <p>—— thi thể của tiên nhân.</p>
+        <p>—— thi thể của Tiên Nhân.</p>
       </mono>
-      <text>[em italic](Nếu có người nhìn thấy ta, nếu nhị sư tỷ biết được…… ta sẽ ra sao?)[/em]</text>
+      <text>[em italic](Nếu có người nhìn thấy , nếu Nhị sư tỷ biết được…… mình sẽ ra sao?)[/em]</text>
       <text>Tiếng người huyên náo đến gần. Ánh lửa chập chờn trong rừng xa, tựa đom đóm soi đêm.</text>
-      <text>—— Ta sợ lắm.</text>
+      <text>—— Mình sợ lắm.</text>
       <mono inline="true">
         <p/>
-        <p>Lòng ta rối như tơ vò.</p>
+        <p>Lòng mình rối như tơ vò.</p>
       </mono>
-      <mono inline="true">Lúc sư phụ chết, ta dường như nghe thấy tiếng kiếm tâm vỡ nát —— kinh hãi, hối hận và đau đớn đã đập tan tâm Chỉ Thủy mà ta dày công tôi luyện bao năm, nhưng trong cơn hoảng loạn ta lại chẳng hề nhận ra……</mono>
-      <mono pageend="true">Mãi đến giờ phút này, ta mới mơ hồ hiểu được: nó đã tan nát hoàn toàn, không bao giờ ngưng tụ lại được nữa.</mono>
+      <mono inline="true">Lúc sư phụ chết, mình dường như nghe thấy tiếng Kiếm Tâm vỡ nát —— kinh hãi, hối hận và đau đớn đã đập tan tâm Chỉ Thủy mà mình dày công tôi luyện bao năm, nhưng trong cơn hoảng loạn mình lại chẳng hề nhận ra……</mono>
+      <mono pageend="true">Mãi đến giờ phút này, mình mới mơ hồ hiểu được: nó đã tan nát hoàn toàn, không bao giờ ngưng tụ lại được nữa.</mono>
       <transition mode="clock" in="0.3" stop="0.3" out="0.3" color="#000000"/>
       <delay t="0.3"/>
       <se id="01-34男沙地重摔"/>
       <motion chara="-4" action="shake" duration="0.3" range="300" direction="default"/>
       <mono inline="true">
         <p/>
-        <p>Dưới chân lảo đảo, ta ngã nhào xuống đất, người trong lòng tuột khỏi tay, lăn sang một bên.</p>
+        <p>Dưới chân lảo đảo, mình té ngã nhào xuống đất, người trong lòng tuột khỏi tay, lăn sang một bên.</p>
       </mono>
       <mono inline="true">
         <p/>
         <p/>
-        <p>Mặt đất là lớp bùn đất xốp mềm cùng cỏ xanh tỏa hương non dịu, ta không cảm thấy đau.</p>
+        <p>Mặt đất là lớp bùn đất xốp mềm cùng cỏ xanh tỏa hương non dịu, mình không cảm thấy đau.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>Ta vươn tay nắm lấy di thể của sư phụ, ngón tay siết lấy một khúc thịt người lạnh băng, đã không còn hơi thở —— đó là cổ tay của sư phụ, ôi, chân tiên Xích Diên thiên hạ vô địch……</p>
+        <p>Mình vươn tay ôm lấy di thể của sư phụ, ngón tay siết lấy một khúc thịt người lạnh băng, đã không còn hơi thở —— đó là cổ tay của Sư phụ, ôi, chân tiên Xích Diên thiên hạ vô địch……</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -291,11 +291,11 @@
       <mono inline="true">
         <p/>
         <p/>
-        <p>Có thứ gì đó rơi xuống đầu, xuống vai ta, tựa như nước mưa, thật ra chỉ là tro tàn.</p>
+        <p>Có thứ gì đó rơi xuống đầu, xuống vai mình, tựa như nước mưa, thật ra chỉ là tro tàn.</p>
       </mono>
-      <mono inline="true">Ta bế sư phụ lên, cẩn thận bước xuống núi.</mono>
-      <mono inline="true">Ta thầm nghĩ: sư phụ đã chết rồi, nhưng người là tiên nhân, tiên nhân bất tử bất diệt. Ta nghĩ như thế, là vì trong lòng ta sợ hãi. Ta sợ sư tỷ, sợ người ngoài, sợ tội nghiệt, sợ kiếp sau, sợ tương lai, sợ cả hiện tại……</mono>
-      <mono pageend="true">Những điều ta sợ hãi nhiều đến thế, như tro tàn bay lả tả trên trời, như ánh đèn đêm lay động trên đường núi, dày đặc chi chít, từ bốn phương tám hướng rơi xuống người ta.</mono>
+      <mono inline="true">Mình bế sư phụ lên, cẩn thận bước xuống núi.</mono>
+      <mono inline="true">Mình thầm nghĩ: Sư phụ đã chết rồi, nhưng người là Tiên Nhân, Tiên Nhân bất tử bất diệt. Mình nghĩ như thế, là vì trong lòng sợ hãi. Mình sợ sư tỷ, sợ người ngoài, sợ tội nghiệt, sợ kiếp sau, sợ tương lai, sợ cả hiện tại……</mono>
+      <mono pageend="true">Những điều bản thân sợ hãi nhiều đến thế, như tro tàn bay lả tả trên trời, như ánh đèn đêm lay động trên đường núi, dày đặc chi chít, từ bốn phương tám hướng rơi xuống người.</mono>
       <mono inline="true">
         <p/>
         <p/>
@@ -306,11 +306,11 @@
         <p/>
         <p>Chỉ cần ở bên cạnh sư phụ……</p>
       </mono>
-      <text>Ta ôm sư phụ, tiếp tục bước đi, cẩn thận từng chút, cẩn thận từng chút, tránh khỏi tất cả mọi người.</text>
+      <text>Mình ôm sư phụ, tiếp tục bước đi, cẩn thận từng chút, cẩn thận từng chút, tránh khỏi tất cả mọi người.</text>
       <mono pageend="true">
         <p/>
         <p/>
-        <p>Chỉ cần ở bên cạnh sư phụ, ta sẽ chẳng phải sợ gì cả.</p>
+        <p>Chỉ cần ở bên cạnh sư phụ, mình sẽ chẳng phải sợ gì cả.</p>
       </mono>
       <transition mode="fade" in="2" stop="0.5" out="0" color="#000000"/>
       <bgm looptimes="0"/>

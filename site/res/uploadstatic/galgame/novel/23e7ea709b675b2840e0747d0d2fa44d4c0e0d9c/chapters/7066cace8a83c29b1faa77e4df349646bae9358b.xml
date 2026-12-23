@@ -7,7 +7,7 @@
       <bg img="PureBlack"/>
       <mono>
         <p/>
-        <p>Khi Lý Tố Thường chào đời, nàng chỉ nặng hai cân ba lạng, xấp xỉ sức nặng của một thanh kiếm.</p>
+        <p>Khi Lý Tố Thường chào đời, cô bé chỉ nặng hai cân ba lạng, xấp xỉ cân nặng của một thanh kiếm.</p>
         <p>Người trong sơn trang trông thấy đều lắc đầu ngán ngẩm, phụ thân Lý Thân lại càng thẳng thừng nói với mẫu thân:</p>
         <p/>
         <p>「Đứa bé này không nuôi nổi đâu.」</p>
@@ -20,7 +20,7 @@
         <p/>
         <p>「Tố Thường không sống được, đó là số mệnh của nó.</p>
         <p>Ta không oán mệnh, nhưng cũng đừng mơ ta mang thai đứa thứ hai;</p>
-        <p>Lý gia nhà ngươi nếu tuyệt hậu, cũng là số mệnh an bài.」</p>
+        <p>Lý gia nhà ngươi nếu tuyệt tự tuyệt tôn, thì đó là số mệnh an bài.」</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -40,7 +40,7 @@
         <p/>
         <p>Tiểu Bán Tiên làm bộ bấm quyết niệm chú, đi vòng quanh Tố Thường ngắm nghía hồi lâu, rồi cao giọng nói:</p>
         <p/>
-        <p>「Thiếu trang chủ trời sinh kiếm thai, mệnh cách phi phàm, là rồng phượng trong loài người, mang tướng chí tôn!」</p>
+        <p>「Thiếu trang chủ trời thiên sinh kiếm thế, mệnh cách phi phàm, là rồng phượng trong loài người, mang tướng chí tôn!」</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -50,7 +50,7 @@
         <p/>
         <p>Thế nhưng nhân vật chính của bữa tiệc lại không có mặt.</p>
         <p/>
-        <p>Đệ tử chân chính của 「tiên nhân」, Tần Tố Y, lạnh lùng nhìn màn kịch hạ màn, rồi bế con gái nhỏ bỏ đi.</p>
+        <p>Đệ tử chân chính của「Tiên nhân」, Tần Tố Y, lạnh lùng nhìn màn kịch hạ màn, rồi bế con gái nhỏ bỏ đi.</p>
         <p/>
         <p>Nàng trở về phòng ngủ, đặt con gái ngồi lên tấm đệm mềm, bên cạnh bày mấy thanh kiếm gỗ nhỏ.</p>
         <p/>
@@ -67,7 +67,7 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Bé Tố Thường tự thấy mình luyện công rất chăm chỉ, Ức Tâm Kiếm Pháp gia truyền cũng nắm khá vững, vậy mà mẹ vẫn một lòng muốn đưa nàng đến đại mạc 「bái sư」.</p>
+        <p>Bé Tố Thường tự thấy mình luyện công rất chăm chỉ, Ức Tâm Kiếm Pháp gia truyền cũng nắm khá vững, vậy mà mẹ vẫn một lòng muốn đưa nàng đến Đại Mạc 「Bái sư」.</p>
         <p/>
         <p>Chuyện này, bé Tố Thường chỉ khóc lóc làm mình làm mẩy chiếu lệ một chút rồi thôi.</p>
         <p>Nàng vốn còn nhỏ, chẳng có khái niệm gì về Mạc Bắc, Nam Cương, cũng chẳng biết xa nhà nghìn dặm là mùi vị thế nào.</p>
@@ -75,7 +75,7 @@
       <cg duration="2"/>
       <mono pageend="true">
         <p/>
-        <p>Vài ngày sau khi định xong chuyến đi đại mạc, Thạch Nghiễn đạo nhân đức cao vọng trọng vùng Thiểm Trung đến Ức Kiếm sơn trang làm khách. Khách quý ghé thăm, phụ thân không cho Tố Thường chạy lung tung, sai nhũ mẫu dẫn nàng ra hậu viện luyện kiếm.</p>
+        <p>Vài ngày sau khi định xong chuyến đi Đại Mạc, Thạch Nghiễn Đạo Nhân đức cao vọng trọng vùng Thiểm Trung đến Ức Kiếm Sơn Trang làm khách. Khách quý ghé thăm, phụ thân không cho Tố Thường chạy lung tung, sai nhũ mẫu dẫn nàng ra hậu viện luyện kiếm.</p>
         <p/>
         <p>Nhũ mẫu đã lớn tuổi, chân cẳng không tốt, Tố Thường nhân lúc bà không để ý lẻn ra khỏi hậu viện, hào hứng nấp ở chỗ quen thuộc nhìn trộm đại sảnh.</p>
       </mono>
@@ -93,33 +93,33 @@
         <p>Lý Thân mỉm cười chắp tay, hàn huyên vài câu rồi ngồi xuống thưởng trà, để vợ tiếp tục câu chuyện.</p>
       </mono>
       <motion chara="010" action="move" pos="left" duration="1"/>
-      <mono>Bởi ông hiểu rất rõ, Ức Kiếm sơn trang to lớn này có được danh tiếng lẫy lừng trên giang hồ, nguyên do không nằm ở Lý Thân ông.</mono>
+      <mono>Bởi ông hiểu rất rõ, Ức Kiếm Sơn Trang to lớn này có được danh tiếng lẫy lừng trên giang hồ, nguyên do không nằm ở Lý Thân ông.</mono>
       <event action="hide_ui" duration="3"/>
       <motion chara="009" action="show" pos="right" duration="3" img="秦素衣-标准-标准-远景"/>
       <delay t="3"/>
       <event action="show_ui"/>
       <mono pageend="true">
         <p/>
-        <p>——Mà nằm ở vợ ông, đệ tử thứ bảy của thượng tiên Xích Diên chân nhân núi Thái Hư, 「Nhiễm Hương Kiếm」 Tần Tố Y.</p>
+        <p>——Mà nằm ở vợ ông, đệ tử thứ bảy của Thượng Tiên Xích Diên Chân Nhân núi Thái Hư, 「Nhiễm Hương Kiếm」 Tần Tố Y.</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Nhớ năm xưa, khi Xích Diên chân nhân chưa phi thăng, nếu bàn về người cầm trịch võ lâm Thần Châu, tuyệt không ai nghĩ đến người thứ hai.</p>
-        <p>Giang hồ đồn rằng Xích Diên là chân tiên hạ phàm, trường sinh bất tử, dung nhan bất lão, võ công tạo nghệ càng là chấn cổ thước kim.</p>
+        <p>Nhớ năm xưa, khi Xích Diên Chân Nhân chưa về trời, nếu bàn về người cầm trịch võ lâm Thần Châu, tuyệt không ai nghĩ đến người thứ hai.</p>
+        <p>Giang hồ đồn rằng Xích Diên là tiên hạ phàm, trường sinh bất tử, dung nhan bất lão, võ công vô địch thiên hạ không ai sánh bằng.</p>
         <p/>
-        <p>Nào ngờ mười năm trước, núi Thái Hư bỗng rực rỡ kim quang, tiên nhân cưỡi hạc phi thăng mà đi, một mồi lửa phàm thiêu núi Thái Hư thành bình địa.</p>
-        <p>Võ lâm chấn động, ai ai cũng muốn biết vì cớ gì tiên nhân trấn giữ nhân gian nghìn năm, lại một sớm bạch nhật phi thăng?</p>
+        <p>Nào ngờ mười năm trước, núi Thái Hư bỗng rực rỡ ánh sáng, Tiên Nhân cưỡi hạc mà đi, một mồi lửa phàm thiêu núi Thái Hư thành bình địa.</p>
+        <p>Võ lâm chấn động, ai ai cũng muốn biết vì cớ gì Tiên Nhân trấn giữ nhân gian nghìn năm lại rời đi như vậy?</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Tiên nhân đã rời thế gian, lời giải cho câu hỏi ấy đành trông vào bảy đồ đệ của người — 「Thái Hư Thất Kiếm」.</p>
+        <p>Tiên Nhân đã rời thế gian, lời giải cho câu hỏi ấy đành trông vào bảy đồ đệ của người — 「Thái Hư Thất Kiếm」.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p>Keng——</p>
-        <p>Lão đạo sĩ nhấp một ngụm trà, gõ nắp chén lên miệng chén, nói vài chuyện vặt vãnh trong võ lâm trước, rốt cuộc vẫn lái câu chuyện về phía tiên nhân.</p>
+        <p>Lão đạo sĩ nhấp một ngụm trà, gõ nắp chén lên miệng chén, nói vài chuyện vặt vãnh trong võ lâm trước, rốt cuộc vẫn lái câu chuyện về phía Tiên Nhân.</p>
         <p/>
-        <p>「Không dám giấu Tần nữ hiệp, thuở trẻ bần đạo từng được lệnh sư trượng nghĩa ra tay tương trợ, đến nay vẫn ghi lòng tạc dạ, chỉ hận không thể đích thân nói lời cảm tạ. Ôi, chẳng biết ngày nào Xích Diên chân nhân mới lại hạ phàm.」</p>
+        <p>「Không dám giấu Tần nữ hiệp, thuở trẻ bần đạo từng được Lệnh sư trượng nghĩa ra tay tương trợ, đến nay vẫn ghi lòng tạc dạ, chỉ hận không thể đích thân nói lời cảm tạ. Ôi, chẳng biết ngày nào Xích Diên Chân Nhân mới lại hạ phàm.」</p>
       </mono>
       <motion chara="009" action="img_trans" img="秦素衣-温柔-标准-远景"/>
       <mono pageend="true">
@@ -128,7 +128,7 @@
         <p/>
         <p>「Chuyện thần tiên, phàm nhân sao có thể đoán được? Đạo trưởng nếu có tiên duyên, ngày sau ắt có lúc tương phùng.」</p>
         <p/>
-        <p>Đạo nhân cười lớn, liên tục gật gù phải phải, không nhắc đến Xích Diên chân nhân thêm nửa câu.</p>
+        <p>Đạo nhân cười lớn, liên tục gật gù phải phải, không nhắc đến Xích Diên Chân Nhân thêm nửa câu.</p>
       </mono>
       <motion chara="010" action="hide"/>
       <motion chara="009" action="hide"/>
@@ -139,7 +139,7 @@
         <p>Phụ thân tiễn khách ra khỏi sơn trang, lúc trở về sắc mặt u ám.</p>
       </mono>
       <motion chara="010" action="show" pos="right" img="李绅-邪笑-标准-中景"/>
-      <dialog chara="010">「Bà đoán xem lão già ấy đến làm gì? Ta nói cho bà biết, lão nhắm vào Thái Hư kiếm khí của chúng ta đấy.」</dialog>
+      <dialog chara="010">「Nàng đoán xem lão già ấy đến đây làm gì? Ta nói cho nàng biết, lão chắc chắn nhắm vào Thái Hư Kiếm Khí của chúng ta đấy.」</dialog>
       <motion chara="009" action="show" pos="left" img="秦素衣-冷漠-标准-中景"/>
       <dialog chara="009">「……Của chúng ta?」</dialog>
       <motion chara="010" action="img_trans" img="李绅-阴沉-标准-中景"/>
@@ -147,105 +147,105 @@
         <p/>
         <p>Lý Tố Thường giật mình trước vẻ khinh miệt trong lời mẹ.</p>
         <p/>
-        <p>Trong ký ức của nàng, cha mẹ lúc nào cũng thân mật, giống như……mọi cặp vợ chồng khác.</p>
+        <p>Trong ký ức của cô bé, cha mẹ lúc nào cũng thân mật, giống như……mọi cặp vợ chồng khác.</p>
         <p/>
         <p>Nàng chưa từng thấy cha mẹ nói chuyện với nhau như thế.</p>
       </mono>
       <motion chara="009" action="img_trans" img="秦素衣-阴沉-标准-中景"/>
       <dialog chara="009">
-        <p>「Nếu lão là 『lão già』 thèm muốn Thái Hư kiếm khí……</p>
-        <p>thì ông là gì?」</p>
+        <p>「Nếu hắn là 『Lão Già』 thèm muốn Thái Hư Kiếm Khí……</p>
+        <p>thì nhà ngươi là gì?」</p>
       </dialog>
       <motion chara="010" action="img_trans" img="李绅-标准-标准-中景"/>
-      <dialog chara="010">「Ta? Tố Y, ta……ta đối với bà một lòng chân thành, có nhật nguyệt chứng giám——」</dialog>
+      <dialog chara="010">「Ta? Tố Y, ta……ta đối với nàng một lòng chân thành, có nhật nguyệt chứng giám——」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-温柔-标准-中景"/>
       <dialog chara="009">「Bảo nhật nguyệt bớt bận tâm đi, ta không còn là cô bé năm ấy nữa.」</dialog>
       <text>Tần Tố Y thản nhiên nói:</text>
       <motion chara="009" action="img_trans" img="秦素衣-苦笑-标准-中景"/>
-      <dialog chara="009">「Năm đó ông cứu ta thoát nạn, đối xử với ta rất tốt, tốt đến mức ta bằng lòng gả cho ông, tốt đến mức ta đồng ý dạy ông Thái Hư kiếm khí; dù đó là giả tình giả ý hay chân tình thật lòng——ta cũng không để tâm.」</dialog>
+      <dialog chara="009">「Năm đó ngươi cứu ta thoát nạn, đối xử với ta rất tốt, tốt đến mức ta nhận lời làm vợ ngươi, tốt đến mức ta đồng ý dạy nhà ngươi Thái Hư Kiếm Khí; dù đó là giả tình giả ý hay chân tình thật lòng——ta cũng không để tâm.」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-冷漠-标准-中景"/>
       <dialog chara="009">
-        <p>「Nhưng thời gian lâu dần, lòng dạ thế nào rốt cuộc cũng chẳng giấu được. Còn nhớ lúc ông không luyện thành kiếm tâm đã nói những gì không? Mấy năm nay lại làm những gì? Lý Thân, ta với ông dù sao cũng là vợ chồng một thời, chẳng cần làm bộ làm tịch vô ích nữa.</p>
-        <p>Ông cứu ta là giả, yêu ta là giả, muốn Thái Hư kiếm khí mới là thật.」</p>
+        <p>「Nhưng thời gian lâu dần, lòng dạ thế nào rốt cuộc cũng chẳng giấu được. Còn nhớ lúc ngươi không luyện thành Kiếm Tâm đã nói những gì không? Mấy năm nay lại làm những gì? Lý Thân, ta với ngươi dù sao cũng là vợ chồng một thời, chẳng cần làm bộ làm tịch vô ích nữa.</p>
+        <p>Ngươi cứu ta là giả, yêu ta là giả, chỉ có muốn Thái Hư Kiếm Khí mới là thật.」</p>
       </dialog>
       <motion chara="010" action="img_trans" img="李绅-冷漠-标准-中景"/>
       <dialog chara="010">「Tố Y……」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-苦笑-标准-中景"/>
-      <dialog chara="009">「Hừ, thôi bỏ đi, chuyện đó có gì quan trọng. Nói chuyện của ông đi.」</dialog>
+      <dialog chara="009">「Hừ, thôi bỏ đi, chuyện đó có gì quan trọng. Nói chuyện của nhà ngươi đi.」</dialog>
       <text>Phụ thân im lặng một lúc.</text>
       <motion chara="010" action="img_trans" img="李绅-阴沉-标准-中景"/>
       <dialog chara="010">
-        <p>「Thất phu vô tội, hoài bích kỳ tội. Bà mang trong mình kỳ công Thái Hư kiếm khí, kẻ dòm ngó trên giang hồ không phải ít.</p>
-        <p>Hiện giờ uy danh Xích Diên chân nhân vẫn còn, danh tiếng Thất Kiếm vẫn đè được người ta, nhưng cứ thế mãi……」</p>
+        <p>「Thất phu vô tội, hoài bích kỳ tội. Nàng mang trong mình kỳ công Thái Hư Kiếm Khí, kẻ dòm ngó trên giang hồ không phải ít.</p>
+        <p>Hiện giờ uy danh Xích Diên Chân Nhân vẫn còn, danh tiếng Thất Kiếm vẫn đè được người ta, nhưng cứ thế mãi……」</p>
       </dialog>
       <motion chara="010" action="img_trans" img="李绅-愤怒-标准-中景"/>
       <dialog chara="010">
         <p>「……Giả tượng dù sao cũng là ảo chứ chẳng phải thật, như hương mực trên giấy, lâu ngày ắt phai.</p>
-        <p>Một khi bí mật của bà bị người trong võ lâm phát hiện……」</p>
+        <p>Một khi bí mật của nàng bị người trong võ lâm phát hiện……」</p>
       </dialog>
-      <dialog chara="009">「Ta hiểu ý ông. Phải, Ức Kiếm sơn trang không bảo vệ nổi ta, ông cũng không.」</dialog>
+      <dialog chara="009">「Ta hiểu ý ngươi. Phải, Ức Kiếm Sơn Trang không bảo vệ nổi ta, bản thân nhà ngươi lại càng không.」</dialog>
       <motion chara="010" action="img_trans" img="李绅-阴沉-标准-中景"/>
       <dialog chara="010">
-        <p>「Đúng thế, chuyện này giờ chỉ có bà biết ta biết, nhưng giấy rốt cuộc không gói được lửa.</p>
-        <p>Như vị sư huynh của bà chẳng hạn……lần trước ghé thăm, bà có để ý ánh mắt của hắn không?</p>
-        <p>Nếu ta nói hắn đã nhìn ra rồi, bà có cười ta đa nghi không?」</p>
+        <p>「Đúng thế, chuyện này giờ chỉ có nàng biết ta biết, nhưng giấy rốt cuộc không thể gói được lửa.</p>
+        <p>Như vị sư huynh của nàng chẳng hạn……lần trước ghé thăm, nàng có để ý ánh mắt của hắn không?</p>
+        <p>Nếu ta nói hắn đã nhìn ra rồi, nàng có cười ta đa nghi không?」</p>
       </dialog>
       <motion chara="009" action="img_trans" img="秦素衣-阴沉-标准-中景"/>
       <text>Tần Tố Y trầm ngâm không đáp, Lý Thân nói tiếp:</text>
-      <dialog chara="010">「Theo lời bà, kiếm tâm thì cả đời này ta vô vọng rồi, nhưng Tố Thường có thể học trọn vẹn Thái Hư kiếm khí; ta biết bà đặt kỳ vọng rất lớn vào Tố Thường——」</dialog>
-      <dialog chara="009">「Là ông đặt kỳ vọng rất lớn vào Tố Thường.」</dialog>
+      <dialog chara="010">「Theo lời nàng, Kiếm Tâm thì cả đời này ta vô vọng rồi, nhưng Tố Thường có thể học trọn vẹn Thái Hư Kiếm Khí; ta biết bà đặt kỳ vọng rất lớn vào Tố Thường——」</dialog>
+      <dialog chara="009">「Là nhà ngươi đặt kỳ vọng rất lớn vào Tố Thường.」</dialog>
       <motion chara="010" action="img_trans" img="李绅-温柔-标准-中景"/>
-      <dialog chara="010">「Được, được……ài, thế thì đã sao?」</dialog>
+      <dialog chara="010">「Được, được……Mà, thế thì đã sao?」</dialog>
       <dialog chara="010">
-        <p>「Nó là con gái của bà và ta, trời sinh kiếm thai, tư chất xuất chúng, để bà truyền Thái Hư kiếm khí cho nó còn chưa đủ sao?</p>
-        <p>Hà tất phải đưa nó đến nơi xa xôi như thế, lỡ có mệnh hệ gì, cả bà lẫn ta đều không ở bên nó……」</p>
+        <p>「Nó là con gái của nàng và ta, trời sinh kiếm thai, tư chất xuất chúng, để nàng truyền Thái Hư Kiếm Khí cho nó còn chưa đủ sao?</p>
+        <p>Hà tất phải đưa nó đến nơi xa xôi như thế, lỡ có mệnh hệ gì, cả nành lẫn ta đều không ở bên nó……」</p>
       </dialog>
       <motion chara="009" action="img_trans" img="秦素衣-冷漠-标准-中景"/>
-      <dialog chara="010">「Huống hồ vị ngũ sư tỷ kia của bà……ả có bản lĩnh gì mà nhất định phải đưa Tố Thường đến chỗ ả?!」</dialog>
+      <dialog chara="010">「Huống hồ vị Ngũ sư tỷ kia của nàng……ả có bản lĩnh gì mà nhất định phải đưa Tố Thường đến chỗ ả?!」</dialog>
       <text>Tần Tố Y đợi ông nói xong mới lên tiếng:</text>
-      <dialog chara="009">「Thái Hư kiếm khí có tất cả năm uẩn.」</dialog>
+      <dialog chara="009">「Thái Hư Kiếm Khí có tất cả Ngũ Uẩn.」</dialog>
       <motion chara="010" action="img_trans" img="李绅-标准-标准-中景"/>
       <dialog chara="010">「……Hả??」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-厌恶-标准-中景"/>
       <dialog chara="009">
-        <p>「Tâm, Hình, Ý, Hồn, Thần——kiếm tâm và kiếm hình thì ông biết rồi.</p>
-        <p>Ba uẩn sau ta chưa từng nhắc với ông, cũng chẳng cần thiết.」</p>
+        <p>「Tâm, Hình, Ý, Hồn, Thần—Kiếm Tâm và Kiếm Hình thì ông biết rồi.</p>
+        <p>Ba uẩn sau ta chưa thèm nhắc với ngươi, à mà nhà ngươi cũng chẳng cần biết.」</p>
       </dialog>
-      <text>Tần Tố Y khinh miệt hừ một tiếng:</text>
+      <text>Tần Tố Y khinh miệt hừ lên một tiếng:</text>
       <motion chara="009" action="img_trans" img="秦素衣-温柔-标准-中景"/>
-      <dialog chara="009">「Hừ, cũng không phải cố ý giấu ông, chỉ là ngay cả kiếm tâm ông còn không luyện thành, ba uẩn sau cả đời vô duyên với ông, cần gì phải nói thừa?」</dialog>
-      <dialog chara="009">「Kiếm tâm là căn cơ của Thái Hư kiếm phái ta, kiếm hình là bước nhập môn của Thái Hư kiếm khí……hai thứ này, bảy người chúng ta đều thuần thục.」</dialog>
+      <dialog chara="009">「Hừ, cũng không phải cố ý giấu ngươi, chỉ là ngay cả Kiếm Tâm nhà ngươi còn không luyện thành, ba uẩn sau cả đời vô duyên với ngươi, cần gì phải nói thừa?」</dialog>
+      <dialog chara="009">「Kiếm Tâm là căn cơ của Thái Hư Kiếm Phái ta, Kiếm Hình là bước nhập môn của Thái Hư Kiếm Khí……hai thứ này, bảy người chúng ta đều thuần thục.」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-恍然-标准-中景"/>
       <text>Giọng mẹ bỗng thêm phần phiêu diêu, bớt đi vài phần lạnh nhạt.</text>
       <dialog chara="009">
-        <p>「『Mặc Nhiễm Hương』 của ta, dị năng thần kỳ của nó……chính là kiếm ý.</p>
-        <p>Sư phụ ban cho mỗi người chúng ta một thanh kiếm Hiên Viên, kiếm ý lĩnh ngộ được khác nhau thì hình dạng biến hóa cũng khác nhau.</p>
-        <p>Trong các sư huynh sư tỷ, chỉ có ngũ sư tỷ không lĩnh ngộ ý uẩn, đó là vì……tỷ ấy không cần……」</p>
+        <p>「『Mặc Nhiễm Hương』 của ta, dị năng thần kỳ của nó……chính là Kiếm Ý.</p>
+        <p>Sư phụ ban cho mỗi người chúng ta một thanh kiếm Hiên Viên, Kiếm Ý lĩnh ngộ được khác nhau thì hình dạng biến hóa cũng khác nhau.</p>
+        <p>Trong các sư huynh sư tỷ, chỉ có Ngũ sư tỷ không lĩnh ngộ Ý uẩn, đó là vì……tỷ ấy không cần……」</p>
       </dialog>
       <text>Mẹ dường như chìm vào hồi ức xưa, hồi lâu mới nói tiếp:</text>
       <dialog chara="009">
-        <p>「Cái gọi là kiếm hồn, chính là bản chất của kiếm thuật.</p>
+        <p>「Cái gọi là Kiếm Hồn, chính là bản chất của kiếm thuật.</p>
         <p>Kiếm đạo bao la vạn tượng, bản thân thanh kiếm chẳng qua chỉ là vật để nương tựa mà thôi;」</p>
       </dialog>
       <motion chara="010" action="img_trans" img="李绅-贪婪-标准-中景"/>
       <dialog chara="009">
-        <p>「Sau khi lĩnh ngộ hồn uẩn, dùng mọi binh khí trên đời đều như dùng kiếm, ra tay chẳng cần câu nệ kiếm hình,</p>
-        <p>đạt đến cảnh giới ấy mới có thể gọi là kiếm thuật đại thành.」</p>
+        <p>「Sau khi lĩnh ngộ Hồn uẩn, dùng mọi binh khí trên đời đều như dùng kiếm, ra tay chẳng cần câu nệ Kiếm Hình,</p>
+        <p>đạt đến cảnh giới ấy mới có thể gọi là đỉnh cao kiếm thuật.」</p>
       </dialog>
       <dialog chara="010">「Dùng mọi binh khí như dùng kiếm……」</dialog>
-      <text>Lý Thân không khỏi say mê mơ tưởng.</text>
+      <text>Lý Thân không khỏi chìm đắm vào cơn say mê mơ tưởng.</text>
       <motion chara="010" action="img_trans" img="李绅-邪笑-标准-中景"/>
-      <dialog chara="010">「Thái Hư kiếm khí, Thái Hư kiếm khí! Quả nhiên là thần công!」</dialog>
+      <dialog chara="010">「Thái Hư Kiếm Khí, Thái Hư Kiếm Khí! Quả nhiên là Thần công!」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-冷漠-标准-中景"/>
-      <dialog chara="009">「Ừ.」</dialog>
+      <dialog chara="009">「Ừm.」</dialog>
       <text>Tần Tố Y như vừa tỉnh mộng, giọng phiêu diêu chợt tan biến, trở lại vẻ lạnh nhạt vốn có:</text>
       <motion chara="010" action="img_trans" img="李绅-阴沉-标准-中景"/>
-      <dialog chara="009">「Thế nhưng, trên hồn uẩn còn có thần uẩn.」</dialog>
+      <dialog chara="009">「Thế nhưng, trên Hồn uẩn còn có Thần uẩn.」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-阴沉-标准-中景"/>
-      <dialog chara="009">「Cái gọi là thần——vô chiêu thắng hữu chiêu, vô kiếm diệc hữu kiếm; kiếm khí theo ý, nương thần hóa kiếm, đó chính là kiếm thần.」</dialog>
-      <dialog chara="009">「Người lĩnh ngộ thần uẩn, năm nghìn năm nay chỉ lác đác vài người. Trong tám thầy trò chúng ta, chỉ có sư phụ và ngũ sư tỷ đạt tới cảnh giới kiếm thần.」</dialog>
+      <dialog chara="009">「Cái gọi là Thần——vô chiêu thắng hữu chiêu, Vô kiếm diệc hữu kiếm; Kiếm Khí theo ý, Nương thần hóa kiếm, đó chính là Kiếm Thần.」</dialog>
+      <dialog chara="009">「Người lĩnh ngộ Thần uẩn, năm nghìn năm nay chỉ lác đác vài người. Trong tám thầy trò chúng ta, chỉ có Sư phụ và Ngũ sư tỷ đạt tới cảnh giới Kiếm Thần.」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-厌恶-标准-中景"/>
-      <dialog chara="009">「Sư phụ là thân thượng tiên, tự nhiên chẳng có gì lạ; ngũ sư tỷ lấy thân phàm tục luyện thành Vô Thượng Tự Tại kiếm thần, thiên tư ấy……hà hà, ta tâm phục khẩu phục.」</dialog>
+      <dialog chara="009">「Sư phụ là thượng tiên, tự nhiên chẳng có gì lạ; Ngũ sư tỷ lấy thân phàm tục luyện thành Vô Thượng Tự Tại Kiếm Thần, thiên phú ấy……hà , ta tâm phục khẩu phục.」</dialog>
       <dialog chara="009">「Cho nên……」</dialog>
       <motion chara="009" action="hide"/>
       <motion chara="010" action="hide"/>
@@ -253,10 +253,10 @@
       <motion chara="009" action="show" pos="left" img="秦素衣-阴沉-标准-远景" duration="2"/>
       <motion chara="010" action="show" pos="center" img="李绅-愤怒-标准-远景" duration="2"/>
       <delay t="2"/>
-      <dialog chara="009">「Tố Thường chỉ có thể học kiếm với ngũ sư tỷ. Chỉ có thể là Lăng Sương, người khác không xứng;」</dialog>
-      <dialog chara="009">「Ta muốn Tố Thường theo kiếm thủ mạnh nhất, học kiếm pháp tốt nhất; ta muốn nó lĩnh ngộ kiếm thần; có kiếm Hiên Viên của ta, nó sẽ là người duy nhất thông hiểu Thái Hư ngũ uẩn sau khi sư phụ qua đời.」</dialog>
+      <dialog chara="009">「Tố Thường chỉ có thể học kiếm với Ngũ sư tỷ. Chỉ có thể là Lăng Sương, người khác không xứng;」</dialog>
+      <dialog chara="009">「Ta muốn Tố Thường theo kiếm thủ mạnh nhất, học kiếm pháp tốt nhất; ta muốn nó lĩnh ngộ Kiếm Thần; có kiếm Hiên Viên của ta, nó sẽ là người duy nhất thông hiểu Thái Hư Ngũ Uẩn sau khi sư phụ qua đời.」</dialog>
       <motion chara="009" action="img_trans" img="秦素衣-温柔-标准-远景"/>
-      <dialog chara="009">「Ta muốn Tố Thường trở thành thiên hạ đệ nhất.」</dialog>
+      <dialog chara="009">「Ta muốn Tố Thường trở thành Thiên Hạ Đệ Nhất.」</dialog>
       <text>Lý Tố Thường nín thở, tim đập thình thịch.</text>
       <dialog chara="009">
         <p>「Tố Thường cần học mười năm thì ở Mạc Bắc mười năm;</p>
@@ -265,14 +265,14 @@
       <motion chara="009" action="img_trans" img="秦素衣-厌恶-标准-远景"/>
       <text>Mẹ trừng mắt nhìn cha, trong ánh mắt lộ ra vẻ cố chấp không cho phép cãi lại.</text>
       <dialog chara="009">
-        <p>「Đừng mơ trói Tố Thường ở Ức Kiếm sơn trang của ông, thành tựu của nó còn xa hơn thế nhiều, hiểu chưa?</p>
-        <p>Ông muốn làm gì ta không quản, nhưng tránh xa Tố Thường ra, đừng hòng can thiệp vào cuộc đời con gái ta.」</p>
+        <p>「Đừng mơ trói Tố Thường ở Ức Kiếm Sơn Trang của nhà ngươi, thành tựu của con bé còn xa hơn thế nhiều, hiểu chưa?</p>
+        <p>Ngươi muốn làm gì ta không quản, nhưng tránh xa Tố Thường ra, đừng hòng can thiệp vào cuộc đời con gái ta.」</p>
       </dialog>
-      <dialog chara="009">「Đừng quên, nhờ ai mà ông mới khôi phục được môn hộ Lý gia, mới có thân võ công này và cơ nghiệp này.」</dialog>
+      <dialog chara="009">「Đừng quên, nhờ ai mà nhà ngươi mới khôi phục được môn hộ Lý gia, mới có võ công này và cơ nghiệp này.」</dialog>
       <motion chara="009" action="move" pos="-1500,0" duration="3"/>
       <mono pageend="true">
         <p/>
-        <p>Mẹ buông lại câu ấy, đẩy cửa rời khỏi đại sảnh.</p>
+        <p>Mẹ buông câu ấy xong, đẩy cửa rời khỏi đại sảnh.</p>
         <p/>
         <p>Lý Thân đứng yên tại chỗ hồi lâu không động đậy, nhưng hai nắm tay siết chặt đến kêu răng rắc.</p>
         <p/>
@@ -281,18 +281,18 @@
       <motion chara="009" action="hide"/>
       <motion chara="010" action="hide"/>
       <bg duration="2" img="忆剑山庄"/>
-      <dialog chara="002">（Thiên hạ đệ nhất……?）</dialog>
-      <text inline="true">Nàng chưa từng nghĩ mẹ lại đặt kỳ vọng lớn lao đến thế vào mình.</text>
+      <dialog chara="002">（Thiên Hạ Đệ Nhất……?）</dialog>
+      <text inline="true">Cô bé chưa từng nghĩ mẹ lại đặt kỳ vọng lớn lao đến thế vào mình.</text>
       <text>
         <p/>
         <p>Có lẽ đó chỉ là một câu mẹ buột miệng nói ra, nhưng trong trái tim non nớt của cô bé, nó như rọi lên một tia sáng xa xăm, mờ ảo.</p>
       </text>
-      <dialog chara="002">（Mình……sẽ trở thành……thiên hạ đệ nhất sao?）</dialog>
-      <text>Nàng nuốt nước bọt, dụi mắt, định đứng dậy thì chợt trông thấy một bóng áo trắng muốt.</text>
+      <dialog chara="002">（Mình……sẽ trở thành……Thiên Hạ Đệ Nhất sao?）</dialog>
+      <text>Tố Thường nuốt nước bọt, dụi mắt, định đứng dậy thì chợt trông thấy một bóng áo trắng muốt.</text>
       <event action="hide_ui" duration="2"/>
       <cg img="CG_回忆篇_李素裳" duration="2"/>
       <delay t="2"/>
-      <text inline="true">Ngẩng đầu nhìn lên, nữ chủ nhân Ức Kiếm sơn trang, Tần Tố Y, đang đứng trước mặt nàng.</text>
+      <text inline="true">Ngẩng đầu nhìn lên, nữ chủ nhân của Ức Kiếm sơn trang, Tần Tố Y, đang đứng trước mặt nàng.</text>
       <text>
         <p/>
         <p>Mẹ tuy đang mỉm cười, nhưng nét mặt không giấu nổi nỗi buồn và áy náy.</p>
@@ -313,8 +313,8 @@
       </dialog>
       <text>
         <p>Bé Tố Thường nhìn vào mắt mẹ, hơi rụt rè gật đầu.</p>
-        <p>Nàng vẫn chưa thể hiểu lời mẹ, chỉ có thể phần nào cảm nhận được tình cảm trong đó,</p>
-        <p>nhưng chỉ vậy thôi, nàng đã nhận ra rằng có biết bao trọng trách không nên gánh ở tuổi này đã đặt lên vai mình.</p>
+        <p>Cô bé vẫn chưa thể hiểu lời mẹ, chỉ có thể phần nào cảm nhận được tình cảm trong đó,</p>
+        <p>nhưng chỉ vậy thôi, Tố Thường đã nhận ra rằng có biết bao trọng trách không nên gánh ở tuổi này đã đặt lên vai mình.</p>
       </text>
       <notification>Thông tin mở khóa: 「Tần Tố Y」</notification>
       <notification>Thông tin mở khóa: 「Lý Thân」</notification>
