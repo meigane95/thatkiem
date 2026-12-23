@@ -8,7 +8,7 @@
       <mono pageend="true" chara="002">
         <p/>
         <p/>
-        <p>「Bà ấy bảo tiên nhân là chân tiên duy nhất trên đời, đã sống mấy ngàn năm, không già không chết.」</p>
+        <p>「Bà ấy bảo Tiên Nhân là chân tiên duy nhất trên đời, đã sống mấy ngàn năm, bất tử bất lão.」</p>
         <p/>
         <p>「Bảo người pháp lực vô biên, siêu thoát tam giới, một tay định Thần Châu, một kiếm bình thiên hạ.」</p>
         <p/>
@@ -18,16 +18,16 @@
         <p/>
         <p/>
         <p/>
-        <p>「Triều đình sắc phong người làm thượng tiên.</p>
+        <p>「Triều đình sắc phong người làm Thượng Tiên.</p>
         <p>Thế nhưng người chẳng màng chính sự, cũng không quản triều đại đổi thay,</p>
-        <p>vậy mà hễ hoàng đế nào lên ngôi cũng phải lên núi Thái Hư bái kiến người.」</p>
+        <p>vậy mà hễ hoàng đế nào lên ngôi cũng phải lên núi Thái Hư bái kiến Người.」</p>
       </mono>
       <mono pageend="true" chara="002">
         <p/>
         <p/>
         <p/>
         <p/>
-        <p>「Nghe nói nếu được thượng tiên ban cho diện kiến thì sẽ sống lâu thêm tuổi, vương triều hưng thịnh.」</p>
+        <p>「Nghe nói nếu được Thượng Tiên cho phép diện kiến thì sẽ sống lâu thêm tuổi, vương triều hưng thịnh.」</p>
         <p/>
         <p>「Còn những quân vương không được chiêm ngưỡng tiên nhan, thì hoặc là băng hà giữa chừng, hoặc là giang sơn đổi chủ, tóm lại chẳng ai được chết yên lành.」</p>
       </mono>
@@ -64,7 +64,7 @@
       <mono>Ánh mắt La Sát bỗng sắc bén như mũi kim.</mono>
       <mono chara="001">
         <p/>
-        <p>「Tiên nhân đã pháp lực vô biên, siêu thoát tam giới, vậy đã từng khiến người chết sống lại chưa?」</p>
+        <p>「Tiên Nhân đã pháp lực vô biên, siêu thoát tam giới, vậy đã từng khiến người chết sống lại chưa?」</p>
       </mono>
       <mono chara="002">
         <p/>
@@ -105,7 +105,7 @@
       <mono pageend="true">
         <p/>
         <p>Âm thanh tan biến không dấu vết, ánh mắt hắn cũng ảm đạm, nguội lạnh. Ánh sáng và hơi nóng trong khoảnh khắc đã tan vào hư không.</p>
-        <p>Người bên cạnh Tố Thường lại là gã dị bang quen thuộc kia, thỉnh thoảng buồn bã thất thần, thỉnh thoảng lại đùa vài câu.</p>
+        <p>Người bên cạnh Tố Thường lại là gã ngoại quốc quen thuộc kia, thỉnh thoảng buồn bã thất thần, thỉnh thoảng lại đùa vài câu.</p>
       </mono>
       <event action="hide_ui" duration="1"/>
       <cg img="CG_第二折_风中奇缘15" duration="1"/>
@@ -124,7 +124,7 @@
       </mono>
       <mono chara="-3">
         <p/>
-        <p>La Sát rủ mi mắt,</p>
+        <p>La Sát cụp mắt lại, khẽ thở dài</p>
       </mono>
       <mono chara="001" pageend="true">
         <p/>
@@ -143,7 +143,7 @@
         <p/>
         <p>「Haiz……」</p>
       </mono>
-      <mono>Lý Tố Thường muốn nói điều gì, nhưng chẳng biết nói gì cho phải, đành cúi đầu cảm thán một tiếng:</mono>
+      <mono>Lý Tố Thường muốn nói gì đó, nhưng chẳng biết nói gì cho phải, đành cúi đầu cảm thán một tiếng:</mono>
       <mono chara="002">「Lâu thật đấy.」</mono>
       <mono pageend="true">
         <p/>
@@ -158,25 +158,25 @@
         <p>「Chẳng qua chỉ là một cái búng tay. Ta có thừa thời gian, nàng cũng vậy.」</p>
       </mono>
       <mono>Ngón tay La Sát nhẹ nhàng lướt qua nắp quan tài,</mono>
-      <mono chara="001" pageend="true">「Đợi khi chúng ta gặp được tiên nhân, nàng sẽ trở về.」</mono>
+      <mono chara="001" pageend="true">「Đợi khi chúng ta gặp được Tiên Nhân, nàng sẽ trở về.」</mono>
       <text inline="true">—— 「Chúng ta」.</text>
       <text>
         <p/>
         <p>Lý Tố Thường hơi sững lại, còn tưởng hắn nhắc đến mình.</p>
       </text>
-      <text>Thế nhưng, đôi mắt tựa phỉ thúy của La Sát lại si ngốc dõi theo cỗ quan tài ấy, hồn phách như đã bay ra ngoài vật, dường như quên bẵng sự tồn tại của nàng.</text>
+      <text>Thế nhưng, đôi mắt tựa phỉ thúy của La Sát vẫn khờ dại dõi theo cỗ quan tài ấy, hồn phách như đã bay ra ngoài vật, dường như quên bẵng sự tồn tại của nàng.</text>
       <text>Nhìn hắn như vậy, Tố Thường bỗng rất không muốn để La Sát phải thất vọng.</text>
       <event action="hide_ui" duration="1"/>
       <cg img="CG_第二折_风中奇缘11" duration="1"/>
       <delay t="1"/>
       <mono chara="002">
         <p/>
-        <p>[em italic](Tiên nhân thật sự có thể khiến người ấy sống lại sao?)[/em]</p>
+        <p>[em italic](Tiên Nhân thật sự có thể khiến người ấy sống lại sao?)[/em]</p>
       </mono>
       <mono pageend="true">Thiếu nữ bất giác rùng mình.</mono>
       <mono>
         <p/>
-        <p>Nàng không ngờ La Sát lại đặt vào vị tiên nhân trong truyền thuyết kỳ vọng lớn lao đến thế; vốn tưởng giới thiệu hắn với sư phụ, rồi để sư phụ chỉ cho hắn cách bái kiến thượng tiên, chỉ là việc nhấc tay.</p>
+        <p>Nàng không ngờ La Sát lại đặt vào vị Tiên Nhân trong truyền thuyết kỳ vọng lớn lao đến thế; vốn tưởng giới thiệu hắn với sư phụ, rồi để sư phụ chỉ cho hắn cách bái kiến Thượng Tiên, chỉ là việc quá đơn giản.</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -192,7 +192,7 @@
         <p>「Sẽ mà, ờ, sẽ trở về thôi!」</p>
       </mono>
       <mono>Thiếu nữ chẳng mấy tự tin vào lời mình nói,</mono>
-      <mono chara="002" pageend="true">「Thì…… La Sát, chúng ta đi gặp sư phụ, đến lúc đó, gặp được tiên nhân rồi, ngươi cũng……」</mono>
+      <mono chara="002" pageend="true">「Thì…… La Sát, chúng ta đi gặp sư phụ, đến lúc đó, gặp được Tiên Nhân rồi, ngươi cũng……」</mono>
       <event action="hide_ui" duration="1"/>
       <cg duration="1" img="CG_第二折_风中奇缘17"/>
       <delay t="1"/>
@@ -222,8 +222,8 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Lý Tố Thường ngẩn ra, phát hiện mình đang cười ngây ngô,</p>
-        <p>vội vàng chu môi, dứt khoát quay mặt đi chỗ khác.</p>
+        <p>Lý Tố Thường ngẩn ra, phát hiện mình đang cười ngây ngô.</p>
+        <p>Cô bé vội vàng chu môi, dứt khoát quay mặt đi chỗ khác.</p>
       </mono>
       <cg img="CG_第二折_风中奇缘17"/>
       <dialog chara="002">「Ơ ——」</dialog>
@@ -237,13 +237,13 @@
       <se id="02-02马奔跑（沙漠）" looptimes="-1"/>
       <text>Nơi tầm mắt chạm tới, có một người một ngựa mỗi lúc một gần, hướng đi lại trùng khớp với Tố Thường.</text>
       <dialog chara="002">(Hả? Sư phụ mà cũng có người quen à?)</dialog>
-      <text>Nàng đã nhìn rõ được dung mạo kỵ sĩ: là một tráng hán tóc vàng, râu quai nón vòng quanh cằm.</text>
+      <text>Nàng đã nhìn rõ được dung mạo người kia: là một người đàn ông vạm vỡ tóc vàng, râu quai nón vòng quanh cằm.</text>
       <text>Lý Tố Thường bỗng có cảm giác: nàng, người đã mười năm chưa gặp người ngoài, lại nhận ra gã đàn ông này.</text>
       <transition mode="clock" in="1" stop="0.5" out="1" color="#000000"/>
       <cg img="CG_第二折_风中奇缘17"/>
       <mono>
         <p/>
-        <p>Chẳng hẹn mà trùng, gã đại hán cũng liếc nhìn Lý Tố Thường và La Sát một cái.</p>
+        <p>Chẳng hẹn mà trùng, gã cũng liếc nhìn Lý Tố Thường và La Sát một cái.</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -257,7 +257,7 @@
       <transition mode="eye" in="0.5" stop="0.5" out="0.5" color="#000000"/>
       <cg img="CG_第二折_百里逐驹3" scale="2" origin="60%,5%"/>
       <bgm id="太鼓乱舞（战斗）"/>
-      <text>Gã đại hán nhắm mắt lại, chỉ trong chớp mắt ngắn ngủi rồi lại mở ra.</text>
+      <text>Gã nhắm mắt lại, chỉ trong chớp mắt ngắn ngủi rồi lại mở ra.</text>
       <cg img="CG_第二折_百里逐驹3" duration="1" origin="60%,5%"/>
       <text>Trên gương mặt thoáng qua nỗi sầu khổ, bất lực, lại cũng có niềm vui sướng hưng phấn tột độ.</text>
       <text>Hắn vung tay, lòng bàn tay trống không, vậy mà kiếm quang bắn ra tứ phía ——!</text>
@@ -275,7 +275,7 @@
       <motion chara="-4" action="shake" duration="0.2" range="300" direction="horizontal"/>
       <text>Chiếc xe gỗ cắm phập xuống cát, đuôi xe bị hất bổng lên cao, rồi lại rơi xuống nặng nề.</text>
       <se id="01-30女孩轻功whoosh_02"/>
-      <text>Tố Thường xoay người thật nhanh, vận một thức Thủ kiếm hình của Thái Hư 「Tịnh Liên」 —— xoay mình đáp xuống vững vàng.</text>
+      <text>Tố Thường xoay người thật nhanh, vận một thức Thủ Kiếm Hình của Thái Hư 「Tịnh Liên」 —— xoay mình đáp xuống vững vàng.</text>
       <text>Nàng tiện tay định kéo La Sát, nhưng lại có một bức tường khí mềm mại đỡ lấy nàng. Thì ra là tấm lá chắn vô hình La Sát vừa nhanh chóng giương lên.</text>
       <text>Hai người tuy lảo đảo, rốt cuộc cũng không ngã.</text>
       <cg duration="1"/>
@@ -284,10 +284,10 @@
       <text>Trước biến cố bất ngờ này, trong lòng Lý Tố Thường kinh hãi khôn tả.</text>
       <text>
         <p>Chỉ bởi chiêu thức này nàng vô cùng quen thuộc: thức mà gã đàn ông bất ngờ ra tay kia vừa dùng,</p>
-        <p>chính là 「Nham Phá」 trong 「Khai kiếm hình」 của Thái Hư kiếm khí!</p>
+        <p>chính là 「Nham Phá」 trong 「Khai Kiếm Hình」 của Thái Hư Kiếm Khí!</p>
       </text>
       <motion chara="097" action="img_trans" img="李素裳-特写-艰难"/>
-      <dialog chara="002">[em italic](Hắn là ai?…… Tại sao lại biết dùng Thái Hư kiếm khí?)[/em]</dialog>
+      <dialog chara="002">[em italic](Hắn là ai?…… Tại sao lại biết dùng Thái Hư Kiếm Khí?)[/em]</dialog>
       <text>Nhưng còn có chuyện khiến Tố Thường chấn động hơn thế.</text>
       <motion chara="097" action="hide"/>
       <transition mode="fade" in="0.5" stop="0.1" out="0.5" color="#FFFFFF"/>
@@ -297,14 +297,14 @@
       <cg img="CG_第二折_百里逐驹4" duration="15" scale="3" origin="20%,5%"/>
       <text>[em italic]Lấy khí vô hình, hóa thành kiếm hữu thần.[/em]</text>
       <text>
-        <p>—— Đây, chẳng phải là cảnh giới tối cao trong ngũ uẩn Thái Hư,</p>
+        <p>—— Đây, chẳng phải là cảnh giới tối cao trong Ngũ Uẩn Thái Hư,</p>
         <p>mà theo nàng biết, khắp gầm trời này chỉ có sư phụ lĩnh ngộ được……</p>
       </text>
       <bgm looptimes="0"/>
       <event action="hide_ui" duration="1"/>
       <cg duration="2"/>
       <delay t="1"/>
-      <text>                             「Kiếm thần」?!</text>
+      <text>                             「Kiếm Thần」?!</text>
       <transition mode="fade" in="3" stop="0.5" out="0" color="#000000"/>
       <event action="goto" to="11"/>
     </scene>
@@ -334,10 +334,10 @@
         <p/>
         <p/>
         <p/>
-        <p>Dùng kiếm tâm mà quan sát, chân khí vận chuyển trong cơ thể hắn hết sức quỷ dị.[\s]</p>
+        <p>Dùng Kiếm Tâm mà quan sát, Chân Khí vận chuyển trong cơ thể hắn hết sức quỷ dị.[\s]</p>
         <p/>
         <p>Kỳ kinh bát mạch, nơi nội lực người thường lưu chuyển, gần như trống rỗng,</p>
-        <p>còn chân khí ở thủ tam dương, thủ tam âm kinh lại thịnh đến mức đủ khiến hắn tẩu hỏa nhập ma.</p>
+        <p>còn Chân Khí ở thủ tam dương, thủ tam âm kinh lại thịnh đến mức đủ khiến hắn tẩu hỏa nhập ma.</p>
       </mono>
       <dialog chara="008">（……）</dialog>
       <mono pageend="true">
@@ -395,7 +395,7 @@
       </mono>
       <mono chara="008">
         <p/>
-        <p>[em italic](Hay lắm…… để ta thử xem hắn sâu cạn thế nào!)[/em]</p>
+        <p>[em italic](Hay lắm…… để ta thử xem hắn thế nào!)[/em]</p>
       </mono>
       <transition mode="dissolve" in="1" stop="0.5" out="1" color="#000000"/>
       <bg img="BGDesert02"/>
@@ -427,27 +427,27 @@
       </text>
       <text>
         <p/>
-        <p>kiếm Hiên Viên —— thần binh bảo khí Xích Diên chân nhân ban cho bảy đồ đệ, vật nương tựa của 「kiếm ý」 Thái Hư.</p>
+        <p>kiếm Hiên Viên —— thần binh bảo khí Xích Diên Chân Nhân ban cho bảy đồ đệ, vật nương tựa của 「Kiếm Ý」 Thái Hư.</p>
       </text>
       <cg img="CG_通用_李素裳战斗-1"/>
       <text>
         <p>Không chỉ vậy, lúc xe ngựa chấn động dữ dội, cô bé từng định dùng Thủ Kiếm • Tịnh Liên để giữ vững thân hình,</p>
-        <p>tuy chỉ trong khoảnh khắc ngắn ngủi, nhưng cũng đủ để Mã Phi Mã nhìn ra sư thừa của nàng.</p>
+        <p>tuy chỉ trong khoảnh khắc ngắn ngủi, nhưng cũng đủ để Mã Phi Mã nhìn ra nguồn gốc của cô bé.</p>
       </text>
       <dialog chara="008">
-        <p>[em italic](…… Thái Hư kiếm khí chính tông!</p>
-        <p>Chẳng phải Thái Hư Chân Quyết, cũng chẳng phải Ức Tâm Kiếm của thất sư muội……)[/em]</p>
+        <p>[em italic](…… Thái Hư Kiếm Khí chính tông!</p>
+        <p>Chẳng phải Thái Hư Chân Quyết, cũng chẳng phải Ức Tâm Kiếm của Thất Sư muội……)[/em]</p>
       </dialog>
       <text>Mã Phi Mã lập tức vỡ lẽ, biết chắc cô bé này ắt là truyền nhân của Lăng Sương.</text>
-      <dialog chara="008">[em italic](Ha ha, hay lắm! Đúng là phải thế, truyền Thái Hư kiếm khí thật thì đã sao?)[/em]</dialog>
-      <text>Chuyện Tô My hết sức ngăn cản, chỉ có ngũ sư tỷ chưa từng để vào lòng.</text>
+      <dialog chara="008">[em italic](Ha ha, hay lắm! Đúng là phải thế, truyền Thái Hư Kiếm Khí thật thì đã sao?)[/em]</dialog>
+      <text>Chuyện Tô My hết sức ngăn cản, chỉ có Ngũ sư tỷ chưa từng để vào lòng.</text>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <cg/>
       <bg img="BGDesert00"/>
       <motion chara="008" action="show" pos="center" img="马非马-微笑-标准-中景"/>
       <text>
         <p>Mã Phi Mã bỗng thấy rất khoái chí.</p>
-        <p>Từ nửa chiêu Thủ kiếm hình của Thái Hư ấy, y thấp thoáng nhìn thấy cô gái thanh thoát đã bặt vô âm tín hai mươi năm kia.</p>
+        <p>Từ nửa chiêu Thủ Kiếm Hình của Thái Hư ấy, y thấp thoáng nhìn thấy cô gái thanh thoát đã bặt vô âm tín hai mươi năm kia.</p>
       </text>
       <text inline="true">[em italic]Ôi, những tháng ngày xưa cũ……[/em]</text>
       <text>
@@ -512,7 +512,7 @@
       <mono>
         <p/>
         <p/>
-        <p>Những đợt sóng khí vô hình cuộn trào phả vào mặt, mang theo cái nóng khiến người ta mồ hôi đầm đìa.</p>
+        <p>Những đợt sóng khí vô hình cuộn trào phả vào mặt, mang theo cái nóng khiến con người ta mồ hôi đầm đìa.</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -528,7 +528,7 @@
         <p>…… Nó dường như vẫn đang rơi xuống, vẫn chưa dừng lại.</p>
       </text>
       <text>Nếu nhìn kỹ, sẹo trên người này quả thực nhiều không đếm xuể.</text>
-      <text>Nếu không có những vết thương cũ này, gã hẳn đã là một mỹ nam tuấn tú, nhưng dù mang trên mình bao nhiêu nhánh nhóc đỏ máu như thế, gương mặt gã cũng chẳng trở nên dữ tợn đáng sợ, trái lại còn tăng thêm một vẻ anh khí hiên ngang khác lạ.</text>
+      <text>Nếu không có những vết thương cũ này, gã hẳn đã là một mỹ nam tuấn tú, nhưng dù mang trên mình bao nhiêu nhánh nhóc đỏ máu như thế, gương mặt gã cũng chẳng trở nên dữ tợn đáng sợ, trái lại còn tăng thêm một vẻ hiên ngang khác lạ.</text>
       <transition mode="shutter" in="1" stop="0.5" out="1" color="#000000"/>
       <motion chara="008" action="show" pos="400,0" img="马非马-苦笑-标准-远景"/>
       <motion chara="001" action="show" pos="-500,0" img="奥托-严肃-标准-远景（棺材）"/>
@@ -555,7 +555,7 @@
       <delay t="1"/>
       <text>Đột nhiên, gã đàn ông bật cười.</text>
       <text>
-        <p>Khóe miệng nhếch lên, kéo theo vết sẹo kiếm đỏ, có phần hơi gượng. Nhưng gã cười rất vui vẻ, rất thoải mái.</p>
+        <p>Khóe miệng nhếch lên, kéo theo vết sẹo kiếm đỏ, có phần hơi gượng... Nhưng mà gã cười rất vui vẻ, rất thoải mái.</p>
         <p>Khi tiếng cười dứt, dáng vẻ gã đàn ông lại có chút dịu dàng:</p>
       </text>
       <motion chara="008" action="img_trans" img="马非马-笑-标准-中景"/>
@@ -579,7 +579,7 @@
       <text>Gã vừa nói vừa vận động các khớp xương, kêu răng rắc:</text>
       <dialog chara="008">「Con quỷ La Sát đoán chuẩn lắm. Không sai, ta để mắt tới thanh kiếm Hiên Viên của ngươi, nhưng ta sẽ không cướp đoạt…… ừm, ít ra là bây giờ thì không. Cô bé, thanh kiếm này là của ngươi đúng không?」</dialog>
       <dialog chara="002">「Đương nhiên là của ta rồi!」</dialog>
-      <dialog chara="008">「Hừ, vậy ngươi quả nhiên là đệ tử của Lăng Sương, thảo nào vừa gặp đã thấy quen mắt. Tốt lắm, theo vai vế, ngươi phải gọi ta một tiếng sư thúc. Đợi ông đây đánh xong với tên tóc vàng này, chúng ta có thể hàn huyên cho đã, ta đang định đến bái phỏng sư phụ ngươi đây.」</dialog>
+      <dialog chara="008">「Hừ, vậy ngươi quả nhiên là đệ tử của Lăng Sương, thảo nào vừa gặp đã thấy quen mắt. Tốt lắm, theo vai vế, ngươi phải gọi ta một tiếng sư thúc. Đợi ông đây đánh xong với tên tóc vàng này, chúng ta có thể hàn huyên cho đã, ta đang định đến bái kiến sư phụ ngươi đây.」</dialog>
       <dialog chara="002">「Hắn mới không thèm đánh với ông.」</dialog>
       <motion chara="008" action="img_trans" img="马非马-邪恶-标准-中景"/>
       <dialog chara="008">「Haiz, hắn sẽ đánh. Hắn chỉ có thể đánh.」</dialog>
@@ -606,7 +606,7 @@
       </text>
       <bg img="PureBlack" duration="2"/>
       <text>Lý Tố Thường liếc nhìn La Sát: thấy hắn vẫn bình tĩnh như thường.</text>
-      <text>Phải rồi, La Sát nào có hiểu, chỉ có Lý Tố Thường mới biết: điều này có nghĩa là kẻ địch đã bước vào cảnh giới kiếm tâm.</text>
+      <text>Phải rồi, La Sát nào có hiểu, chỉ có Lý Tố Thường mới biết: điều này có nghĩa là kẻ địch đã bước vào cảnh giới Kiếm Tâm.</text>
       <motion chara="008" action="hide"/>
       <bg img="心湖（1）止水"/>
       <mono>
@@ -620,19 +620,19 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Đây chính là Thái Hư kiếm tâm, thần công tuyệt thế do Xích Diên chân nhân sáng tạo!</p>
+        <p>Đây chính là Thái Hư Kiếm Tâm, thần công tuyệt thế do Xích Diên Chân Nhân sáng tạo!</p>
       </mono>
       <event action="hide_ui"/>
       <motion chara="008" action="show" pos="center" img="马非马-认真-标准-近景" duration="1"/>
       <delay t="1"/>
       <event action="show_ui"/>
-      <text inline="true">Chắc chắn không sai, gã quái nhân trước mắt chính là đệ tử thân truyền của Xích Diên, nam đồ đệ duy nhất trong Thái Hư Thất Kiếm:</text>
+      <text inline="true">Chắc chắn không sai, gã quái nhân trước mắt chính là đệ tử chân truyền của Xích Diên, nam đồ đệ duy nhất trong Thái Hư Thất Kiếm:</text>
       <text>
         <p/>
         <p>「Bách Lý Trục Câu」 Mã Phi Mã.</p>
       </text>
-      <text>Hồi nhỏ ở Ức Kiếm sơn trang, Tố Thường từng gặp y vài lần, khí phách ngạo nghễ thiên hạ của vị phó chưởng môn Thái Hư này đã để lại cho nàng ấn tượng sâu sắc.</text>
-      <text>[em italic]…… Mình có thể thắng được một đối thủ ngang hàng chưởng môn lục đại tông môn không?[/em]</text>
+      <text>Hồi nhỏ ở Ức Kiếm Sơn Trang, Tố Thường từng gặp y vài lần, khí phách ngạo nghễ thiên hạ của vị Phó Chưởng Môn Thái Hư này đã để lại cho nàng ấn tượng sâu sắc.</text>
+      <text>[em italic]…… Mình có thể thắng được một đối thủ ngang hàng Chưởng môn Lục đại tông môn không?[/em]</text>
       <motion chara="008" action="hide"/>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <bg img="BGDesert03"/>
@@ -653,7 +653,7 @@
       <dialog chara="008">「…… Đồ hèn.」</dialog>
       <text>Mã Phi Mã thở dài, rồi quay sang nói với Tố Thường:</text>
       <dialog chara="008">「Ngươi không giết hắn sao?」</dialog>
-      <dialog chara="008">「Lăng Sương hẳn đã dạy ngươi rồi chứ, người thuộc một mạch Thái Hư đối với yêu ma là giết không tha.」</dialog>
+      <dialog chara="008">「Lăng Sương hẳn đã dạy ngươi rồi chứ, người thuộc Thái Hư đối với yêu ma là giết không tha.」</dialog>
       <dialog chara="002">「Hắn không hề tẩu hỏa nhập ma.」</dialog>
       <dialog chara="008">
         <p>「Ha ha, sớm muộn gì cũng thế thôi. Thủ đoạn này của hắn, e rằng gây nghiệt còn nhiều hơn cả tẩu hỏa nhập ma.</p>
@@ -661,7 +661,7 @@
       </dialog>
       <dialog chara="008">「…… Thôi bỏ đi, ta thì có tư cách gì mà dạy ngươi phải làm gì?」</dialog>
       <dialog chara="002">「……」</dialog>
-      <text>Lý Tố Thường trừng trừng nhìn gã đại hán, một bước cũng không lùi.</text>
+      <text>Lý Tố Thường trừng trừng nhìn gã, một bước cũng không lùi.</text>
       <dialog chara="008">「Haiz, nếu ngươi giết hắn, thì đâu có phiền phức thế này.」</dialog>
       <text>Mã Phi Mã nhún vai.</text>
       <dialog chara="008">
@@ -689,7 +689,7 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Dù sao thì —— y chính là kiếm thứ sáu của Thái Hư, tuyệt đỉnh cao thủ ngang hàng với sư phụ!</p>
+        <p>Dù sao thì —— y chính là Lục Kiếm của Thái Hư, tuyệt đỉnh cao thủ ngang hàng với sư phụ!</p>
       </mono>
       <bg img="心湖（2）无尘" duration="3"/>
       <mono chara="-3">
@@ -702,7 +702,7 @@
       </mono>
       <mono pageend="true" chara="-3">
         <p/>
-        <p>[em color=#FAFAD2](Quả đúng như trong sách nói, một khi vào giang hồ, sâu tựa biển khơi.)[/em]</p>
+        <p>[em color=#FAFAD2](Quả đúng như trong sách nói, giang hồ sâu tựa biển khơi.)[/em]</p>
       </mono>
       <bg img="心湖（3）明镜" duration="3"/>
       <mono>
@@ -719,13 +719,13 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Kiếm tâm • Minh Kính.</p>
+        <p>Kiếm Tâm • Minh Kính.</p>
       </mono>
       <event action="goto" to="13"/>
     </scene>
-    <scene id="13" type="block" prev="12" title="Trời • Đất • Xoáy ốc 2">
+    <scene id="13" type="block" prev="12" title="Thiên • Điện • Loa Toàn 2">
       <cg img="CG_通用_李素裳战斗-1" duration="1"/>
-      <text>Nàng vươn tay, bày thế khởi đầu của Thái Hư kiếm khí: 「Khải Kiếm • Liệt Không」.</text>
+      <text>Nàng vươn tay, bày thế khởi đầu của Thái Hư Kiếm Khí: 「Khải Kiếm • Liệt Không」.</text>
       <bgm id="太鼓乱舞（战斗）"/>
       <dialog chara="008">「Hừ.」</dialog>
       <text>Mã Phi Mã khẽ cười khẩy, chẳng rõ là mừng rỡ hay chán ghét:</text>
@@ -739,7 +739,7 @@
       <cg img="CG_第二折_马非马战斗"/>
       <bg img="轩辕VS掌4" duration="2" pos="200,0" scale="1.5"/>
       <se id="01-24-1男空中旋转"/>
-      <text>Chỉ trong chớp mắt, Mã Phi Mã đã đứng trước mặt Lý Tố Thường và La Sát, tung ra một chưởng, trông thì tầm thường, nhưng lại chính là một thế trong Khai Kiếm hình của Thái Hư——</text>
+      <text>Chỉ trong chớp mắt, Mã Phi Mã đã đứng trước mặt Lý Tố Thường và La Sát, tung ra một chưởng, trông thì tầm thường, nhưng lại chính là một thế trong Khai Kiếm Hình của Thái Hư——</text>
       <text>Khai Kiếm • Chấn Phong!</text>
       <mono>
         <p/>
@@ -748,7 +748,7 @@
       <mono pageend="true">Thế nhưng Tố Thường hôm nay đã chẳng còn như ngày ấy.</mono>
       <mono pageend="true">
         <p/>
-        <p>Tâm như minh kính, soi chiếu vạn vật.</p>
+        <p>Tâm như Minh Kính, soi chiếu vạn vật.</p>
         <p/>
         <p>Từng cử động của Mã Phi Mã in xuống mặt hồ tâm trong vắt của nàng, như sóng nước lấp lánh, chầm chậm lay động, trong khoảnh khắc bỗng chậm hẳn lại.</p>
         <p/>
@@ -847,7 +847,7 @@
         <p/>
         <p>Tránh mạnh đánh yếu, lợi dụng ngược lại vật cứng có sức phòng ngự cao nhất, biến nó thành nhược điểm.</p>
         <p/>
-        <p>——「Chấn Phong」 trong Khai Kiếm hình của Thái Hư, chính là kỳ kiếm thức dẫn chân khí du tẩu, gây nên chấn động dữ dội.</p>
+        <p>——「Chấn Phong」 trong Khai Kiếm Hình của Thái Hư, chính là kỳ kiếm thức dẫn Chân Khí du tẩu, gây nên chấn động dữ dội.</p>
       </mono>
       <mono>
         <p/>
@@ -911,7 +911,7 @@
         <p>Đôi mắt La Sát nhìn Tố Thường, như nhìn một hòn sỏi, hay một hạt bụi.</p>
       </text>
       <bg img="PureBlack"/>
-      <text inline="true">[em italic]Dù cô bé bị đánh trúng ngay trước mắt hắn, thất khiếu chảy máu, lảo đảo ngã xuống, hắn cũng chẳng có phản ứng gì sao?[/em]</text>
+      <text inline="true">[em italic]Dù cô bé bị đánh trúng ngay trước mắt hắn, chảy máu toàn thân đến mức lảo đảo ngã xuống, hắn cũng chẳng có phản ứng gì sao?[/em]</text>
       <text>
         <p/>
         <p>[em italic]Cho dù là người xa lạ…… lẽ nào thấy một người trọng thương đến vậy ngay trước mặt, hắn cũng không mảy may dao động?[/em]</p>
@@ -973,14 +973,14 @@
       <motion chara="008" action="show" pos="center" img="马非马-闭目-标准-中景"/>
       <text>
         <p>Quả thật là Cổ kiếm • Hiên Viên, không thể nhầm được.</p>
-        <p>Bảo vật mà Xích Diên chân nhân truyền lại cho bảy đồ đệ.</p>
+        <p>Bảo vật mà Xích Diên Chân Nhân truyền lại cho bảy đồ đệ.</p>
       </text>
       <motion chara="008" action="img_trans" img="马非马-疑惑-标准-中景"/>
       <dialog chara="008">
         <p>[em italic](Con bé lấy được nó từ đâu nhỉ?</p>
-        <p>……Kiếm của ngũ sư tỷ đã gãy rồi, vậy thanh này là?)[/em]</p>
+        <p>……Kiếm của Ngũ sư tỷ đã gãy rồi, vậy thanh này là?)[/em]</p>
       </dialog>
-      <dialog chara="008">[em italic](A My đã biết từ sớm? Thảo nào nàng ấy cố ý dặn ta để ý……)[/em]</dialog>
+      <dialog chara="008">[em italic](A My (Tô My) đã biết từ sớm? Thảo nào nàng ấy cố ý dặn ta để ý……)[/em]</dialog>
       <event action="hide_ui" duration="1"/>
       <motion chara="008" action="img_trans" img="马非马-闭目-标准-中景"/>
       <delay t="1"/>
@@ -991,7 +991,7 @@
       <transition mode="move" in="1" stop="0.5" out="1" color="#000000" direction="right" custom="default"/>
       <bg img="BGDesert03"/>
       <motion chara="002" action="show" pos="0,300" img="素裳-战损-虚弱-空手-中景"/>
-      <text>So với kẻ mạnh không chịu ra tay kia, thiếu nữ đã thua gã này thú vị hơn nhiều.</text>
+      <text>So với kẻ mạnh không chịu ra tay kia, thiếu nữ vừa thua gã này thú vị hơn nhiều.</text>
       <motion chara="002" action="hide"/>
       <cg img="氛围_第二折_火苗2"/>
       <se id="02-20柔柔的火"/>
@@ -1006,11 +1006,11 @@
         <p>Nếu đối thủ chẳng phải ta, nó cũng không thua dễ dàng thế này.)[/em]</p>
       </dialog>
       <text>
-        <p>Mới tuổi trăng tròn đã luyện kiếm tâm đến cảnh giới 「Minh Kính」……</p>
-        <p>Thiên tư này, dù đặt giữa Thất Kiếm, e rằng cũng chỉ kém Lăng Sương, người lĩnh ngộ 「Thái Hư」 năm mười ba tuổi.</p>
+        <p>Mới tuổi trăng tròn đã luyện Kiếm Tâm đến cảnh giới 「Minh Kính」……</p>
+        <p>Tài năng này, dù đặt giữa Thất Kiếm, e rằng cũng chỉ kém Lăng Sương, người lĩnh ngộ 「Thái Hư」 năm mười ba tuổi.</p>
       </text>
-      <dialog chara="008">[em italic](Chẳng trách ngay cả ngũ sư tỷ cũng nhận đồ đệ, cho thêm thời gian, đứa nhỏ này có khi sẽ trở thành một 「kiếm thần」 nữa đấy.)[/em]</dialog>
-      <text>Hơn nữa…… nàng còn rất may mắn, sinh ra là thân nữ nhi, có sẵn điều kiện tốt nhất để tu luyện Thái Hư kiếm khí.</text>
+      <dialog chara="008">[em italic](Chẳng trách ngay cả Ngũ sư tỷ cũng nhận đồ đệ, cho thêm thời gian, đứa nhỏ này có khi sẽ trở thành một 「Kiếm Thần」 nữa đấy.)[/em]</dialog>
+      <text>Hơn nữa…… con bé còn rất may mắn, sinh ra là thân nữ nhi, có sẵn điều kiện tốt nhất để tu luyện Thái Hư Kiếm Khí.</text>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <cg/>
       <event action="goto" to="15"/>
@@ -1106,17 +1106,17 @@
       <text>Tố Thường chậm rãi cúi đầu, một giọt máu rơi xuống thân cổ kiếm, vang lên tiếng ngân trầm thấp, tựa tiếng phượng kêu.</text>
       <se id="01-21轩辕剑氛围声" looptimes="0"/>
       <se id="01-60吐血小"/>
-      <dialog chara="002">「Ngươi…… tại sao…… kiếm thần……」</dialog>
+      <dialog chara="002">「Ngươi…… tại sao…… Kiếm Thần……」</dialog>
       <text>Tố Thường nhổ ngụm máu trong miệng, giọng nói đã rõ ràng hơn,</text>
       <motion chara="008" action="img_trans" img="马非马-微惊-标准-远景"/>
       <dialog chara="008">「……？」</dialog>
       <motion chara="008" action="img_trans" img="马非马-笑-标准-远景"/>
       <dialog chara="008">「Ha ha——ha ha ha!」</dialog>
       <dialog chara="008">
-        <p>「Ngươi tưởng đó là kiếm thần à? Ha ha, đánh giá ta cao quá rồi.</p>
-        <p>Cô bé à, kiếm thần là cảnh giới thế nào chứ, trong võ lâm biết bao người dốc cạn cả đời, cũng khó lòng thoáng thấy được một góc cửa kiếm.」</p>
+        <p>「Ngươi tưởng đó là Kiếm Thần à? Ha ha, đánh giá ta cao quá rồi.</p>
+        <p>Cô bé à, Kiếm Thần là cảnh giới thế nào chứ, trong võ lâm biết bao người dốc cạn cả đời, cũng khó lòng thoáng thấy được dù chỉ một góc.」</p>
       </dialog>
-      <dialog chara="008">「Nếu chẳng phải người hồn nhiên thiên thành như sư phụ Xích Diên và ngũ sư tỷ, sao có thể ngộ thấu thần uẩn——cô bé, kỹ nghệ của ta không phải kiếm thần, mà là kiếm ý.」</dialog>
+      <dialog chara="008">「Nếu chẳng phải người hồn nhiên thiên thành như sư phụ Xích Diên và Ngũ sư tỷ, sao có thể ngộ thấu Thần Uẩn——cô bé, kỹ nghệ của ta không phải Kiếm Thần, mà là Kiếm Ý.」</dialog>
       <motion chara="008" action="img_trans" img="马非马-笑-示剑0-远景"/>
       <dialog chara="008">「Nhìn cho kỹ đây.」</dialog>
       <event action="hide_ui"/>
@@ -1128,22 +1128,22 @@
       <delay t="0.5"/>
       <event action="show_ui"/>
       <text>Gã vươn tay, một thanh cự kiếm đỏ rực bỗng hiện hình.</text>
-      <dialog chara="008">「Đây là kiếm Hiên Viên của ta: 『Xích Tuyệt Ảnh』.」</dialog>
-      <dialog chara="008">「Kiếm Hiên Viên, bảy đồ đệ bọn ta mỗi người có một thanh. Kiếm này tương hợp với Thái Hư kiếm khí, có thể biến hóa theo kiếm ý, thi triển những pháp môn kỳ diệu.」</dialog>
+      <dialog chara="008">「Đây là Kiếm Hiên Viên của ta: 『Xích Tuyệt Ảnh』.」</dialog>
+      <dialog chara="008">「Kiếm Hiên Viên, bảy đồ đệ bọn ta mỗi người có một thanh. Kiếm này tương hợp với Thái Hư Kiếm Khí, có thể biến hóa theo Kiếm Ý, thi triển những pháp môn kỳ diệu.」</dialog>
       <dialog chara="008">
         <p>「『Xích Tuyệt Ảnh』 có thể điều khiển ánh sáng, ẩn hay hiện đều chỉ trong một ý niệm của ta;</p>
-        <p>bình thường ta gần như không để nó hiện hình, để lúc nào cũng tôi luyện kiếm ý.」</p>
+        <p>bình thường ta gần như không để nó hiện hình, để lúc nào cũng tôi luyện Kiếm Ý.」</p>
       </dialog>
       <dialog chara="002">「A……」</dialog>
       <motion chara="002" action="img_trans" img="素裳-战损-虚弱-标准-远景"/>
       <text>
-        <p>Tố Thường nhặt kiếm Hiên Viên lên, ngây người nhìn nó chăm chăm:[\s]</p>
-        <p>Nếu lời Mã Phi Mã là thật, vì sao kiếm Hiên Viên của mình lại chẳng biến hóa gì?</p>
+        <p>Tố Thường nhặt Kiếm Hiên Viên lên, ngây người nhìn nó chăm chăm:[\s]</p>
+        <p>Nếu lời Mã Phi Mã là thật, vì sao Kiếm Hiên Viên của mình lại chẳng biến hóa gì?</p>
       </text>
-      <text>Lẽ nào, chút linh cảm hư vô mờ mịt kia, cũng chẳng phải chân thân của kiếm ý?</text>
+      <text>Lẽ nào, chút linh cảm hư vô mờ mịt kia, cũng chẳng phải chân thân của Kiếm Ý?</text>
       <dialog chara="002">「Ta, của ta……」</dialog>
       <motion chara="008" action="img_trans" img="马非马-微笑-示剑2-远景"/>
-      <dialog chara="008">「Ừm…… kiếm Hiên Viên của ngươi vẫn giữ nguyên dạng, nghĩa là kiếm ý chưa thành; đợi ngươi lĩnh ngộ được ý uẩn, nó cũng sẽ đổi hình đổi dạng thôi.」</dialog>
+      <dialog chara="008">「Ừm…… Kiếm Hiên Viên của ngươi vẫn giữ nguyên dạng, nghĩa là Kiếm Ý chưa thành; đợi ngươi lĩnh ngộ được Ý Uẩn, nó cũng sẽ đổi hình đổi dạng thôi.」</dialog>
       <dialog chara="002">「Thì ra…… à…… chưa thành.」</dialog>
       <mono>
         <p/>
@@ -1173,7 +1173,7 @@
       <motion chara="008" action="img_trans" img="马非马-笑-示剑2-远景"/>
       <text>ánh mắt mà những người đang bùng cháy đều có.</text>
       <motion chara="002" action="img_trans" img="素裳-战损-顽强-单手-远景"/>
-      <dialog chara="002">「Tự Tại môn…… Lý Tố Thường, lại xin sư thúc…… chỉ giáo.」</dialog>
+      <dialog chara="002">「Tự Tại Môn…… Lý Tố Thường,  xin sư thúc…… chỉ giáo.」</dialog>
       <dialog chara="002">「Đây là…… thử kiếm!」</dialog>
       <dialog chara="008">「——」</dialog>
       <motion chara="008" action="hide"/>
@@ -1233,9 +1233,9 @@
       <mono pageend="true">
         <p/>
         <p/>
-        <p>Vì sao kiếm ý chưa thành? Không còn nghi hoặc.[\s]</p>
-        <p>Vì sao kiếm ý chưa thành? Không còn hối hận.[\s]</p>
-        <p>Vì sao kiếm ý chưa thành? Không còn chấp niệm.</p>
+        <p>Vì sao Kiếm Ý chưa thành? Không còn nghi hoặc.[\s]</p>
+        <p>Vì sao Kiếm Ý chưa thành? Không còn hối hận.[\s]</p>
+        <p>Vì sao Kiếm Ý chưa thành? Không còn chấp niệm.</p>
       </mono>
       <mono>
         <p/>
@@ -1260,8 +1260,8 @@
       <bg img="轩辕剑_灯光00%"/>
       <mono pageend="true">
         <p/>
-        <p>Ngón tay nắm lấy chuôi kiếm, bỗng thấy lòng an ổn.</p>
-        <p>Thanh cổ kiếm Hiên Viên này, chính là chỗ dựa duy nhất của nàng lúc này.</p>
+        <p>Ngón tay nắm lấy chuôi kiếm, bỗng thấy lòng vô cùng an tâm.</p>
+        <p>Thanh Kiếm Hiên Viên này, chính là chỗ dựa duy nhất của nàng lúc này.</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -1281,7 +1281,7 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Hai mươi mốt thức trong tứ hình của Thái Hư, tựa như tùy tâm sở dục, ngân vang trong tay, gọi là xuất hiện.</p>
+        <p>Hai mươi mốt thức trong tứ hình của Thái Hư, tùy tâm biến hóa, ngân vang trong tay, gọi là xuất hiện.</p>
       </mono>
       <dialog chara="008">「Nghe cho kỹ.」</dialog>
       <text>Kẻ địch tuy ở ngay gần, mà giọng nói lại như vọng đến từ một nơi rất xa, rất xa.</text>
@@ -1297,7 +1297,7 @@
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <event action="goto" to="17"/>
     </scene>
-    <scene id="17" prev="16" title="Tất cả quy về một kiếm • Nhị">
+    <scene id="17" prev="16" title="Tất cả quy về một kiếm • 2">
       <event action="hide_ui" duration="2"/>
       <cg img="气氛_通用_赤绝影"/>
       <delay t="2"/>
@@ -1305,7 +1305,7 @@
         <p/>
         <p>「Xích Tuyệt Ảnh」——[\s]</p>
         <p/>
-        <p>Kiếm dài năm thước chín tấc, do Cổ kiếm • Hiên Viên cảm ứng kiếm ý mà hóa thành,</p>
+        <p>Kiếm dài năm thước chín tấc, do Cổ kiếm • Hiên Viên cảm ứng Kiếm Ý mà hóa thành,</p>
         <p/>
         <p>——là thần kiếm độc nhất vô nhị trên đời, thuộc về Mã Phi Mã.</p>
       </mono>
@@ -1327,11 +1327,11 @@
       </mono>
       <text>
         <p>Nhưng thức này có khuyết điểm.[\s]</p>
-        <p>Dù với tu vi tuyệt đỉnh như Mã Phi Mã, từ lúc kiếm hình hoàn chỉnh đến khi ra đòn, vẫn cần một khoảng thời gian tụ lực cực ngắn.</p>
+        <p>Dù với tu vi tuyệt đỉnh như Mã Phi Mã, từ lúc Kiếm Hình hoàn chỉnh đến khi ra đòn, vẫn cần một khoảng thời gian tụ lực cực ngắn.</p>
       </text>
       <text>Cao thủ võ lâm tầm thường chẳng phát hiện ra, cũng không bắt được sơ hở thoáng qua ấy.</text>
       <text>
-        <p>Thế nhưng, cùng là người tu tập Thái Hư kiếm tâm, liệu Lý Tố Thường có nắm được khe hở ấy không, vẫn còn chưa biết.[\s]</p>
+        <p>Thế nhưng, cùng là người tu tập Thái Hư Kiếm Tâm, liệu Lý Tố Thường có nắm được khe hở ấy không, vẫn còn chưa biết.[\s]</p>
         <p>……Nhưng Mã Phi Mã chẳng né tránh, cũng chẳng che giấu.</p>
       </text>
       <text>
@@ -1354,7 +1354,7 @@
       <bgm id="太鼓乱舞（战斗）"/>
       <text>
         <p>Kiếm xuất![\s]</p>
-        <p>Cự kiếm 「Xích Tuyệt Ảnh」 mang thế lở núi, cuốn cát thành rồng xoáy lên không trung.</p>
+        <p>Cự kiếm 「Xích Tuyệt Ảnh」 mang thế như núi lở, cuốn cát thành vòi rồng xoáy lên không trung.</p>
       </text>
       <cg img="氛围_第二折_瞬尘"/>
       <text>
@@ -1407,15 +1407,15 @@
       <motion chara="-4" action="shake" duration="0.1" range="200" direction="horizontal"/>
       <text>
         <p>Một cây thập tự hoàng kim hiện hình từ hư không trong tay hắn, rồi biến mất như bùng cháy——[\s]</p>
-        <p>Đây là một trong ba chí bảo của Thiên Mệnh phái: 「Lời thề của Judas」!!!</p>
+        <p>Đây là một trong ba bảo vật tối thượng của Thiên Mệnh phái (Schicksal:「Thệ Ước Judah」!!!</p>
       </text>
       <text>
-        <p>Pháp khí do thần nhân thượng cổ để lại nay được mô phỏng tái hiện!</p>
+        <p>Pháp khí do ngươi xưa để lại, nay được mô phỏng tái hiện!</p>
         <p>Những sợi xích vô hình bay về phía Mã Phi Mã, giam cầm gã!</p>
       </text>
       <text>
         <p>Mục tiêu…… đã chỉ định!</p>
-        <p>Năng lượng…… phong cấm!</p>
+        <p>Năng lượng…… phong ấn!</p>
       </text>
       <cg img="CG_第二折_开剑山崩2" duration="1"/>
       <delay t="0.1"/>
@@ -1425,7 +1425,7 @@
       <se id="01-09心跳loop"/>
       <text>
         <p>Cảnh cũ lại tái hiện, y như đêm ba ngày trước, trận tử chiến giữa Lý Tố Thường và 「Lão Ưng」.[\s]</p>
-        <p>Bỗng chốc, lồng ngực Mã Phi Mã chấn động, chân khí tiêu tan sạch sẽ.</p>
+        <p>Bỗng chốc, lồng ngực Mã Phi Mã chấn động, Chân Khí tiêu tan sạch sẽ.</p>
       </text>
       <dialog chara="008">
         <p>[em italic](Ơ——?[/em][\s]</p>
@@ -1444,7 +1444,7 @@
         <p>——Thế Sơn Băng đã thành, còn cần gì sức người phụ trợ?</p>
       </text>
       <text>
-        <p>Chân khí bị phong tỏa hết cũng chẳng sao![\s]</p>
+        <p>Chân Khí bị phong tỏa hết cũng chẳng sao![\s]</p>
         <p>Đại kiếm Xích Tuyệt Ảnh lao về phía trước, thế nặng lực trầm!</p>
       </text>
       <cg img="CG_第二折_开剑山崩3" scale="2" origin="50%,40%"/>
@@ -1456,7 +1456,7 @@
       <text inline="true">Cùng lúc ấy, Mã Phi Mã tung quyền trái, cũng chính là Khai Kiếm • Sơn Băng——</text>
       <text>
         <p/>
-        <p>Dù nội lực mất sạch, gã vẫn là đệ lục kiếm của Thái Hư, Mã Ngạn Khanh thân kinh bách chiến!</p>
+        <p>Dù nội lực mất sạch, gã vẫn là Lục kiếm của Thái Hư, Mã Ngạn Khanh trải qua hàng ngàn trận chiến!</p>
       </text>
       <text>Một quyền hoàn toàn dựa vào sức cơ bắp đánh mạnh vào thân kiếm Hiên Viên, đẩy nó bật lên không trung.</text>
       <text>
@@ -1530,10 +1530,10 @@
       <event action="hide_ui" duration="1"/>
       <motion chara="008" action="show" pos="left" img="马非马-邪恶-标准-远景" duration="1"/>
       <delay t="1"/>
-      <dialog chara="008">「……Đó là công phu gì vậy? Lại có thể khóa được chân khí của ta.」</dialog>
+      <dialog chara="008">「……Đó là công phu gì vậy? Lại có thể khóa được Chân Khí của ta.」</dialog>
       <se id="01-38踏在沙上的脚步声"/>
       <text>Gã đại hán bước về phía người đàn ông tóc vàng,</text>
-      <dialog chara="008">「Ta biết vùng cổ cương Tây Nam có một môn kỳ công 『Huyền Thiên Hóa Khí』, nhưng rõ ràng chẳng phải đường lối của ngươi. Cách ta xa như thế, sao có thể phong tỏa được chứ…… Lẽ nào là độc? Ừm, ngươi hạ độc lão tử từ lúc nào vậy?」</dialog>
+      <dialog chara="008">「Ta biết vùng biên cương Tây Nam có một môn kỳ công 『Huyền Thiên Hóa Khí』, nhưng rõ ràng chẳng giống của ngươi. Cách ta xa như thế, sao có thể phong tỏa được chứ…… Lẽ nào là độc? Ừm, ngươi hạ độc lão tử từ lúc nào vậy?」</dialog>
       <motion chara="008" action="img_trans" img="马非马-笑-标准-远景"/>
       <dialog chara="008" inline="true">「Hầy, thôi bỏ đi, lão tử chẳng quan tâm.</dialog>
       <dialog chara="008">
@@ -1553,7 +1553,7 @@
       <motion chara="008" action="img_trans" img="马非马-疑惑-标准-远景"/>
       <dialog chara="008">「Hửm? Không sao, lúc cần nhặt lại cũng còn kịp.」</dialog>
       <motion chara="008" action="img_trans" img="马非马-苦笑-标准-远景"/>
-      <dialog chara="008">「Vả lại, ngươi phong tỏa được chân khí, quá dựa dẫm vào 『Xích Tuyệt Ảnh』 e rằng ngược lại còn bất lợi cho ta.」</dialog>
+      <dialog chara="008">「Vả lại, ngươi phong tỏa được Chân Khí, quá dựa dẫm vào 『Xích Tuyệt Ảnh』 e rằng ngược lại còn bất lợi cho ta.」</dialog>
       <motion chara="001" action="img_trans" img="奥托-伤严肃-标准-远景"/>
       <dialog chara="001">「……」</dialog>
       <motion chara="008" action="img_trans" img="马非马-疯狂-标准-远景"/>
@@ -1568,7 +1568,7 @@
       <motion chara="008" action="img_trans" img="马非马-邪恶-标准-远景"/>
       <dialog chara="008">「Ha ha ha, đỡ một kiếm của ngươi? Khẩu khí lớn đấy! Thú vị! Được thôi, ta cũng muốn xem thử võ công của ngươi, ngươi định dùng kiếm nào? Hiên Viên của con bé? Mượn Xích Tuyệt Ảnh của ta cũng chẳng sao.」</dialog>
       <motion chara="001" action="img_trans" img="奥托-伤严肃-标准-远景"/>
-      <text>La Sát rủ mi mắt, khẽ thở dài một hơi:</text>
+      <text>La Sát nhắm mắt, khẽ thở dài một hơi:</text>
       <dialog chara="001">「Không cần.」</dialog>
       <bgm looptimes="0"/>
       <transition mode="fade" in="2" stop="0.5" out="0" color="#000000"/>
@@ -1599,17 +1599,17 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Có ngưỡng mộ,</p>
-        <p>có ghen tị,</p>
-        <p>có tự lừa dối,</p>
-        <p>có cuồng hỷ,</p>
-        <p>có hối hận……</p>
+        <p>Ngưỡng mộ,</p>
+        <p>Ghen tị,</p>
+        <p>Tự lừa dối,</p>
+        <p>Vui vẻ tột độ,</p>
+        <p>Hối hận……</p>
         <p>……và cả hoài niệm.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p>[em italic]Sao…… có thể?[/em]</p>
-        <p>Muôn vàn cảm xúc, theo thanh kiếm rực lửa đang ngưng tụ trong tay La Sát trước mắt mà dâng trào trong lòng, đập nát kiếm tâm Chỉ Thủy Vô Trần.</p>
+        <p>Muôn vàn cảm xúc, theo thanh kiếm rực lửa đang ngưng tụ trong tay La Sát trước mắt mà dâng trào trong lòng, đập nát Kiếm Tâm Chỉ Thủy Vô Trần.</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -1627,11 +1627,11 @@
       </mono>
       <mono pageend="true">
         <p>Chỉ mới mấy giây trước, trong tay con quỷ La Sát tuyệt đối trống không, tuyệt đối!</p>
-        <p>Nếu đã vậy…… thanh hỏa kiếm ngưng tụ từ chân khí này từ đâu mà có?</p>
+        <p>Nếu đã vậy…… thanh hỏa kiếm ngưng tụ từ Chân Khí này từ đâu mà có?</p>
       </mono>
       <mono chara="008">
         <p/>
-        <p>「Kiếm thần……」</p>
+        <p>「Kiếm Thần……」</p>
       </mono>
       <mono pageend="true">
         <p>Mã Phi Mã lẩm bẩm,</p>
@@ -1639,9 +1639,9 @@
       </mono>
       <mono>
         <p/>
-        <p>Uẩn thứ năm của Thái Hư kiếm khí: Thần uẩn.</p>
-        <p>Lấy thần hóa kiếm, kiếm khí tự sinh.</p>
-        <p>Kiếm kỹ tuyệt thế mà chỉ Xích Diên chân nhân và ngũ sư tỷ mới nắm được.</p>
+        <p>Uẩn thứ năm của Thái Hư Kiếm Khí: Thần Uẩn.</p>
+        <p>Lấy thần hóa kiếm, Kiếm Khí tự sinh.</p>
+        <p>Kiếm kỹ tuyệt thế mà chỉ Xích Diên chân nhân và Ngũ sư tỷ mới nắm được.</p>
         <p>Giờ phút này, lại ngưng hiện trong tay tên La Sát tóc vàng này.</p>
       </mono>
       <event action="hide_ui" duration="1"/>
@@ -1649,8 +1649,8 @@
       <delay t="1"/>
       <mono pageend="true">
         <p/>
-        <p>Sự kinh ngạc tột cùng đập nát kiếm tâm của Mã Phi Mã.</p>
-        <p>Còn chiến ý sôi trào lại nặn những mảnh vụn ấy thành một kiếm tâm khác.</p>
+        <p>Sự kinh ngạc tột cùng đập nát Kiếm Tâm của Mã Phi Mã.</p>
+        <p>Còn chiến ý sôi trào lại nặn những mảnh vụn ấy thành một Kiếm Tâm khác.</p>
       </mono>
       <event action="hide_ui" duration="2"/>
       <bg img="心湖（5）止水" duration="2"/>
@@ -1682,15 +1682,15 @@
       <mono pageend="true">
         <p/>
         <p>「Chuẩn bị xong chưa?」</p>
-        <p>——Người đàn ông này, hắn tựa như sứ giả đến từ Diêm La.</p>
+        <p>——Người đàn ông này, hắn tựa như sứ giả đến từ địa ngục.</p>
         <p/>
         <p>Mã Phi Mã gật đầu, gã đã quên mất phải nói thế nào.</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Bao lâu rồi nhỉ? Từ khi sư phụ Xích Diên để lại một vết kiếm trên mặt gã, rốt cuộc đã bao lâu rồi?[\s]</p>
+        <p>Bao lâu rồi? Từ khi sư phụ Xích Diên để lại một vết kiếm trên mặt gã, rốt cuộc đã bao lâu rồi?[\s]</p>
         <p/>
-        <p>Chưa từng đối mặt với mối uy hiếp đáng sợ đến thế, chưa từng đến gần Diêm La và cầu Nại Hà như thế![\s]</p>
+        <p>Chưa từng đối mặt với mối uy hiếp đáng sợ đến thế, chưa từng đến gần Diêm Vương và cầu Nại Hà như thế![\s]</p>
         <p/>
         <p>Chưa từng có, tuyệt cảnh cận kề lúc cháy cạn như thế!</p>
       </mono>
@@ -1702,7 +1702,7 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Chân khí xung quanh tràn vào khắp các đại khiếu huyệt của Mã Phi Mã,</p>
+        <p>Chân Khí xung quanh tràn vào khắp các đại khiếu huyệt của Mã Phi Mã,</p>
         <p>chẳng màng thân thể có chịu nổi hay không, chẳng bận tâm xác thịt tổn thương bao nhiêu,</p>
         <p>chỉ chờ một kiếm này xuất ra, một kiếm này lao tới!</p>
       </mono>
@@ -1715,7 +1715,7 @@
         <p/>
         <p>La Sát vung kiếm, kiếm quang xé qua không khí, vang lên tiếng xèo xèo.[\s]</p>
         <p/>
-        <p>Thủ Kiếm hình, Hóa Kiếm hình…… những chiêu phòng thủ mạnh nhất của Thái Hư kiếm khí lần lượt lướt qua tâm trí Mã Phi Mã.</p>
+        <p>Thủ Kiếm hình, Hóa Kiếm hình…… những chiêu phòng thủ mạnh nhất của Thái Hư Kiếm Khí lần lượt lướt qua tâm trí Mã Phi Mã.</p>
         <p/>
         <p>Rồi, chẳng chút bất ngờ,</p>
         <p>Mã Phi Mã nhận ra rằng dưới một kiếm chí cường này, trước sức hủy diệt tuyệt đối này,</p>
@@ -1737,7 +1737,7 @@
         <p/>
         <p/>
         <p>Thì ra, ngày chết chính là hôm nay, chẳng sớm chẳng muộn.</p>
-        <p>Thế nhưng, bại dưới tay kiếm thần, dẫu chết có gì phải hối tiếc?</p>
+        <p>Thế nhưng, bại dưới tay Kiếm Thần, dẫu chết có gì phải hối tiếc?</p>
       </mono>
       <transition mode="fade" in="2" stop="1" out="2" color="#000000"/>
       <event action="hide_ui" duration="2"/>
@@ -1869,7 +1869,7 @@
       <motion chara="002" action="img_trans" img="素裳-疲惫无神-背手-近景"/>
       <dialog chara="007">「Hoảng cái gì? Lão Lục đáng sợ lắm sao.」</dialog>
       <text>Lăng Sương lạnh lùng nói,</text>
-      <dialog chara="007">「Con tưởng ai đưa hai đứa về đây? Không sao, lo cho con xong, vi sư sẽ tự đi đuổi hắn.」</dialog>
+      <dialog chara="007">「Con tưởng ai đưa hai đứa về đây? Không sao, lo cho con xong, vi sư sẽ tự đuổi hắn đi.」</dialog>
       <dialog chara="002">「Ơ……」</dialog>
       <text>Cơn đau xông xáo ngang dọc trong đầu cô bé, khiến nàng chẳng có thời gian nghĩ kỹ.</text>
       <motion chara="002" action="img_trans" img="素裳-惊讶2-背手-近景"/>
@@ -1880,7 +1880,7 @@
       <motion chara="002" action="hide" img="素裳-疲惫无神-背手-近景"/>
       <cg img="CG_第二折_奥托与李素裳"/>
       <text>Tố Thường nhìn theo lời, quả nhiên thấy La Sát đang ngủ ngay bên cạnh mình.</text>
-      <text>Có hơi bất ngờ đấy: từ lúc quen nhau đến giờ, đây là lần đầu tiên thấy hắn nhắm mắt.</text>
+      <text>Có hơi bất ngờ: từ lúc quen nhau đến giờ, đây là lần đầu tiên thấy hắn nhắm mắt.</text>
       <cg img="CG_第二折_奥托与李素裳" scale="2" origin="100%, 75%" duration="60"/>
       <mono>
         <p/>
@@ -1916,7 +1916,7 @@
       <motion chara="002" action="show" pos="left" img="素裳-撒娇哭-背手-近景"/>
       <se id="01-29下颚命中"/>
       <text>Thiếu nữ theo bản năng túm chặt chăn, đạp một cước hất La Sát ra.</text>
-      <text>Gã dị bang tóc vàng lăn xuống giường như một khúc gỗ tròn, nằm bẹp dưới đất, vẫn chưa tỉnh.</text>
+      <text>Gã dị bang tóc vàng lăn xuống giường như một khúc gỗ tròn, nằm bẹp dưới đất, vẫn bất tỉnh.</text>
       <motion chara="002" action="show" pos="left" img="素裳-撒娇哭-普通-近景"/>
       <motion chara="007" action="show" pos="right" img="凌霜-注视-标准-近景"/>
       <motion chara="002" action="shake" duration="0.5" range="3" direction="default"/>
@@ -1934,7 +1934,7 @@
       <motion chara="002" action="img_trans" img="素裳-撒娇哭-普通-近景"/>
       <dialog chara="002">「Sư phụ à——nam nữ thụ thụ bất thân mà!」</dialog>
       <dialog chara="007">「Ừm……」</dialog>
-      <text>Sư phụ rủ mi mắt, trầm ngâm không nói.</text>
+      <text>Sư phụ nhắm mắt, trầm ngâm không nói.</text>
       <motion chara="002" action="img_trans" img="素裳-委屈-抱手-近景"/>
       <text>Thiếu nữ thầm thở dài, chợt nhận ra bắt sư phụ hiểu lẽ thường này, quả thật có hơi khắt khe.</text>
       <text>Dù sao thì——</text>
@@ -1943,7 +1943,7 @@
     <scene id="21" type="block" prev="20" title="Đệ tử thứ năm của Thái Hư 2">
       <mono>
         <p/>
-        <p>Là đệ tử thứ năm của Thái Hư; trăm năm nay, ngoài Xích Diên chân nhân, là người duy nhất lĩnh ngộ được tuyệt học tối thượng 「Thái Hư Kiếm Thần」;</p>
+        <p>Là đệ tử thứ năm của Thái Hư; trăm năm nay, ngoài Xích Diên Chân Nhân, là người duy nhất lĩnh ngộ được tuyệt học tối thượng 「Thái Hư Kiếm Thần」;</p>
       </mono>
       <mono>
         <p/>
@@ -1966,7 +1966,7 @@
       <text>Nhưng……</text>
       <motion chara="007" action="img_trans" img="凌霜-标准-标准-近景"/>
       <dialog chara="007">「Ừ, là vi sư không phải.」</dialog>
-      <text>Chỉ những ai có may mắn quen thân với nàng mới biết……</text>
+      <text>Chỉ những ai có may mắn thân quen với Lăng Sương mới biết……</text>
       <motion chara="007" action="img_trans" img="凌霜-免了-标准-近景"/>
       <dialog chara="007">「Lẽ ra vi sư phải nghĩ đến, tuổi như con, cũng đến lúc tính chuyện nam nữ rồi.」</dialog>
       <text>……công phu tự nói tự hiểu của người này thâm hậu đến nhường nào.</text>
@@ -1995,8 +1995,8 @@
       <dialog chara="002">「Là Mã…… sư thúc đả thương hắn sao?」</dialog>
       <text>Lăng Sương lắc đầu,</text>
       <motion chara="007" action="img_trans" img="凌霜-思考-标准-近景"/>
-      <dialog chara="007" inline="true">「Chút tu vi ấy của hắn, e rằng Lão Lục chẳng thèm để mắt. Hắn bại vì dầu cạn đèn tắt.</dialog>
-      <dialog chara="007">Để đấu với Lão Lục, hắn đã dùng cạn từng phần chân khí trong người——nói từng phần, tuyệt không khoa trương. Chẳng biết dùng tà pháp gì, không chết đã là mạng lớn.」</dialog>
+      <dialog chara="007" inline="true">「Chút công lực ấy của hắn, e rằng Lão Lục chẳng thèm để mắt. Hắn bại vì dầu cạn đèn tắt.</dialog>
+      <dialog chara="007">Để đấu với Lão Lục, hắn đã dùng cạn từng phần Chân Khí trong người——ta nói từng phần, không hề khoa trương chút nào. Chẳng biết dùng tà pháp gì, không chết đã là mạng lớn.」</dialog>
       <text>Ánh mắt sư phụ quét qua người đàn ông tóc vàng dưới đất.</text>
       <motion chara="007" action="img_trans" img="凌霜-免了-标准-近景"/>
       <dialog chara="007">「Một bàn tay cháy thành than rồi, e là phế mất. Gân cốt không có gì đáng ngại, nhưng nội hao quá nặng, tổn hại thọ nguyên rất lớn, không giảm thọ mười năm thì cũng thành tàn tật. Ta khuyên con nên cân nhắc lại đi, loại đàn ông này không lấy được đâu.」</dialog>
@@ -2021,22 +2021,22 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Chỉ cần hắn có đủ chân khí……</p>
+        <p>Chỉ cần hắn có đủ Chân Khí……</p>
       </mono>
       <cg/>
       <motion chara="002" action="show" img="素裳-悲伤目前-背手-近景" pos="left"/>
       <dialog chara="002">「Sư phụ, đồ nhi có một thỉnh cầu.」</dialog>
       <motion chara="007" action="show" img="凌霜-注视-标准-近景" pos="right"/>
       <dialog chara="007">「Ừ, nói đi.」</dialog>
-      <dialog chara="002">「Đồ nhi…… muốn xin sư phụ truyền kiếm khí cho hắn.」</dialog>
+      <dialog chara="002">「Đồ nhi…… muốn xin sư phụ truyền Kiếm Khí cho hắn.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-哼-标准-近景"/>
-      <dialog chara="007">「Thái Hư kiếm khí? Tuổi hắn thế này e là không học nổi đâu. Con dạy hắn kiếm tâm quyết, để hắn tự thử xem.」</dialog>
+      <dialog chara="007">「Thái Hư Kiếm Khí? Tuổi hắn thế này e là không học nổi đâu. Con dạy hắn Kiếm Tâm Quyết, để hắn tự thử xem.」</dialog>
       <motion chara="002" action="img_trans" img="素裳-悲伤目下-抱手-近景"/>
       <dialog chara="002" inline="true">「Ơ? Con không có ý đó mà, con nói là truyền nội lực cho hắn……</dialog>
       <motion chara="002" action="img_trans" img="素裳-惊讶-普通-近景"/>
-      <dialog chara="002">Khoan đã, kiếm tâm quyết dạy người ngoài được sao?」</dialog>
+      <dialog chara="002">Khoan đã, Kiếm Tâm Quyết dạy người ngoài được sao?」</dialog>
       <dialog chara="007">「Có gì mà không được?」</dialog>
-      <dialog chara="002">「Sư, sư tổ chẳng lẽ không cấm truyền ra ngoài sao?」</dialog>
+      <dialog chara="002">「Sư, Sư tổ chẳng lẽ không cấm truyền ra ngoài sao?」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-思考-标准-近景"/>
       <dialog chara="007">「……」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-拒绝-标准-近景"/>
@@ -2048,11 +2048,11 @@
       <motion chara="002" action="img_trans" img="素裳-绝望张嘴-抱手-近景"/>
       <dialog chara="002" inline="true">「Con cũng đâu có……</dialog>
       <motion chara="002" action="img_trans" img="素裳-专注-背手-近景"/>
-      <dialog chara="002" inline="true">Haiz, thôi bỏ đi! Con muốn nhờ sư phụ dùng Thái Hư kiếm khí khôi phục nội lực cho hắn.</dialog>
+      <dialog chara="002" inline="true">Haiz, thôi bỏ đi! Con muốn nhờ sư phụ dùng Thái Hư Kiếm Khí khôi phục nội lực cho hắn.</dialog>
       <motion chara="002" action="img_trans" img="素裳-严肃-普通-近景"/>
       <dialog chara="002">
         <p/>
-        <p>Hắn có một pháp bảo lợi hại, chỉ cần đủ chân khí, vết thương nào cũng chữa khỏi được.」</p>
+        <p>Hắn có một pháp bảo lợi hại, chỉ cần đủ Chân Khí, vết thương nào cũng chữa khỏi được.」</p>
       </dialog>
       <motion chara="007" action="img_trans" img="凌霜-厌烦-标准-近景"/>
       <dialog chara="007">「Ồ.」</dialog>
@@ -2072,7 +2072,7 @@
       <transition mode="fade" in="3" stop="0.5" out="0" color="#000000"/>
       <event action="goto" to="22"/>
     </scene>
-    <scene id="22" prev="21" title="Nhận Bất Phá">
+    <scene id="22" prev="21" title="Nhận Bất Phá (Vỏ Kiếm Gỗ)">
       <transition mode="fade" stop="0.5" out="3" color="#000000"/>
       <bgm id="秋恋古道（慢抒情）"/>
       <bg img="BGSky00"/>
@@ -2111,7 +2111,7 @@
       <motion chara="008" action="show" pos="left" img="马非马-笑-标准-远景"/>
       <dialog chara="008">「Hê, vẫn là sư tỷ không coi đệ là người ngoài. Hai mươi năm rồi, kiểu gì cũng phải già chứ.」</dialog>
       <motion chara="008" action="img_trans" img="马非马-微笑-标准-远景"/>
-      <text>Mã Phi Mã bất giác bật cười, xa cách bao năm, ngũ sư tỷ vẫn y như xưa, sao gã không vui cho được?</text>
+      <text>Mã Phi Mã bất giác bật cười, xa cách bao năm, Ngũ sư tỷ vẫn y như xưa, sao gã không vui cho được?</text>
       <dialog chara="007">「……Người thì già, lòng chẳng thấy lớn thêm.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-哼-标准-远景"/>
       <text>Lăng Sương liếc vào trong nhà, lạnh lùng nói:</text>
@@ -2154,9 +2154,9 @@
       <motion chara="008" action="img_trans" img="马非马-豪迈笑-握剑"/>
       <dialog chara="008">
         <p>「Ha ha ha ha, trước mặt sư tỷ, đệ nào dám múa rìu qua mắt thợ?</p>
-        <p>Cho dù ngũ sư tỷ không có kiếm Hiên Viên, đệ cũng chẳng phải đối thủ mà.」</p>
+        <p>Cho dù Ngũ sư tỷ không có kiếm Hiên Viên, đệ cũng chẳng phải đối thủ mà.」</p>
       </dialog>
-      <text>Mã Phi Mã cười lớn, rồi sắc mặt nghiêm lại, cung kính hành lễ với cô gái:</text>
+      <text>Mã Phi Mã cười lớn, rồi sắc mặt nghiêm lại, cung kính hành lễ :</text>
       <motion chara="008" action="img_trans" img="马非马-沉思-握剑"/>
       <dialog chara="008">「Hai mươi năm không gặp, đệ muốn xin sư tỷ chỉ giáo một chiêu, xem mấy năm nay đệ có tiến bộ gì không.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-免了-标准-远景"/>
@@ -2178,11 +2178,11 @@
       <motion chara="007" action="img_trans" img="凌霜-免了-标准-远景"/>
       <dialog chara="007">「Không cần.」</dialog>
       <motion chara="008" action="img_trans" img="马非马-苦笑-握剑"/>
-      <dialog chara="008">「Đệ tin.」</dialog>
+      <dialog chara="008">「Đệ tin tỷ.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-哼-标准-远景"/>
       <text>Mã Phi Mã lắc lắc cự kiếm trong tay,</text>
       <motion chara="008" action="img_trans" img="马非马-豪迈笑-握剑"/>
-      <dialog chara="008">「Nhưng đây là kiếm Hiên Viên đấy, Thái Hư kiếm khí kiếm xuất không hư, sư tỷ tốt nhất đừng khinh suất.」</dialog>
+      <dialog chara="008">「Nhưng đây là kiếm Hiên Viên đấy, Thái Hư Kiếm Khí kiếm xuất không hư, Sư tỷ tốt nhất đừng khinh suất.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-嫌弃-标准-远景"/>
       <dialog chara="007">「Nói thừa, ta không biết kiếm xuất không hư chắc? Ta đâu có 『Hiên Viên』, dùng binh khí gì chẳng như nhau?」</dialog>
       <motion chara="008" action="img_trans" img="马非马-闭眼-握剑"/>
@@ -2249,15 +2249,15 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Đây chính là kiếm ý của đệ tử thứ sáu Thái Hư: 「Xích Tuyệt Ảnh」!</p>
+        <p>Đây chính là Kiếm Ý của đệ tử thứ sáu Thái Hư: 「Xích Tuyệt Ảnh」!</p>
       </mono>
       <mono>
         <p/>
-        <p>Rót chân khí vào kiếm Hiên Viên, lại dùng kiếm ý Thái Hư bẻ cong ánh sáng.</p>
+        <p>Rót chân khí vào kiếm Hiên Viên, lại dùng Kiếm Ý Thái Hư bẻ cong ánh sáng.</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Khổ luyện kiếm ý hơn hai mươi năm, nay Mã Phi Mã đã có thể tùy ý dùng ánh sáng tạo ra ảnh trong gương.</p>
+        <p>Khổ luyện Kiếm Ýkiếm ý hơn hai mươi năm, nay Mã Phi Mã đã có thể tùy ý dùng ánh sáng tạo ra ảnh trong gương.</p>
       </mono>
       <event action="hide_ui"/>
       <cg img="CG_第二折_马非马分身3" duration="3"/>
@@ -2285,7 +2285,7 @@
       <dialog chara="007">「Rõ ràng là tỉ võ,」</dialog>
       <text>Lăng Sương cáu kỉnh nói,</text>
       <motion chara="007" action="img_trans" img="凌霜-拒绝-标准-远景"/>
-      <dialog chara="007">「sao lại thành ra đoán đố thế này?」</dialog>
+      <dialog chara="007">「sao lại thành ra đánh đố thế này?」</dialog>
       <dialog chara="008">「Ha, vậy phải hỏi sư tỷ có chắc đoán ra ta ở đâu không đã!」</dialog>
       <text>Giọng Mã Phi Mã vọng lại từ xa.</text>
       <motion chara="007" action="img_trans" img="凌霜-哼-标准-远景"/>
@@ -2334,36 +2334,36 @@
       <motion chara="008" action="img_trans" img="马非马-苦笑-标准-远景"/>
       <dialog chara="008">「Ta sớm biết mình chẳng phải đối thủ của sư tỷ, nhưng tỷ làm thế nào vậy? Ta còn chưa……」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-看戏-标准-远景"/>
-      <dialog chara="007">「Kiếm ý của ngươi có ba sơ hở.」</dialog>
+      <dialog chara="007">「Kiếm Ý của ngươi có ba sơ hở.」</dialog>
       <text>Lăng Sương uể oải nhận xét:</text>
       <motion chara="007" action="img_trans" img="凌霜-免了-标准-远景"/>
-      <dialog chara="007">「Thứ nhất là thủy kính. Mỗi hóa thân đều mang đúng động tác tư thế của chính ngươi, đoán ra ngươi ở đâu chẳng có gì khó.」</dialog>
+      <dialog chara="007">「Thứ nhất là Thủy Kính. Mỗi hóa thân đều mang đúng động tác tư thế của chính ngươi, đoán ra ngươi ở đâu chẳng có gì khó.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-嫌弃-标准-远景"/>
       <dialog chara="007">「Thứ hai là âm thanh. Ngươi không nên đáp lời ta khi đang giao đấu. Kiếm Hiên Viên tuy điều khiển được ánh sáng, nhưng không đổi được nơi phát ra tiếng nói.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-哼-标准-远景"/>
       <dialog chara="007">「Thứ ba là luồng khí. Chẳng cần dùng mắt thịt mà nhìn, chỉ cần ngươi động đậy, dòng khí lưu chuyển tự khắc phơi bày vị trí của ngươi.」</dialog>
       <bgm looptimes="0"/>
       <motion chara="008" action="img_trans" img="马非马-悲伤-标准-远景"/>
-      <dialog chara="008">「Ha ha…… nhị sư tỷ cũng nói vậy.」</dialog>
+      <dialog chara="008">「Ha ha…… Nhị sư tỷ cũng nói vậy.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-小恶魔-标准-远景"/>
-      <dialog chara="007">「Lắm lời. Ta còn thấy được ba sơ hở, lão nhị ít nhất cũng thấy được mười.」</dialog>
+      <dialog chara="007">「Lắm lời. Ta còn thấy được ba sơ hở, Lão Nhị ít nhất cũng thấy được mười.」</dialog>
       <dialog chara="008">「……」</dialog>
       <motion chara="008" action="img_trans" img="马非马-笑-标准-远景"/>
       <bgm id="秋恋古道（慢抒情）"/>
       <motion chara="007" action="img_trans" img="凌霜-标准-标准-远景"/>
-      <dialog chara="008">「Ha, mẹ kiếp, là bản lĩnh lão tử chưa tới nơi tới chốn.」</dialog>
+      <dialog chara="008">「Ha, mẹ kiếp, là bản lĩnh đệ chưa tới nơi tới chốn.」</dialog>
       <motion chara="008" action="img_trans" img="马非马-闭目-标准-远景"/>
-      <dialog chara="008">「Thua sư tỷ thì không oan, nhưng chẳng ngờ một cái vỏ gỗ…… lại phá được kiếm ý Thái Hư.」</dialog>
+      <dialog chara="008">「Thua sư tỷ thì không oan, nhưng chẳng ngờ một cái vỏ gỗ…… lại phá được Kiếm Ý Thái Hư.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-哼-标准-远景"/>
       <dialog chara="007">
-        <p>「Cũng đừng tự hạ mình quá thế, lão lục, ngươi tiến bộ thần tốc rồi đấy.</p>
-        <p>Trước kia chỉ biết bày mấy trò vặt, nay đã hóa được phân thân, đủ thấy ngươi quả có rèn giũa kiếm ý.</p>
-        <p>Ngoài lão nhị và ta ra, kẻ khác muốn thắng ngươi cũng chẳng dễ.」</p>
+        <p>「Cũng đừng tự hạ mình quá thế, Lão Lục, ngươi tiến bộ thần tốc rồi đấy.</p>
+        <p>Trước kia chỉ biết bày mấy trò vặt, nay đã hóa được phân thân, đủ thấy ngươi quả có rèn giũa Kiếm Ý.</p>
+        <p>Ngoài Lão Nhị và ta ra, kẻ khác muốn thắng ngươi cũng chẳng dễ.」</p>
       </dialog>
       <motion chara="007" action="img_trans" img="凌霜-对吧-标准-远景"/>
       <dialog chara="007" inline="true">「Nhưng ngươi đã lặn lội nghìn dặm tìm ta thử chiêu, ta cũng vui lòng chiều ngươi. Dùng mẹo mà thắng thì nhạt nhẽo quá, ta cứ phải phá thẳng chiêu của ngươi——</dialog>
       <motion chara="007" action="img_trans" img="凌霜-微笑-标准-远景"/>
-      <dialog chara="007">Ai bảo ngươi đánh đồ đệ của ta? Đánh chó còn phải ngó mặt chủ chứ.」</dialog>
+      <dialog chara="007">Ai bảo ngươi dám đánh đồ đệ của ta? Đánh chó còn phải ngó mặt chủ chứ.」</dialog>
       <motion chara="008" action="img_trans" img="马非马-苦笑-标准-远景"/>
       <motion chara="007" action="img_trans" img="凌霜-厌烦-标准-远景"/>
       <dialog chara="007">「Còn nữa,」</dialog>
@@ -2372,17 +2372,17 @@
       <motion chara="007" action="img_trans" img="凌霜-标准-标准-远景"/>
       <dialog chara="007">
         <p>「Đây chỉ là cái vỏ gỗ tầm thường, vốn chẳng dùng được vào việc gì.</p>
-        <p>Chiêu đánh bại ngươi không phải kiếm hồn, mà là kiếm thần——hiểu chưa? Thua thế không oan chứ?」</p>
+        <p>Chiêu đánh bại ngươi không phải Kiếm Hồn, mà là Kiếm Thần——hiểu chưa? Thua thế không oan chứ?」</p>
       </dialog>
       <event action="goto" to="24"/>
     </scene>
     <scene id="24" type="block" prev="23" title="Nhận Bất Phá 3">
       <motion chara="008" action="img_trans" img="马非马-微惊-标准-远景"/>
       <dialog chara="008">「……」</dialog>
-      <text>Lời Lăng Sương tuy chẳng nể nang, nhưng Mã Phi Mã biết nàng đang khen mình.</text>
+      <text>Lời Lăng Sương tuy chẳng nể nang, nhưng Mã Phi Mã biết sư tỷ đang khen mình.</text>
       <mono pageend="true">
         <p/>
-        <p>Luận về võ công, thế gian này ngoài sư phụ Xích Diên chân nhân, không còn ai sánh vai được với Lăng Sương.</p>
+        <p>Luận về võ công, thế gian này ngoài sư phụ Xích Diên Chân Nhân, không còn ai sánh vai được với Lăng Sương.</p>
       </mono>
       <event action="hide_ui"/>
       <motion chara="007" action="hide" duration="0"/>
@@ -2392,7 +2392,7 @@
       <event action="show_ui"/>
       <mono>
         <p/>
-        <p>Tuyệt học cái thế 「Thái Hư kiếm khí」 có tất cả ngũ uẩn: Tâm, Hình, Ý, Hồn, Thần.</p>
+        <p>Tuyệt học cái thế 「Thái Hư Kiếm Khí」 có tất cả Ngũ Uẩn: Tâm, Hình, Ý, Hồn, Thần.</p>
       </mono>
       <mono>
         <p/>
@@ -2405,7 +2405,7 @@
       <cg img="氛围_通用_冰块"/>
       <mono pageend="true">
         <p/>
-        <p>Còn kiếm thần——từ sau Xích Diên chân nhân, hơn nghìn năm qua, người đạt được chỉ có một mình Lăng Sương.</p>
+        <p>Còn kiếm thần——từ sau Xích Diên Chân Nhân, hơn nghìn năm qua, người đạt được chỉ có một mình Lăng Sương.</p>
       </mono>
       <mono>
         <p/>
@@ -2417,7 +2417,7 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Kiếm khí theo ý, bằng thần hóa kiếm, chính là Vô Thượng Tự Tại kiếm thần.</p>
+        <p>Kiếm Khí theo ý, bằng thần hóa kiếm, chính là Vô Thượng Tự Tại Kiếm Thần.</p>
       </mono>
       <event action="hide_ui"/>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
@@ -2429,7 +2429,7 @@
       <event action="show_ui"/>
       <dialog chara="008">「Tiếc thật, Xích Tuyệt Ảnh còn mấy thức nữa, ta vốn định lần lượt thi triển hết.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-免了-标准-远景"/>
-      <dialog chara="007">「Thôi khỏi, đỡ ngươi một chiêu đã thấy phiền. Nếu chẳng nghe nói giờ ngươi ngang ngược lắm, muốn đánh ai thì chưa kẻ nào tránh thoát, ta cũng lười để ý tới ngươi.」</dialog>
+      <dialog chara="007">「Thôi khỏi, đỡ ngươi một chiêu đã thấy phiền. Nếu không phải là ta nghe đồn giờ ngươi ngang ngược lắm, một khi đã muốn đánh ai thì chưa kẻ nào thoát được, chứ không ta cũng lười để ý tới ngươi.」</dialog>
       <motion chara="008" action="img_trans" img="马非马-微惊-标准-远景"/>
       <dialog chara="008">「Không ngờ sư tỷ vẫn để tâm tới chuyện của ta.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-厌烦-标准-远景"/>
@@ -2440,9 +2440,9 @@
         <p>Ta thật lấy làm lạ, sao cả giang hồ cứ xoay quanh mỗi mình ngươi thế? Các sư tỷ chết sạch rồi à?」</p>
       </dialog>
       <motion chara="008" action="img_trans" img="马非马-苦笑-标准-远景"/>
-      <text>Đệ tử thứ sáu của Thái Hư cười khổ. Hai mươi năm không gặp, hắn vẫn chẳng giỏi chuyện trò với ngũ sư tỷ:</text>
+      <text>Đệ tử thứ sáu của Thái Hư cười khổ. Hai mươi năm không gặp, hắn vẫn chẳng giỏi chuyện trò với Ngũ sư tỷ:</text>
       <dialog chara="008">「……Mọi người vẫn khỏe, Triều Vũ giờ là thê tử của ta.」</dialog>
-      <dialog chara="007">「Ồ, nghe nói rồi. Thái Hư kiếm phái——không hổ là lão đại, đến cái tên cũng lười đổi. Được lắm, ta nghe đồn ngươi vừa thành thân đã chạy lên Bắc Hoang, đuổi theo một con ngựa mấy trăm dặm.」</dialog>
+      <dialog chara="007">「Ồ, nghe nói rồi. Thái Hư Kiếm Phái——không hổ là Lão đại, đến cái tên cũng lười đổi. Mà ngươi cũng giỏi lắm, nghe đồn vừa thành thân xong người đã chạy lên Bắc Hoang, đuổi theo một con ngựa mấy trăm dặm.」</dialog>
       <motion chara="008" action="img_trans" img="马非马-悲伤-标准-远景"/>
       <text>Mã Phi Mã sờ sờ chóp mũi, nhìn về phía Dạ Huyết. Hắn tới Bắc Hoang vốn chẳng phải vì nó, nhưng lại kết giao được người bạn tri kỷ suốt đời ở nơi ấy.</text>
       <motion chara="007" action="img_trans" img="凌霜-看戏-标准-远景"/>
@@ -2454,15 +2454,15 @@
       <motion chara="008" action="img_trans" img="马非马-沉思-标准-远景"/>
       <dialog chara="008">「……Sư tỷ, đừng đùa nữa.」</dialog>
       <text>Lăng Sương lại không cười:</text>
-      <dialog chara="007">「Ngươi bị làm sao vậy, lão lục? Hồi nhỏ ngươi đâu phải cái tính này, ngoan ngoãn dễ bảo, chưa từng gây chuyện, còn giống con gái hơn cả mấy chị em bọn ta. Mười mấy năm nay ngươi đánh nhau, e còn nhiều hơn sư phụ đánh suốt mấy nghìn năm.」</dialog>
+      <dialog chara="007">「Ngươi bị làm sao vậy, Lão lục? Hồi nhỏ ngươi đâu phải cái tính này, ngoan ngoãn dễ bảo, chưa từng gây chuyện, còn giống con gái hơn cả mấy chị em bọn ta. Mười mấy năm nay ngươi đánh nhau, e còn nhiều hơn sư phụ đánh suốt mấy nghìn năm.」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-标准-标准-远景"/>
-      <dialog chara="007">「Thế mà đánh tới đánh lui, cũng chẳng thấy ngươi đánh ra được danh tiếng gì? Giờ ngươi là thiên hạ đệ nhất Trung Nguyên, võ lâm chí tôn chắc?」</dialog>
+      <dialog chara="007">「Thế mà đánh tới đánh lui, cũng chẳng thấy ngươi đánh ra được danh tiếng gì? Giờ ngươi là Thiên Hạ Đệ Nhất Trung Nguyên, Võ Lâm Chí Tôn chắc?」</dialog>
       <motion chara="008" action="img_trans" img="马非马-笑-标准-远景"/>
-      <dialog chara="008" inline="true">「Ha ha, ta không tranh cái đó. Dù Thái Hư kiếm khí luyện tinh thông tới đâu, ta cũng chẳng thắng nổi các sư tỷ.</dialog>
+      <dialog chara="008" inline="true">「Ha ha, ta không tranh cái đó. Dù Thái Hư Kiếm Khí luyện tinh thông tới đâu, ta cũng chẳng thắng nổi các sư tỷ.</dialog>
       <motion chara="008" action="img_trans" img="马非马-悲伤-标准-远景"/>
       <dialog chara="008">
         <p/>
-        <p>Võ lâm chí tôn…… thật ra có gì hay? Thiên hạ đệ nhất, ai thèm chứ?</p>
+        <p>Võ Lâm Chí Tôn…… thật ra có gì hay? Thiên Hạ Đệ Nhất, ai thèm chứ?</p>
         <p>Sư phụ thần công cái thế, vậy mà rốt cuộc kết cục ra sao……」</p>
       </dialog>
       <motion chara="007" action="img_trans" img="凌霜-思考-标准-远景"/>
@@ -2475,10 +2475,10 @@
       <dialog chara="008">「Có.」</dialog>
       <text>Mã Phi Mã bước lên một bước,</text>
       <motion chara="008" action="img_trans" img="马非马-标准-标准-远景"/>
-      <dialog chara="008">「Có một việc rất hệ trọng, nhị sư tỷ dặn ta nhất định phải đích thân nói với tỷ.」</dialog>
+      <dialog chara="008">「Có một việc rất hệ trọng, Nhị sư tỷ dặn ta nhất định phải đích thân nói với tỷ.」</dialog>
       <dialog chara="007">「Sao không nói sớm?」</dialog>
       <motion chara="008" action="img_trans" img="马非马-认真-标准-远景"/>
-      <dialog chara="008">「Có liên quan tới sư phụ.」</dialog>
+      <dialog chara="008">「Có liên quan tới Sư phụ.」</dialog>
       <motion chara="008" action="img_trans" img="马非马-悲伤-标准-远景"/>
       <bgm looptimes="0"/>
       <text>Bước chân đệ tử thứ năm của Thái Hư khựng lại.</text>
@@ -2515,7 +2515,7 @@
       <event action="show_ui"/>
       <text>Tiếng hát trong trẻo của cô bé chợt tắt ngấm.</text>
       <dialog chara="002">「……」</dialog>
-      <text>Chẳng vì lẽ gì, Lý Tố Thường vận chuyển kiếm tâm, để mặt hồ trong lòng đông lại thành một khối băng khổng lồ.</text>
+      <text>Chẳng vì lẽ gì, Lý Tố Thường vận chuyển Kiếm Tâm, để mặt hồ trong lòng đông lại thành một khối băng khổng lồ.</text>
       <bg img="心湖（3）明镜"/>
       <text>Ý nghĩ chìm xuống dưới mặt nước, tựa nghìn vạn dòng chảy ngầm cuồn cuộn xiết.</text>
       <text>Phía trên, mặt hồ lòng trong như gương sáng, soi tỏ vạn vật.</text>
@@ -2534,13 +2534,13 @@
       <event action="show_ui"/>
       <text>
         <p>Lăng Sương lê những bước chân nặng nề, chậm rãi đi tới bên Tố Thường.</p>
-        <p>Trên mặt nàng không chút biểu cảm, như thể chẳng có gì khơi nổi chút hứng thú.</p>
+        <p>Trên mặt Người không chút biểu cảm, như thể chẳng có gì khơi nổi chút hứng thú.</p>
       </text>
       <text>Lý Tố Thường nhìn sư phụ, theo bản năng nở một nụ cười, như muốn xua đi một đám mây mù cứ lởn vởn chẳng tan.</text>
       <dialog chara="007">「……」</dialog>
       <motion chara="007" action="img_trans" img="凌霜-厌烦-标准-近景"/>
       <text>Lăng Sương ngừng một chút, chớp mắt như rất chán chường, rồi nói:</text>
-      <dialog chara="007">「Mẹ ngươi chết rồi.」</dialog>
+      <dialog chara="007">「Mẹ con chết rồi.」</dialog>
       <delay t="1"/>
       <event action="achievement" aid="d37f324061f2598a"/>
       <notification>Thông tin mở khóa: 「Tần Tố Y」</notification>
@@ -2559,7 +2559,7 @@
       <bg img="阶梯"/>
       <delay t="3"/>
       <bgm id="千年之羽"/>
-      <text>Bậc đá không dài nhưng quanh co khúc khuỷu. 「Xích Diên chân nhân」 bước xuống bậc thềm, lặng lẽ không nói.</text>
+      <text>Bậc đá không dài nhưng quanh co khúc khuỷu. 「Xích Diên Chân Nhân」 bước xuống bậc thềm, lặng lẽ không nói.</text>
       <event action="achievement" aid="f3df608a1e830b3f"/>
       <notification>Thông tin mở khóa: 「Xích Diên」</notification>
       <event action="hide_ui"/>
@@ -2573,9 +2573,9 @@
       <motion chara="099" action="show" pos="left" img="朝雨-标准-标准-中景" duration="3"/>
       <delay t="3"/>
       <event action="show_ui"/>
-      <text>Không xa phía sau có một bóng thiếu nữ duyên dáng. Nó nhẹ nhàng đi theo Xích Diên, lúc thật gần, lúc lại thật xa.</text>
+      <text>Không xa phía sau có  bóng một thiếu nữ duyên dáng. Nó nhẹ nhàng đi theo Xích Diên, lúc thật gần, lúc lại thật xa.</text>
       <dialog chara="099">「……」</dialog>
-      <text>Thiếu nữ cũng chẳng nói gì, sự im lặng của nàng hoàn toàn khác với sự trầm mặc của Xích Diên. Thiếu nữ này là một người không hề tồn tại, mỗi cử chỉ, mỗi bước đi của nàng đều chẳng hề liên quan tới thế giới này, giọng nói cũng vậy.</text>
+      <text>Thiếu nữ cũng chẳng nói gì, sự im lặng của nàng hoàn toàn khác với sự trầm mặc của Xích Diên. Thiếu nữ này thật ra là một người không hề tồn tại, mỗi cử chỉ, mỗi bước đi của nàng đều chẳng hề liên quan tới thế giới này, giọng nói cũng vậy.</text>
       <text>Ngoài Xích Diên ra, nàng chẳng có ý nghĩa gì với bất kỳ ai.</text>
       <text>Thế nên, giữa núi rừng lặng như chết này, chỉ có Xích Diên nghe được lời thì thầm của thiếu nữ:</text>
       <motion chara="099" action="img_trans" img="朝雨-悲伤-标准-中景"/>
@@ -2586,7 +2586,7 @@
       <text>Xích Diên quay đầu ngước nhìn, chỉ thấy một dải khói đen mảnh dài bốc lên từ sâu trong rừng núi, tản ra, như một đóa hoa mực đang nở rộ.</text>
       <motion chara="000" action="img_trans" img="赤鸢-疑惑-垂手-中景"/>
       <dialog chara="000">[em italic]（Tố Y……）[/em]</dialog>
-      <text>Mũi chân nàng điểm nhẹ, thoáng chốc đã ở ngoài mười mấy trượng.</text>
+      <text>Mũi chân nàng điểm nhẹ, thoáng chốc đã đi được mười mấy trượng.</text>
       <dialog chara="099">「……Không kịp nữa rồi, sư phụ.」</dialog>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <cg/>
@@ -2600,7 +2600,7 @@
       <motion chara="099" action="img_trans" img="朝雨-冷漠（F）-标准-中景"/>
       <text>Xích Diên dừng bước, chỉ đứng ngây nhìn.</text>
       <motion chara="000" action="img_trans" img="赤鸢-闭目（悲伤）-垂手-中景"/>
-      <dialog chara="099">「……Tố Y đã chết, Ức Kiếm sơn trang cũng theo chủ nhân mà đi rồi.」</dialog>
+      <dialog chara="099">「……Tố Y đã chết, Ức Kiếm Sơn Trang cũng theo chủ nhân mà đi rồi.」</dialog>
       <text>Thiếu nữ lẩm bẩm.</text>
       <motion chara="099" action="img_trans" img="朝雨-悲伤-标准-中景"/>
       <dialog chara="099">「Sư phụ, có quay về cũng vô ích. Sự xuất hiện của người mang tới hủy diệt, nhưng lại chẳng thể mang nó đi.」</dialog>
@@ -2611,7 +2611,7 @@
       <dialog chara="000">「……Không bận tâm?」</dialog>
       <motion chara="099" action="img_trans" img="朝雨-闭目-标准-中景"/>
       <dialog chara="099">
-        <p>「Người chỉ bận tâm tới một cách sống, đó là 『tẩu hỏa nhập ma』.</p>
+        <p>「Người chỉ bận tâm tới một cách sống, đó là những kẻ 『Tẩu hỏa nhập ma』.</p>
         <p>Ha ha, phàm nhân mà dính vào nó, thì cũng như đã chết rồi.」</p>
       </dialog>
       <motion chara="000" action="img_trans" img="赤鸢-悲伤-垂手-中景"/>
@@ -2688,7 +2688,7 @@
       <text>Xích Diên không nói gì, nhưng nàng biết giọng nói này sinh ra từ trong lòng mình. Hóa ra năm tháng mấy nghìn mấy vạn năm chưa hề giết chết tình cảm của nàng, chỉ là chôn sống nó, đợi tới khi nàng chết rồi mới cuộn trào trở lại.</text>
       <motion chara="000" action="img_trans" img="赤鸢-认真-垂手-中景" duration="1"/>
       <dialog chara="000">「——Nói cho ta biết.」</dialog>
-      <dialog chara="099">「Người thật sự muốn biết sao? Một khi đã biết…… một khi đã quyết định, người sẽ lại trở thành Xích Diên chân nhân. Hóa thành con người của quá khứ, bước trên con đường cũ, đón lấy cùng một kết cục.」</dialog>
+      <dialog chara="099">「Người thật sự muốn biết sao? Một khi đã biết…… một khi đã quyết định, người sẽ lại trở thành Xích Diên Chân Nhân. Hóa thành con người của quá khứ ấy, bước trên con đường cũ ấy, đón lấy cùng một kết cục cũng cũ ấy.」</dialog>
       <motion chara="000" action="img_trans" img="赤鸢-闭目（标准）-垂手-中景"/>
       <dialog chara="000">「……」</dialog>
       <text>Khoảng lặng dường như rất dài, nhưng khi Xích Diên cất lời, nó lại tựa hồ rất ngắn, ngắn tới mức chẳng hề tồn tại, ngắn tới mức không chút do dự.</text>
@@ -2698,8 +2698,8 @@
       <motion chara="099" action="img_trans" img="朝雨-闭目-标准-中景"/>
       <text>Thiếu nữ nhắm mắt lại.</text>
       <motion chara="000" action="img_trans" img="赤鸢-疑惑-垂手-中景"/>
-      <dialog chara="099">「Người là Xích Diên chân nhân, là sư phụ của bảy chúng con, mẹ con——bà ấy chết dưới tay người. Năm con sáu tuổi, bà tẩu hỏa nhập ma. Từ đó trở đi, con vẫn luôn theo bên người.」</dialog>
-      <dialog chara="099">「Người rất mạnh, vừa mạnh mẽ lại vừa kiên định. Trường sinh bất tử, võ công cái thế, trên đời không ai sánh bằng. Lần đầu gặp người, con nghĩ chẳng ai là không bị người chinh phục nhỉ? Thứ người có là phong thái thần tiên, cảnh giới mà phàm nhân dù thế nào cũng chẳng thể với tới.」</dialog>
+      <dialog chara="099">「Người là Xích Diên Chân Nhân, là sư phụ của bảy chúng con, mẹ con——bà ấy chết dưới tay người. Năm con sáu tuổi, bà tẩu hỏa nhập ma. Từ đó trở đi, con vẫn luôn theo bên người.」</dialog>
+      <dialog chara="099">「Người rất mạnh, vừa mạnh mẽ lại vừa kiên định. Trường sinh bất tử, võ công cái thế, trên đời không ai sánh bằng. Lần đầu gặp người, con nghĩ có ai mà không bị người chinh phục nhỉ? Thứ người có là phong thái thần tiên, cảnh giới mà phàm nhân dù thế nào cũng chẳng thể với tới.」</dialog>
       <motion chara="000" action="img_trans" img="赤鸢-标准-垂手-中景"/>
       <dialog chara="099">「Khi theo người về núi, ai nấy đều vui mừng. Bảy chúng con đều là trẻ mồ côi, thật lòng thật dạ sùng bái người, kính yêu người. Thế nhưng ở bên nhau càng lâu, trong lòng chúng con càng hiểu rõ: trong mắt người, bọn con chẳng qua chỉ là khách qua đường trăm năm là đi, là quân cờ dùng xong thì vứt.」</dialog>
       <motion chara="000" action="img_trans" img="赤鸢-悲伤-垂手-中景"/>
@@ -2734,7 +2734,7 @@
       <text>Tủi thân lẫn bất lực dâng lên trong lòng thiếu niên.</text>
       <transition mode="shutter" in="1" stop="0.5" out="1" color="#000000"/>
       <bg img="PureBlack"/>
-      <text>Thiếu niên tên là Chẩm Ngọc, là đệ tử mới nhập môn của Thái Hư kiếm phái, bái sư tới nay chưa quá ba tháng, vậy mà lại bị phái lên đỉnh Thiên Khung Phong gõ cửa phòng chưởng môn, chuẩn bị hứng chịu cơn thịnh nộ như sấm sét của bà.</text>
+      <text>Thiếu niên tên là Chẩm Ngọc, là đệ tử mới nhập môn của Thái Hư Kiếm Phái, bái sư tới nay chưa quá ba tháng, vậy mà lại bị phái lên đỉnh Thiên Khung Phong gõ cửa phòng Chưởng môn, chuẩn bị hứng chịu cơn thịnh nộ như sấm sét của bà.</text>
       <motion chara="012" action="img_trans" img="枕玉-闭眼张嘴-敲门-中景（汗）"/>
       <dialog chara="012">（Việc đắc tội chưởng môn thì bắt mình làm, các sư huynh sư tỷ quá đáng thật……）</dialog>
       <text>Thiếu niên tưởng tượng ra gương mặt giận dữ của chưởng môn, trong lòng thấp thỏm không yên.</text>
@@ -2751,12 +2751,12 @@
       </mono>
       <mono>
         <p/>
-        <p>Sau khi Xích Diên thượng tiên cưỡi kim quang phi thăng, núi Thái Hư bị lửa phàm thiêu rụi</p>
-        <p>thì bà, đại đệ tử của tiên nhân, cùng lục sư đệ đã tại Thiên Khung Phong này</p>
-        <p>dựng lại Thái Hư kiếm phái.</p>
+        <p>Sau khi Xích Diên Thượng Tiên cưỡi Kim Quang phi thăng, núi Thái Hư bị lửa phàm thiêu rụi</p>
+        <p>thì bà, Đại đệ tử của Ttiên nhân, cùng Lục sư đệ đã tại Thiên Khung Phong này</p>
+        <p>dựng lại Thái Hư Kiếm Phái.</p>
         <p/>
-        <p>Chỉ hơn mười năm phát triển, Thái Hư kiếm phái đã chen chân</p>
-        <p>vào hàng sáu đại tông môn chính đạo giang hồ Thần Châu.</p>
+        <p>Chỉ hơn mười năm phát triển, Thái Hư Kiếm Phái đã chen chân</p>
+        <p>vào hàng Lục Đại Tông Môn Chính Đạo Giang Hồ Thần Châu.</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -2781,11 +2781,11 @@
       <bg img="入云阶" duration="60" pos="0,0"/>
       <dialog chara="-1">
         <p>「Chẩm Ngọc, đệ mới đến, sư huynh dạy đệ chút quy củ, đều là vì tốt cho đệ cả:</p>
-        <p>Trước mặt chưởng môn sư phụ, có một chuyện và hai người tuyệt đối tuyệt đối không được nhắc tới.」</p>
+        <p>Trước mặt Chưởng môn sư phụ, có một chuyện và hai người tuyệt đối tuyệt đối không được nhắc tới.」</p>
       </dialog>
       <dialog chara="-1">
-        <p>「Một chuyện ấy, chính là chuyện của phó chưởng môn;</p>
-        <p>Phó chưởng môn ở bên ngoài làm gì, đệ nghe được gì, cũng đừng kể với chưởng môn sư phụ, chuyện của hai vị ấy không tới lượt chúng ta bàn tán.」</p>
+        <p>「Một chuyện ấy, chính là chuyện của Phó chưởng môn;</p>
+        <p>Phó chưởng môn ở bên ngoài làm gì, đệ nghe được gì, cũng đừng kể với Chưởng môn sư phụ, chuyện của hai vị ấy không tới lượt chúng ta bàn tán.」</p>
       </dialog>
       <dialog chara="012">「Chuyện này đệ hiểu.」</dialog>
       <text>
@@ -2793,18 +2793,18 @@
         <p>Cậu vốn chẳng phải kẻ lắm mồm lắm miệng, quyết không lội vào vũng nước đục ấy.</p>
       </text>
       <dialog chara="012">「Còn hai người là?」</dialog>
-      <dialog chara="-1">「Một là tổ sư gia của chúng ta, sư tổ Xích Diên chân nhân……」</dialog>
+      <dialog chara="-1">「Một là Tổ sư gia của chúng ta, sư tổ Xích Diên chân nhân……」</dialog>
       <text>Các sư huynh bỗng hạ thấp giọng, nhìn ngó hai bên.</text>
-      <dialog chara="-1">「Lớp nhỏ tuổi các đệ có khi chẳng còn biết cái tên này nữa, sư tổ ngày trước lừng lẫy lắm đấy, thần tiên hạ phàm nghìn năm không già.」</dialog>
-      <dialog chara="-1">「Xích Diên chân nhân hai mươi năm trước đã trở về tiên giới, nhưng đệ chớ lấy chuyện ấy mà khơi gợi chưởng môn. Lúc sư tổ phi thăng không mang theo người, chưởng môn sư phụ vẫn mãi canh cánh trong lòng đó.」</dialog>
+      <dialog chara="-1">「Lớp nhỏ tuổi các đệ có khi chẳng còn biết cái tên này nữa, Sư tổ ngày trước lừng lẫy lắm đấy, Thần tiên hạ phàm nghìn năm không già.」</dialog>
+      <dialog chara="-1">「Xích Diên Chân Nhân hai mươi năm trước đã trở về tiên giới, nhưng đệ chớ lấy chuyện ấy mà khơi gợi Chưởng môn. Lúc Sư tổ phi thăng không mang theo người, chưởng môn sư phụ vẫn mãi canh cánh trong lòng đó.」</dialog>
       <dialog chara="012">「Dạ dạ.」</dialog>
       <text>
-        <p>Tên tuổi Xích Diên chân nhân tuy đã dần phai nhạt theo năm tháng, nhưng thiếu niên vẫn từng nghe kể nhiều sự tích về bà,[\s]</p>
-        <p>Phải nói rằng, chính sự tồn tại của 『chân tiên duy nhất』 đã thôi thúc cậu lặn lội nghìn dặm tới Thiên Khung Phong, bái nhập Thái Hư phái.</p>
+        <p>Tên tuổi Xích Diên chân nhân tuy đã dần phai nhạt theo năm tháng, nhưng thiếu niên vẫn từng nghe kể nhiều sự tích về Người,[\s]</p>
+        <p>Phải nói rằng, chính sự tồn tại của 『Chân tiên duy nhất』 đã thôi thúc cậu lặn lội nghìn dặm tới Thiên Khung Phong, bái nhập Thái Hư phái.</p>
       </text>
       <dialog chara="-1">
         <p>「Người còn lại là 『Vô Song』 Tô My. Bà ấy là sư muội của chưởng môn, nhưng hai người như nước với lửa……</p>
-        <p>Cái tên này đệ chẳng những không được nhắc, mà nghe cũng đừng nghe, gặp người Vô Song môn thì cứ tránh thật xa là được, đừng dây dưa gì với họ.」</p>
+        <p>Cái tên này đệ chẳng những không được nhắc, mà nghe cũng đừng nghe, gặp người Vô Song Môn thì cứ tránh thật xa là được, đừng dây dưa gì với họ.」</p>
       </dialog>
       <dialog chara="012">「Hả?」</dialog>
       <transition mode="eye" in="1" stop="0.5" out="1" color="#000000"/>
@@ -2813,22 +2813,22 @@
       <motion chara="004" action="show" pos="right" duration="2" img="苏湄-自信-标准-中景"/>
       <mono>
         <p/>
-        <p>Vô Song môn——gần hai mươi năm trước, cùng Thái Hư kiếm phái mới</p>
+        <p>Vô Song Môn——gần hai mươi năm trước, cùng Tân Thái Hư Kiếm Phái</p>
         <p>thành lập gần như cùng lúc, nhưng quy mô thì khác nhau một trời một vực.</p>
         <p/>
-        <p>Thái Hư kiếm phái nay đã đứng trong hàng sáu đại tông môn, còn Vô Song</p>
+        <p>Thái Hư Kiếm Phái nay đã đứng trong hàng Lục Đại Tông Môn, còn Vô Song</p>
         <p>vẫn chỉ là một môn phái nhỏ bé.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p>Dù vậy, trên giang hồ cũng chẳng ai dám trêu chọc môn đồ Vô Song.</p>
-        <p>Chỉ bởi môn chủ của họ chính là——Tô My 『kinh tài tuyệt diễm』.</p>
+        <p>Chỉ bởi môn chủ của họ chính là——Tô My 『Kinh Tài Tuyệt Diễm』.</p>
       </mono>
       <mono pageend="true">
         <p/>
         <p>Nhan sắc tuyệt luân, mưu kế trăm phương.</p>
         <p/>
-        <p>Tô My tuy là nhị đệ tử của Xích Diên chân nhân, nhưng võ lâm đều công nhận</p>
+        <p>Tô My tuy là Nhị đệ tử của Xích Diên chân nhân, nhưng võ lâm đều công nhận</p>
         <p>bà là người đáng sợ nhất trong Thái Hư Thất Kiếm, tôn xưng là</p>
         <p>『Nữ Gia Cát』, 『Vô Song tiên tử』.</p>
       </mono>
@@ -2847,7 +2847,7 @@
       <motion chara="012" action="img_trans" img="枕玉-吃惊-敲门-中景（汗）"/>
       <dialog chara="003">「Chẩm Ngọc, đứng ngây ngoài cửa làm gì?」</dialog>
       <motion chara="012" action="img_trans" img="枕玉-吃惊张嘴-标准-中景"/>
-      <dialog chara="012">「A…… vâng! Đệ tử Chẩm Ngọc bái kiến chưởng môn.」</dialog>
+      <dialog chara="012">「A…… vâng! Đệ tử Chẩm Ngọc bái kiến Chưởng môn.」</dialog>
       <text>Thiếu niên căng thẳng vô cùng, đồng thời lại có chút kích động.</text>
       <motion chara="012" action="img_trans" img="枕玉-吃惊张嘴-标准-中景（多汗）"/>
       <dialog chara="012">「Chưởng môn người…… sao biết là đệ tử?」</dialog>
@@ -2882,7 +2882,7 @@
       <motion chara="003" action="show" pos="left" img="林朝雨-愤恨-标准-远景" duration="1"/>
       <motion chara="004" action="show" pos="right" img="苏湄-自信-标准-远景" duration="1"/>
       <text>Sau lưng nàng, chưởng môn Lâm Triều Vũ mặt trầm như nước.</text>
-      <dialog chara="003">「Tô My…… đệ tử Thái Hư phái của ta, từ khi nào tới lượt Vô Song môn của ngươi bình phẩm?」</dialog>
+      <dialog chara="003">「Tô My…… đệ tử Thái Hư Phái của ta, từ khi nào tới lượt Vô Song Môn của ngươi bình phẩm?」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-甜笑-标准-远景"/>
       <dialog chara="004">「Ái chà, là muội lắm lời rồi.」</dialog>
       <text>Cô gái diễm lệ tuyệt trần nháy mắt với Chẩm Ngọc.</text>
@@ -2898,9 +2898,9 @@
       <mono pageend="true">
         <p/>
         <p>Sáng sớm hôm ấy, 『Vô Song tiên tử』 Tô My không mời mà tới Thiên Khung Phong,</p>
-        <p>nói rằng có lời nhắn của phó chưởng môn cần chuyển tới chưởng môn.</p>
+        <p>nói rằng có lời nhắn của Phó chưởng môn cần chuyển tới Cchưởng môn.</p>
         <p/>
-        <p>Các sư tỷ sư huynh sợ chọc giận sư phụ,</p>
+        <p>Các sư tỷ sư huynh sợ chọc giận Sư phụ,</p>
         <p>chẳng ai dám tự ý dẫn người lên núi.</p>
         <p/>
         <p>Đang lúc bàn bạc, môn chủ Vô Song đã chẳng biết đi đâu mất.</p>
@@ -2908,7 +2908,7 @@
       </mono>
       <text>Thiếu niên luống cuống, đành cứ thật thà nói ra:</text>
       <motion chara="012" action="img_trans" img="枕玉-闭眼张嘴-标准-中景（汗）"/>
-      <dialog chara="012">「Bẩm sư phụ: Tô môn chủ của Vô Song môn cầu kiến. Nhị sư tỷ và Huyền Ly sư huynh không dám tự ý quyết định, sai đệ tử lên núi trước bẩm báo với người.」</dialog>
+      <dialog chara="012">「Bẩm sư phụ: Tô môn chủ của Vô Song Môn cầu kiến. Nhị sư tỷ và Huyền Ly sư huynh không dám tự ý quyết định, sai đệ tử lên núi trước bẩm báo với người.」</dialog>
       <motion chara="012" action="hide" duration="0"/>
       <motion chara="004" action="show" pos="right" img="苏湄-甜笑-标准-远景"/>
       <motion chara="003" action="show" pos="left" img="林朝雨-惊讶-标准-远景"/>
@@ -2942,7 +2942,7 @@
       <motion chara="004" action="show" img="苏湄-自信-标准-中景" pos="right"/>
       <motion chara="003" action="show" reversex="true" img="林朝雨-不悦-标准-中景" pos="left"/>
       <delay t="1.4"/>
-      <dialog chara="003">「Ta vẫn coi ngươi là sư muội, nhưng ở Thái Hư phái của ta, không có phần cho ngươi lên tiếng.」</dialog>
+      <dialog chara="003">「Ta vẫn coi ngươi là sư muội, nhưng ở Thái Hư Pphái của ta, không có phần cho ngươi lên tiếng.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-甜笑-标准-中景"/>
       <dialog chara="004">「Tiểu muội biết lỗi rồi mà.」</dialog>
       <text>Tô My vẫn giữ nguyên nụ cười, đưa mắt nhìn ra xa, rồi lại quay sang ngắm nghía gian phòng nhỏ.</text>
@@ -2964,7 +2964,7 @@
       <text>Lâm Triều Vũ sững người, sắc mặt bỗng tái xanh.</text>
       <text>
         <p>Trong bảy đồ đệ của Xích Diên, bà lớn tuổi nhất, hơn cả nhị sư muội tròn mười lăm tuổi.[\s]</p>
-        <p>Lúc đầu Lâm Triều Vũ chẳng để tâm, nhưng lâu dần, lại thành thân với lục sư đệ nhỏ tuổi nhất, nên bà đặc biệt kiêng kỵ chuyện tuổi tác.</p>
+        <p>Lúc đầu Lâm Triều Vũ chẳng để tâm, nhưng lâu dần, lại thành thân với L ục sư đệ nhỏ tuổi nhất, nên bà đặc biệt kiêng kỵ chuyện tuổi tác.</p>
       </text>
       <motion chara="003" action="img_trans" reversex="true" img="林朝雨-愤怒-标准-中景"/>
       <dialog chara="003">「Tô My, đừng thử thách sự kiên nhẫn của ta…… nói vào việc chính đi.」</dialog>
@@ -2982,7 +2982,7 @@
       <motion chara="003" action="img_trans" reversex="true" img="林朝雨-心头一震-标准-中景"/>
       <dialog chara="003">
         <p>「Hai mươi năm rồi, ta chưa từng quên đêm ấy……</p>
-        <p>Tứ muội và thất muội suýt nữa thì chết, nếu không có ngươi, nhát kiếm trên mặt Ngạn Khanh…… e là lành ít dữ nhiều.」</p>
+        <p>Tứ muội và Thất muội suýt nữa thì chết, nếu không có ngươi, nhát kiếm trên mặt Ngạn Khanh…… e là lành ít dữ nhiều.」</p>
       </dialog>
       <motion chara="004" action="img_trans" img="苏湄-甜笑-标准-中景"/>
       <dialog chara="004">「Muội đã bảo sư tỷ là người hoài cổ nhất mà～ hì, đã hai mươi năm rồi, chẳng có 『nếu không』 gì nữa đâu.」</dialog>
@@ -2995,7 +2995,7 @@
       <dialog chara="003">「Hừ, nói đi, kế hoạch của ngươi là gì?」</dialog>
       <dialog chara="004">「Muội không có thứ đó.」</dialog>
       <motion chara="003" action="img_trans" reversex="true" img="林朝雨-惊恐-标准-中景"/>
-      <text>Người thông minh được cả võ lâm công nhận, Tô My mang danh 『trí kế vô song』, lại nói:</text>
+      <text>Người thông minh được cả võ lâm công nhận, Tô My mang danh 『Trí kế vô song』, lại nói:</text>
       <motion action="img_trans" chara="004" img="苏湄-闭目-标准-中景"/>
       <dialog chara="004" inline="true">「Kế hoạch có chu toàn tới đâu, đã bao giờ được như ý hết đâu? Nếu theo tính toán, sư phụ lẽ ra giờ đã chết rồi, sao lại có thể trở về nhân gian……</dialog>
       <motion chara="004" action="img_trans" img="苏湄-标准-标准-中景"/>
@@ -3004,7 +3004,7 @@
       <text>Trong lòng Lâm Triều Vũ chợt dâng lên một luồng lạnh lẽo.</text>
       <text inline="true">Dù chán ghét Tô My, trong thâm tâm bà vẫn luôn tin người đàn bà này lúc nào cũng có cách;</text>
       <text>
-        <p>Giống như hai mươi năm trước, nàng có thể tập hợp bảy người lại, bày kế giết chết chân tiên Xích Diên vô địch thiên hạ.</p>
+        <p>Giống như hai mươi năm trước, nàng có thể tập hợp bảy người lại, bày kế giết chết Chân Tiên Xích Diên vô địch thiên hạ.</p>
         <p>——Dẫu biết thời thế đổi dời, bể dâu biến đổi, Thái Hư Thất Kiếm đã chẳng còn như xưa.</p>
       </text>
       <motion chara="003" action="img_trans" reversex="true" img="林朝雨-怅然-标准-中景"/>
@@ -3064,11 +3064,11 @@
       <motion chara="003" action="hide" img="林朝雨-怅然-标准-近景"/>
       <text>
         <p>Lâm Triều Vũ lùi lại, tới tận lúc này, nỗi đau mới bò lên đôi gò má hằn đầy nếp nhăn nhỏ, để tuổi già bỗng chốc đánh gục niềm kiêu hãnh của chưởng môn Thái Hư.</p>
-        <p>Trông bà như đột nhiên già đi mười tuổi, thời gian cứ thế lột bỏ lớp che giấu của bà.</p>
+        <p>Trông bà như đột nhiên già đi thêm mười tuổi, thời gian cứ thế lột đi  lớp che giấu của bà.</p>
       </text>
       <motion chara="003" action="show" img="林朝雨-愤怒-标准-近景" reversex="true" pos="left"/>
       <dialog chara="003">
-        <p>「Tố Y cả đời cô khổ. Con bé đó không giống chúng ta, chúng ta đã chuẩn bị sẵn…… dù thế nào đi nữa, ngươi cũng không nên đối xử với nó như vậy.</p>
+        <p>「Tố Y cả đời cô đơn cực khổ. Con bé đó không giống chúng ta, chúng ta đã chuẩn bị sẵn…… dù thế nào đi nữa, ngươi cũng không nên đối xử với nó như vậy.</p>
         <p>Rốt cuộc là vì sao? Tô My, vì sao không nói cho chúng ta biết?」</p>
       </dialog>
       <motion chara="004" action="img_trans" img="苏湄-标准-标准-近景"/>
@@ -3089,14 +3089,14 @@
         <p>Người đứng trước mặt Lâm Triều Vũ, lại là vị môn chủ Vô Song điềm tĩnh tự tại.</p>
       </text>
       <motion chara="004" action="img_trans" img="苏湄-平静-标准-近景"/>
-      <dialog chara="004" inline="true">「Phải…… muội đã biết từ sớm. Hai mươi năm trước, di thể của sư phụ biến mất khỏi núi Thái Hư. Có lẽ có kẻ đã trộm nó đi, cũng có lẽ sư phụ khi ấy đã sống lại——ai mà biết được? Muội chỉ nhận ra một 『khả năng』:</dialog>
+      <dialog chara="004" inline="true">「Phải…… muội đã biết từ sớm. Hai mươi năm trước, di thể của sư phụ biến mất khỏi núi Thái Hư. Có lẽ có kẻ đã trộm nó đi, cũng có lẽ sư phụ khi ấy đã sống lại——ai mà biết được? Muội chỉ nhận ra một 『Khả năng』:</dialog>
       <dialog chara="004">
         <p/>
         <p>Sư phụ chưa chết, người vẫn còn sống.」</p>
       </dialog>
       <dialog chara="004">
         <p>「Dù khó tin tới đâu, nó rốt cuộc vẫn là một khả năng, muội không thể bỏ qua.[\s]</p>
-        <p>Vì thế muội lập ra Vô Song môn, phái họ tới khắp các nơi ở Trung Nguyên. Ngoài trảm yêu trừ ma, họ còn gánh nhiệm vụ dò la tung tích sư phụ, giám sát những nơi khả nghi.」</p>
+        <p>Vì thế muội lập ra Vô Song Môn, phái họ tới khắp các nơi ở Trung Nguyên. Ngoài trảm yêu trừ ma, họ còn gánh nhiệm vụ dò la tung tích sư phụ, giám sát những nơi khả nghi.」</p>
       </dialog>
       <dialog chara="004">
         <p>「Còn muội……</p>
@@ -3117,7 +3117,7 @@
       </dialog>
       <motion chara="003" action="img_trans" img="林朝雨-怅然-标准-近景" reversex="true"/>
       <dialog chara="003">「……」</dialog>
-      <text>Ba mươi năm sớm tối bên nhau, hóa thành mũi kim nhỏ khẽ châm vào lòng nữ chưởng môn Thái Hư kiếm phái.</text>
+      <text>Ba mươi năm sớm tối bên nhau hóa thành mũi kim nhỏ, khẽ châm vào lòng nữ chưởng môn Thái Hư kiếm phái.</text>
       <dialog chara="003">「……Ta cũng không hối hận.」</dialog>
       <text>Lâm Triều Vũ khẽ nói.</text>
       <motion chara="003" action="img_trans" img="林朝雨-认真-标准-近景" reversex="true"/>
@@ -3216,7 +3216,7 @@
       <motion chara="002" action="img_trans" img="素裳-惊讶2-持剑-中景"/>
       <text>Lý Tố Thường đợi một lúc, La Sát vẫn chẳng nói gì.</text>
       <motion chara="002" action="img_trans" img="素裳-嘟嘴-持剑-中景"/>
-      <dialog chara="002">「Này…… sao ngươi lại đi tìm tiên nhân thế?」</dialog>
+      <dialog chara="002">「Này…… sao ngươi lại đi tìm Tiên nhân thế?」</dialog>
       <dialog chara="001">「……」</dialog>
       <text>
         <p>Một khoảng lặng thật dài.</p>
@@ -3229,7 +3229,7 @@
       <text>Thiếu nữ thoạt tiên ngờ vực, rồi lườm hắn một cái:</text>
       <motion chara="002" action="img_trans" img="素裳-大笑-抱手-中景"/>
       <dialog chara="002">
-        <p>「A, ngươi lại lừa ta, trước đó ngươi còn hỏi ta tiên nhân là ai cơ mà.</p>
+        <p>「A, ngươi lại lừa ta, trước đó ngươi còn hỏi ta Tiên nhân là ai cơ mà.</p>
         <p>Chậc chậc, bọn La Sát các ngươi chẳng thích nói thật gì cả.」</p>
       </dialog>
       <motion chara="001" action="img_trans" img="奥托-苦笑-标准-中景"/>
@@ -3251,7 +3251,7 @@
       <dialog chara="001">「Haizz……」</dialog>
       <text>La Sát thở dài một hơi.</text>
       <motion chara="001" action="img_trans" img="奥托-标准-单空手-中景"/>
-      <dialog chara="001">「Hai mươi năm trước, Âu lục và Thần Châu từng xảy ra một cuộc chiến. Đạo quân viễn chinh châu Âu phái tới tên là Thiên Mệnh kỵ sĩ đoàn, và ta ở trong đó. Đế quốc Đại Minh rất mạnh, Thiên Mệnh chưa từng gặp đối thủ nào hùng mạnh như vậy, nhưng nhờ có [em font=Arial]Walküre[/em] và [em font=Arial]Der Schlüssel Gottes[/em], Thiên Mệnh vẫn chiếm được thế thượng phong——」</dialog>
+      <dialog chara="001">「Hai mươi năm trước, Châu Âu và Thần Châu từng xảy ra một cuộc chiến. Đạo quân viễn chinh châu Âu phái tới tên là Thiên Mệnh kỵ sĩ đoàn, và ta ở trong đó. Đế quốc Đại Minh rất mạnh, Thiên Mệnh chưa từng gặp đối thủ nào hùng mạnh như vậy, nhưng nhờ có [em font=Arial]Walküre[/em] và [em font=Arial]Der Schlüssel Gottes[/em], Thiên Mệnh vẫn chiếm được thế thượng phong——」</dialog>
       <motion chara="002" action="img_trans" img="素裳-惊讶-持剑-中景"/>
       <motion chara="001" action="img_trans" img="奥托-汗苦笑-标准-中景"/>
       <dialog chara="002">「Ê ê ê——khoan nữa, Oa-ky gì, Đề Nhĩ gì cơ?」</dialog>
@@ -3259,7 +3259,7 @@
       <motion chara="002" action="img_trans" img="素裳-嘟嘴-持剑-中景"/>
       <dialog chara="002">「Ta đã bảo tên bên chỗ các ngươi kỳ cục lắm, thế mà ngươi còn nói nhiều thế! Bắt nạt ta à!?」</dialog>
       <motion chara="001" action="img_trans" img="奥托-汗苦笑-摊手-中景"/>
-      <dialog chara="001">「……Thật xin lỗi, nói trơn miệng quá.」</dialog>
+      <dialog chara="001">「……Thật xin lỗi, ta quen miệng quá.」</dialog>
       <text>La Sát bất lực xòe tay.</text>
       <motion chara="002" action="img_trans" img="素裳-专注-持剑-中景"/>
       <motion chara="001" action="img_trans" img="奥托-思索-中景"/>
@@ -3281,25 +3281,25 @@
       <motion chara="001" action="img_trans" img="奥托-微笑自信-摊手-中景"/>
       <motion chara="002" action="img_trans" img="素裳-元气-背手-中景"/>
       <dialog chara="001">
-        <p>「Cho phép ta kể từ đầu: ở phía tây Thần Châu có một lục địa, gọi là Âu La Ba.[\s]</p>
-        <p>Võ lâm Thần Châu các ngươi có đủ môn đủ phái, còn đất Âu nay chỉ có một mà thôi, gọi là Thiên Mệnh phái.」</p>
+        <p>「Cho phép ta kể từ đầu: ở phía tây Thần Châu có một lục địa, gọi là châu Âu.[\s]</p>
+        <p>Võ lâm Thần Châu các ngươi có đủ môn đủ phái, còn đất Âu chỉ có một mà thôi, gọi là Thiên Mệnh phái.」</p>
       </dialog>
       <motion chara="001" action="img_trans" img="奥托-微笑自信-单空手-中景"/>
       <dialog chara="001">「Thiên Mệnh phái do ba người cùng sáng lập, nghe nói tổ sư võ công cái thế, thiên hạ vô địch. Chẳng mấy năm, Thiên Mệnh đã thành một thế lực không thể xem thường ở châu Âu, sau lại thôn tính Chúng Thần điện, Anh Linh cung, Kinh Quan môn cùng nhiều phái khác, thanh thế cực lớn.」</dialog>
       <motion chara="001" action="img_trans" img="奥托-苦笑-标准-中景"/>
-      <dialog chara="001">「Thiên Mệnh cai quản khắp đất Âu, sự vụ bộn bề, một người dốc hết sức cũng chẳng kham nổi. Bởi vậy đại quyền của Thiên Mệnh nằm trong tay ba đại gia tộc… ba đại tông môn, đến nay đã ngót nghìn năm.」</dialog>
+      <dialog chara="001">「Thiên Mệnh cai quản khắp châu Âu, rất nhiều thứ phải lo, một người dốc hết sức cũng chẳng kham nổi. Bởi vậy quyền lực của Thiên Mệnh nằm trong tay ba đại gia tộc… ba đại tông môn, đến nay đã ngót nghìn năm.」</dialog>
       <motion chara="002" action="img_trans" img="素裳-惊讶-抱手-中景"/>
       <dialog chara="002">「Oa, nghìn năm!」</dialog>
       <text>Lý Tố Thường kinh ngạc vô cùng,</text>
       <motion chara="002" action="img_trans" img="素裳-元气-普通-中景"/>
-      <dialog chara="002">「Chà chà, thế thì lợi hại thật, sáu đại phái của bọn ta cũng chẳng mấy nhà có lịch sử nghìn năm đâu! Thiên Mệnh này là kiếm phái à, luyện võ công gì thế?」</dialog>
+      <dialog chara="002">「Chà chà, thế thì lợi hại thật, Lục đại phái của bọn ta cũng chẳng mấy nhà có lịch sử nghìn năm đâu! Thiên Mệnh này là kiếm phái à, luyện võ công gì thế?」</dialog>
       <motion chara="001" action="img_trans" img="奥托-笑容释然-标准-中景"/>
-      <dialog chara="001">「Có kiếm thuật, cũng có thương pháp; nhưng tuyệt học độc môn thật sự của Thiên Mệnh lại là thứ mà cô gọi là 『yêu thuật』 và 『trò ảo thuật』.」</dialog>
+      <dialog chara="001">「Có kiếm thuật, cũng có thương pháp; nhưng tuyệt học độc môn thật sự của Thiên Mệnh lại là thứ mà cô gọi là 『Yêu thuật』 và 『 Ảo thuật』.」</dialog>
       <motion chara="001" action="img_trans" img="奥托-微笑自信-单空手-中景"/>
       <text>La Sát giơ tay trái lên, phô ra cây thập tự hoàng kim.</text>
       <motion chara="002" action="img_trans" img="素裳-惊讶2-普通-中景"/>
       <motion chara="001" action="img_trans" img="奥托-微笑奸-单十字-中景"/>
-      <dialog chara="001">「Xét theo văn hóa của các ngươi, có lẽ gọi là pháp khí thì đúng hơn.」</dialog>
+      <dialog chara="001">「Xét theo văn hóa của các ngươi, có lẽ gọi là Pháp khí thì đúng hơn.」</dialog>
       <event action="hide_ui" duration="1.1"/>
       <motion chara="002" action="hide" duration="0"/>
       <motion chara="001" action="hide" duration="0"/>
@@ -3318,8 +3318,8 @@
       <motion chara="001" action="show" pos="left" duration="1" img="奥托-微笑释然-标准-中景"/>
       <dialog chara="002">(Ơ, cảm giác này…)</dialog>
       <dialog chara="001">
-        <p>「Một trong ba báu vật trấn phái của Thiên Mệnh: 『Lời thề của Judas』;</p>
-        <p>nó có thể trói buộc sự lưu chuyển của Honkai năng —— tức là 『chân khí』.」</p>
+        <p>「Một trong ba báu vật trấn phái của Thiên Mệnh: 『 Thệ Uớc Judah』;</p>
+        <p>nó có thể trói buộc sự lưu chuyển của Honkai năng —— tức là 『Chân khí』.」</p>
       </dialog>
       <dialog chara="001">
         <p>「Còn thứ đêm qua dùng để cứu chữa cho cô là một pháp bảo khác, 『Hắc Uyên Bạch Hoa』;</p>
@@ -3333,7 +3333,7 @@
       <motion chara="001" action="hide"/>
       <bg img="BGNeuron03"/>
       <dialog chara="001">「Ở trong này là pháp khí chỉ riêng ta có, ngay cả Thiên Mệnh phái cũng không biết đến sự tồn tại của nó —— 『Hư Không Vạn Tàng』.」</dialog>
-      <dialog chara="001">「Phàm là những gì ta từng thấy, từng chạm vào và thấu hiểu, Hư Không Vạn Tàng đều có thể dùng chân khí 『mô phỏng』, hiện hóa thành thực thể.[\s]Chính nhờ thế, ta mới mô phỏng được đôi chút sức mạnh của ba đại pháp bảo Thiên Mệnh phái.」</dialog>
+      <dialog chara="001">「Phàm là những gì ta từng thấy, từng chạm vào và thấu hiểu, Hư Không Vạn Tàng đều có thể dùng chân khí 『Mô phỏng』, hiện hóa thành thực thể.[\s]Chính nhờ thế, ta mới mô phỏng được đôi chút sức mạnh của ba đại pháp bảo Thiên Mệnh phái.」</dialog>
       <bg img="沙漠-夜谈1"/>
       <motion chara="001" action="show" pos="left" duration="1" img="奥托-微笑自信-标准-中景"/>
       <motion chara="002" action="show" pos="right" duration="1" img="素裳-嘟嘴-抱手-中景"/>
@@ -3365,18 +3365,18 @@
       <motion action="img_trans" chara="002" img="素裳-元气-普通-中景"/>
       <text>Tố Thường ngồi bên nhìn bộ dạng lúng túng của hắn, cười không ngớt.</text>
       <motion chara="001" action="img_trans" img="奥托-微笑释然-标准-中景"/>
-      <dialog chara="001">「Thiên Mệnh vốn đã nắm chắc phần thắng, nhưng rồi, tiên nhân xuất hiện.」</dialog>
+      <dialog chara="001">「Thiên Mệnh vốn đã nắm chắc phần thắng, nhưng rồi, Tiên nhân xuất hiện.」</dialog>
       <motion chara="001" action="img_trans" img="奥托-悲伤-标准-中景"/>
       <dialog chara="001">「Ta đã gặp nàng vào chính lúc ấy…」</dialog>
       <dialog chara="001">
-        <p>「Phải nói là không hổ danh tiên nhân chăng?…</p>
+        <p>「Phải nói là không hổ danh Tiên nhân chăng?…</p>
         <p>Nàng vung tay một cái, trời cao sấm rền vang dội, mặt đất đông cứng thành băng, lửa không gió mà tự bùng cháy.[\s]</p>
         <p>Muôn vàn dị tượng kỳ diệu đánh tan trận thế của Thiên Mệnh. Các thánh kỵ sĩ lần lượt xông lên, nhưng chẳng ai là đối thủ của nàng.」</p>
       </dialog>
       <text>La Sát cười khổ, giọng nói dần trở nên mơ hồ.</text>
       <motion chara="001" action="img_trans" img="奥托-茫然-标准-中景"/>
       <dialog chara="001">
-        <p>「Ngay cả Valkyrie mạnh nhất… thiên tài nắm giữ 『Lời thề của Judas』,</p>
+        <p>「Ngay cả Valkyrie mạnh nhất… thiên tài nắm giữ 『 Thệ Uớc Judah』,</p>
         <p>trước mặt nàng cũng thua tâm phục khẩu phục…」</p>
       </dialog>
       <text>Ánh mắt La Sát lại trôi về phía cỗ quan tài.</text>
@@ -3431,7 +3431,7 @@
       <dialog chara="002">「Haiz… Sư phụ có giữ hắn lại mấy hôm được không nhỉ?」</dialog>
       <text>Thiếu nữ bỗng thấy hụt hẫng khó tả.</text>
       <text>Lần đầu tiên trong mười lăm năm cuộc đời, nàng có được một người bạn, vừa tận hưởng niềm vui khi ở bên, vừa nếm trải nỗi buồn khi phải chia ly.</text>
-      <text>Đêm dài đằng đẵng, hai kẻ không ngủ được ngồi sóng vai nhau, tâm thần bất định, cho tới khi trời sáng rõ.</text>
+      <text>Đêm dài đằng đẵng, hai kẻ không ngủ được ngồi sóng vai nhau, tâm trí bất định, cho tới khi trời sáng rõ.</text>
       <transition mode="fade" in="3" stop="0.5" out="0" color="#000000"/>
       <event action="goto" to="04"/>
     </scene>
@@ -3446,7 +3446,7 @@
       <mono>
         <p/>
         <p>Ngựa là hãn huyết kim đề mã, đầu nhỏ cổ cao, thân màu son, bờm đỏ thắm, sống lưng rồng thon dài.[\s]</p>
-        <p>Bảo mã một ngày đâu chỉ đi nghìn dặm, vó ngựa khẽ giẫm trên cát, để lại dấu chân mà chẳng lún, như đi trên đất bằng.</p>
+        <p>Bảo ngựa một ngày đâu chỉ đi nghìn dặm, vó ngựa khẽ giẫm trên cát, để lại dấu chân mà chẳng lún, như đi trên đất bằng.</p>
       </mono>
       <mono inline="true">
         <p/>
@@ -3479,7 +3479,7 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Sau lưng, người ta nhắc đến vị Mã đại hiệp này thì gọi là 『kẻ điên』, 『cuồng nhân』, 『quái khách』, 『Mã Phi Mã không chết nổi』, ai gặp cũng đau đầu, giữ một chút tình gật đầu chào hỏi là đủ,</p>
+        <p>Sau lưng, người ta nhắc đến vị Mã đại hiệp này thì gọi là 『kẻ điên』, 『cuồng nhân』, 『quái khách』, 『Mã Phi Mã bất tửi』, ai gặp cũng đau đầu, giữ một chút tình gật đầu chào hỏi là đủ,</p>
         <p>chẳng ai muốn qua lại quá thân.</p>
       </mono>
       <mono>
@@ -3494,7 +3494,7 @@
       </mono>
       <mono>
         <p/>
-        <p>Mã phó chưởng môn ở Thiên Khung Phong ôn văn nho nhã, khiêm cung lễ độ;</p>
+        <p>Mã phó chưởng môn ở Thiên Khung Phong ôn văn nho nhã, khiêm nhường lễ độ;</p>
         <p>nhưng hễ xuống núi là như biến thành người khác, nhân vật nào cũng dám chọc, tai họa nào cũng dám gây.</p>
         <p>Đối phương là hậu duệ danh môn cũng được, là thiên vương lão tử cũng xong, Mã Phi Mã đều chẳng bận tâm.</p>
       </mono>
@@ -3511,7 +3511,7 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>hết thảy đều tùy tâm sở dục.</p>
+        <p>hết thảy đều tùy tâm.</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -3570,8 +3570,8 @@
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <bg img="PureBlack"/>
       <text>
-        <p>Hay tin sư phụ sống lại, Mã Phi Mã ngày đêm gấp rút lên đường, đi thẳng tới Vô Song môn,</p>
-        <p>chỉ để báo việc này cho nhị sư tỷ sớm nhất có thể.</p>
+        <p>Hay tin sư phụ sống lại, Mã Phi Mã ngày đêm gấp rút lên đường, đi thẳng tới Vô Song Môn,</p>
+        <p>chỉ để báo việc này cho Nhị sư tỷ sớm nhất có thể.</p>
       </text>
       <se/>
       <bgm id="国势倾危（燃）" looptimes="0"/>
@@ -3590,7 +3590,7 @@
       <motion chara="008" action="img_trans" img="马非马-标准-标准-中景"/>
       <dialog chara="008">
         <p>「Sự tình khẩn cấp, ta chỉ dò hỏi qua loa ở quanh đó.</p>
-        <p>Theo những gì người ta tả lại, chắc chắn là sư phụ không sai.」</p>
+        <p>Theo những gì người ta tả lại, chắc chắn là sư phụ, không thể sai được. 」</p>
       </dialog>
       <motion chara="004" action="img_trans" img="苏湄-闭目-标准-中景"/>
       <dialog chara="004">「Vẫn là dáng vẻ hai mươi năm trước, thậm chí còn sớm hơn?」</dialog>
@@ -3621,7 +3621,7 @@
       <motion chara="008" action="img_trans" img="马非马-瞥目-标准-中景"/>
       <dialog chara="004">
         <p>「Không sai, ta cũng thấy lạ, vốn ngờ rằng tin tức có sai, đằng sau còn ẩn tình khác…</p>
-        <p>Nhưng theo lời ngươi, 『sư phụ』 quả thật đã xuất hiện.」</p>
+        <p>Nhưng theo lời ngươi, 『Sư phụ』 quả thật đã xuất hiện.」</p>
       </dialog>
       <dialog chara="004">「………………」</dialog>
       <dialog chara="004">
@@ -3639,7 +3639,7 @@
       </dialog>
       <motion chara="008" action="img_trans" img="马非马-沉思-标准-中景"/>
       <dialog chara="008">
-        <p>「…Đúng sai đạo lý, ta nói không rõ.</p>
+        <p>「…Đúng sai đạo lý, ta không rõ.</p>
         <p>Nhưng trảm yêu trừ ma là chức trách của người Thái Hư.」</p>
       </dialog>
       <motion chara="004" action="img_trans" img="苏湄-瞥视-别过-中景"/>
@@ -3654,19 +3654,19 @@
       <motion chara="008" action="img_trans" img="马非马-悲伤-标准-中景"/>
       <dialog chara="004">
         <p>「…Ta giữ vững đạo ấy, chưa từng làm trái.</p>
-        <p>Hai mươi năm nay, quái vật Vô Song môn của ta trừ diệt đâu chỉ nghìn con.</p>
+        <p>Hai mươi năm nay, quái vật Vô Song Môn của ta trừ diệt đâu chỉ nghìn con.</p>
         <p>Nhưng ta chẳng lấy làm tự hào, trái lại, ta chán ghét giới luật này.」</p>
       </dialog>
       <motion chara="004" action="img_trans" img="苏湄-闭目-标准-中景"/>
       <dialog chara="004">
-        <p>「…Chúng thật sự đáng chết sao?[\s]</p>
-        <p>Kẻ tẩu hỏa nhập ma thường là bách tính chưa từng đụng tới võ công, con em giang hồ lại là số ít. Phần đông bọn họ là người thường, chẳng hề đại gian đại ác, chỉ là… bất hạnh bị 『chân khí』 làm hại mà thôi.」</p>
+        <p>「…Họ thật sự đáng chết sao?[\s]</p>
+        <p>Kẻ tẩu hỏa nhập ma thường là bách tính chưa từng đụng tới võ công, con em giang hồ lại là số ít. Phần đông bọn họ là người thường, chẳng hề đại gian đại ác, chỉ là… bất hạnh bị 『Chân khí』 làm hại mà thôi.」</p>
       </dialog>
       <motion chara="004" action="img_trans" img="苏湄-平静-标准-中景"/>
       <dialog chara="004">
         <p>「『Chân khí』 không có mắt, 『thiên ý』 bất nhân, thế là con người thành chó rơm.</p>
-        <p>Ngươi nói sư phụ giết người không sai, ta cũng bảo đúng. Nhưng cái sai ắt phải tồn tại.</p>
-        <p>Nếu sai không ở sư phụ, không ở ta, cũng không ở người chết, thì cái sai ở trời.」</p>
+        <p>Ngươi nói sư phụ giết người không sai, ta không phủ nhận. Nhưng chắc chắn phải có điểm sai ở đâu đó.</p>
+        <p>Nếu sai không ở sư phụ, không ở ta, cũng không ở người chết, thì cái sai ở ông trời.」</p>
       </dialog>
       <motion chara="004" action="img_trans" img="苏湄-闭目-标准-中景"/>
       <dialog chara="004">
@@ -3680,7 +3680,7 @@
       <text>
         <p>Mã Phi Mã đăm đăm nhìn gương mặt thanh tú của nàng.[\s]</p>
         <p>Nỗi đau ngày cũ lại cuộn trào trong lòng, mà y đã quen rồi.</p>
-        <p>Người đàn bà này, từ thuở nhỏ đã như vậy, lúc nào cũng điềm tĩnh đến gần như vô tình, gặp biến chẳng kinh.</p>
+        <p>Người đàn bà này, từ thuở nhỏ đã như vậy, lúc nào cũng điềm tĩnh đến gần như vô tình, gặp biến chẳng kinh động.</p>
       </text>
       <text>
         <p>[em italic]Nhưng, nay đã khác xưa…[/em]</p>
@@ -3773,7 +3773,7 @@
       <text>Tô My vỗ tay chắp lại, cười rất vui vẻ.</text>
       <dialog chara="004">
         <p>「Ta muốn nhờ ngươi đi Mạc Bắc một chuyến. Với tốc độ của Dạ Huyết, không quá nửa tháng ắt tới nơi.[\s]</p>
-        <p>Ta cần ngươi tìm ngũ muội, nói với muội ấy rằng sư phụ đã trở về ——」</p>
+        <p>Ta cần ngươi tìm Ngũ muội, nói với muội ấy rằng sư phụ đã trở về ——」</p>
       </dialog>
       <motion chara="004" action="img_trans" img="苏湄-自信-标准-中景"/>
       <dialog chara="004">「—— rồi giúp ta để ý xem, muội ấy có kiếm Hiên Viên hay không.」</dialog>
@@ -3797,7 +3797,7 @@
       <dialog chara="008">「Được. Chỉ cần báo cho muội ấy thôi? Không cần bảo muội ấy về Trung Nguyên?」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-平静-标准-中景"/>
       <dialog chara="004">
-        <p>「Ừm, truyền lời là đủ, làm thế nào là tự do của ngũ muội.</p>
+        <p>「Ừm, truyền lời là đủ, làm thế nào là tự do của Ngũ muội.</p>
         <p>Sau đó, ngươi cứ về Thiên Khung Phong, ta sẽ gặp ngươi ở đó.」</p>
       </dialog>
       <motion chara="008" action="img_trans" img="马非马-标准-标准-中景"/>
@@ -3822,7 +3822,7 @@
       <bgm looptimes="0"/>
       <se id="02-01马嘶鸣"/>
       <se id="02-02马奔跑（沙漠）" looptimes="-1"/>
-      <text>Đêm ấy, Mã Phi Mã cưỡi Dạ Huyết đi thẳng vào đại mạc, theo chỉ dẫn của Tô My mà tìm kiếm thanh kiếm thứ năm của Thái Hư.</text>
+      <text>Đêm ấy, Mã Phi Mã cưỡi Dạ Huyết đi thẳng vào Đại Mạc, theo chỉ dẫn của Tô My mà tìm kiếm thanh kiếm thứ năm của Thái Hư.</text>
       <text>Đêm dài đằng đẵng, một người một ngựa phi nước đại không ngừng, cho tới khi trời sáng rõ.</text>
       <transition mode="fade" in="3" stop="0.5" out="0" color="#000000"/>
       <event action="goto" to="06"/>
@@ -3855,8 +3855,8 @@
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Giữa đại dương này, lượng thông tin bất khả thuyết bất khả thuyết chuyển chìm chìm nổi nổi.</p>
-        <p>Thứ người đàn ông có thể hái lấy, chẳng qua là một mảnh vụn một phần chục tỷ mà thôi.</p>
+        <p>Giữa đại dương này, lượng thông tin bất khả thuyết chuyển chìm chìm nổi nổi.</p>
+        <p>Thứ người đàn ông có thể hái lấy, chẳng qua là một mảnh vụn, một phần chục tỷ mà thôi.</p>
       </mono>
       <mono>
         <p/>
@@ -3958,7 +3958,7 @@
         <p>Nếu tâm trí không vững, ý thức có nguy cơ bị 『Hư Không Vạn Tàng』 nuốt chửng.」</p>
       </dialog>
       <motion chara="001" action="img_trans" img="奥托-严肃-单空手-中景"/>
-      <dialog chara="001">「Lại như chí bảo thứ ba của Thiên Mệnh, 『Thiên Hỏa Thánh Tài』, uy lực có thể xẻ núi cắt biển. Nhưng thần hỏa một khi xuất ra, ắt sẽ bị phản phệ, ngay cả người nắm giữ cũng khó lòng thoát khỏi.」</dialog>
+      <dialog chara="001">「Lại như chí bảo thứ ba của Thiên Mệnh, 『Thiên Hỏa Thánh 』, uy lực có thể xẻ núi cắt biển. Nhưng thần hỏa một khi xuất ra, ắt sẽ bị phản phệ, ngay cả người nắm giữ cũng khó lòng thoát khỏi.」</dialog>
       <motion chara="001" action="img_trans" img="奥托-悲伤-摊手-中景"/>
       <dialog chara="001">
         <p>「…『Hắc Uyên Bạch Hoa』 dùng để chữa cho cô cũng vậy, dị năng của nó đến ta cũng chẳng thể hoàn toàn khống chế.</p>
@@ -3984,7 +3984,7 @@
       </text>
       <bg img="心湖（3）明镜"/>
       <text>
-        <p>『Kiếm tâm』 của Tố Thường trong chớp mắt vọt lên cảnh giới Minh Kính.</p>
+        <p>『Kiếm Tâm』 của Tố Thường trong chớp mắt vọt lên cảnh giới Minh Kính.</p>
         <p>Bàn tay phải đột ngột duỗi thẳng, Khải Kiếm 『Liệt Không』 thành hình trong sát na.</p>
         <p>Lúc này bàn tay nàng chính là binh khí trừ ma vô kiên bất tồi ——</p>
       </text>
@@ -4037,7 +4037,7 @@
       </text>
       <bg img="BGPureWhite00"/>
       <se id="02-04卡莲语音"/>
-      <dialog chara="099">「—— Ta có một tâm nguyện, chỉ nói cho mình ngươi nghe thôi, ngươi đừng cười ta đấy.」</dialog>
+      <dialog chara="099">「—— Em có một tâm nguyện, chỉ nói cho mình anh nghe thôi, đừng cười em đó. 」</dialog>
       <delay t="0.6"/>
       <cg duration="0.5"/>
       <text>
@@ -4064,7 +4064,7 @@
         <p/>
         <p>Năm xưa khi Thiên Mệnh giao chiến với Thần Châu, La Sát đã nhận ra…[\s]</p>
         <p/>
-        <p>Cùng là thứ năng lượng huyền diệu gọi là 『chân khí』, cách vận dụng của Đông và Tây lại khác nhau rất nhiều,</p>
+        <p>Cùng là thứ năng lượng huyền diệu gọi là 『Chân khí』, cách vận dụng của Đông và Tây lại khác nhau rất nhiều,</p>
         <p>chuyện này khiến hắn thấy hết sức khó tin.</p>
       </mono>
       <bg img="BGDesert01"/>
@@ -4097,7 +4097,7 @@
       <motion chara="002" action="img_trans" img="素裳-浅笑-背手-中景"/>
       <dialog chara="002">
         <p>「Truyền công ngươi nói, chính là truyền chân khí của mình cho người khác phải không?</p>
-        <p>Ta phải nói trước với ngươi, không phải Thái Hư kiếm khí của bọn ta kém cỏi đâu nhé,</p>
+        <p>Ta phải nói trước với ngươi, không phải Thái Hư Kiếm Khí của bọn ta kém cỏi đâu nhé,</p>
         <p>chỉ là… nó khác với các môn võ công khác.」</p>
       </dialog>
       <motion chara="002" action="img_trans" img="素裳-龇牙-普通-中景"/>
@@ -4122,8 +4122,8 @@
       <motion chara="001" action="img_trans" img="奥托-微笑奸-标准-中景"/>
       <text>La Sát khẽ mỉm cười. Theo hắn, nói Honkai —— thứ 『chân khí』 của phương Đông —— là đại danh từ của sinh mệnh lực, chẳng bằng nói nó là kẻ hủy diệt sinh mệnh thì đúng hơn. Nhưng hắn chẳng cần phải sửa lại quan điểm của cô bé.</text>
       <motion chara="002" action="img_trans" img="素裳-笑-背手-中景"/>
-      <dialog chara="002">「Thái Hư kiếm tâm và kiếm hình đại thành rồi, có thể hấp thu chân khí từ xung quanh, khiến nó lưu chuyển trong kinh mạch không chút trì trệ, khi cần thì cuồn cuộn như sóng biển, cũng có thể róc rách như dòng suối nhỏ, tự tại tùy tâm, chẳng chút hạn chế.」</dialog>
-      <dialog chara="002">「Cho nên so với các môn võ học khác, uy lực của Thái Hư kiếm khí mạnh hơn. Nhưng: trong đan điền bọn ta không tích trữ chân khí.」</dialog>
+      <dialog chara="002">「Thái Hư Kiếm Tâm và kiếm hình đại thành rồi, có thể hấp thu chân khí từ xung quanh, khiến nó lưu chuyển trong kinh mạch không chút trì trệ, khi cần thì cuồn cuộn như sóng biển, cũng có thể róc rách như dòng suối nhỏ, tự tại tùy tâm, chẳng chút hạn chế.」</dialog>
+      <dialog chara="002">「Cho nên so với các môn võ học khác, uy lực của Thái Hư Kiếm Khí mạnh hơn. Nhưng: trong đan điền bọn ta không tích trữ chân khí.」</dialog>
       <text>Lý Tố Thường xòe hai tay:</text>
       <motion chara="002" action="img_trans" img="素裳-大笑-抱手-中景"/>
       <motion chara="001" action="img_trans" img="奥托-茫然-标准-中景"/>
@@ -4146,7 +4146,7 @@
         <p>「Cần cô giảng giải đôi chút, để ta điều chỉnh cho phù hợp với hệ thống võ học của cô;</p>
         <p>Đông và Tây hiểu chân khí có lẽ khác nhau, nhưng vạn biến vẫn không rời gốc.」</p>
       </dialog>
-      <dialog chara="001">「Với đầu óc của ta cộng thêm 『Hư Không Vạn Tàng』, chỉ cần hiểu được bản nguyên của Thái Hư kiếm khí, ta tin suy diễn ra pháp môn độ khí chẳng khó gì.」</dialog>
+      <dialog chara="001">「Với đầu óc của ta cộng thêm 『Hư Không Vạn Tàng』, chỉ cần hiểu được bản nguyên của Thái Hư Kiếm Khí, ta tin suy diễn ra pháp môn độ khí chẳng khó gì.」</dialog>
       <text>Tố Thường ngẩn người nhìn hắn, đột nhiên phì cười:</text>
       <motion chara="002" action="img_trans" img="素裳-大笑-背手-中景"/>
       <motion chara="001" action="img_trans" img="奥托-微悲-标准-中景"/>
@@ -4154,7 +4154,7 @@
       <motion chara="002" action="img_trans" img="素裳-元气-背手-中景"/>
       <dialog chara="002">
         <p>「Võ công không được tùy tiện truyền cho người ngoài đâu! Đây là đại kỵ đấy!</p>
-        <p>Nếu ai cũng học được Thái Hư kiếm khí, chẳng phải Thần Châu loạn hết cả lên sao!」</p>
+        <p>Nếu ai cũng học được Thái Hư Kiếm Khí, chẳng phải Thần Châu loạn hết cả lên sao!」</p>
       </dialog>
       <text>La Sát sững sờ, hắn quả thật chưa từng nghĩ Thần Châu lại có quy củ như vậy.</text>
       <motion chara="001" action="img_trans" img="奥托-微笑释然-标准-中景"/>
@@ -4168,7 +4168,7 @@
         <p/>
         <p/>
         <p>Hắn nói vậy, nhưng thật ra có tính toán riêng; thứ gây nên dị tượng này</p>
-        <p>là bản thể 「Hắc Uyên Bạch Hoa」 mà Thiên Mệnh trân tàng,[\s]</p>
+        <p>là bản thể 「Hắc Uyên Bạch Hoa」 mà Thiên Mệnh rất quý trọng,[\s]</p>
         <p/>
         <p>muốn dùng đồ giả mô phỏng để nghịch hành pháp môn, thì với tu vi</p>
         <p>của bản thân tuyệt đối không làm nổi, rốt cuộc vẫn phải trông cậy vào</p>
@@ -4181,7 +4181,7 @@
       <text>
         <p>Có lẽ nghĩ đến chuyện La Sát chẳng tiếc hao tổn công lực mỗi ngày chữa thương cho mình,</p>
         <p>cô bé muốn giúp người đàn ông này một tay.</p>
-        <p>Nhưng 『Thái Hư kiếm khí』 lại là bí mật tuyệt đối, nói gì cũng không thể truyền ra ngoài.</p>
+        <p>Nhưng 『Thái Hư Kiếm Khí』 lại là bí mật tuyệt đối, nói gì cũng không thể truyền ra ngoài.</p>
       </text>
       <text>Nàng ngập ngừng một lát, bỗng bật người đứng dậy:</text>
       <motion chara="002" action="img_trans" img="素裳-浅笑-抱手-中景"/>
@@ -4215,7 +4215,7 @@
         <p/>
         <p/>
         <p>Múc một chậu nước trong rửa mặt thay áo xong, nàng ngồi xếp bằng tĩnh tọa trên giường,</p>
-        <p>lặng lẽ tụng kiếm tâm quyết, mỗi lần tụng là hai canh giờ, sấm sét cũng chẳng lay.</p>
+        <p>lặng lẽ tụng Kiếm Tâm quyết, mỗi lần tụng là hai canh giờ, sấm sét cũng chẳng lay.</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -4263,7 +4263,7 @@
       <mono pageend="true">
         <p/>
         <p>Nhưng trong mắt Lăng Sương, vạn đạo quy về một, dệt cửi và võ học há lại không có chỗ tương thông?</p>
-        <p>Bất giác, việc dệt cửi đối với Lăng Sương cũng đã trở thành cách tôi luyện kiếm tâm, mài giũa võ kỹ.</p>
+        <p>Bất giác, việc dệt cửi đối với Lăng Sương cũng đã trở thành cách tôi luyện Kiếm Tâm, mài giũa võ kỹ.</p>
       </mono>
       <bg img="PureBlack"/>
       <mono pageend="true">
@@ -4284,7 +4284,7 @@
       <text>Đệ tử có thiên phú nhất của Xích Diên, không nghi ngờ gì là cao nhân đệ nhất võ lâm hiện nay, cớ sao lại lặng lẽ ẩn cư ở Mạc Bắc bao năm?</text>
       <text>Người biết chẳng có mấy ai, chỉ vài vị đồng môn năm xưa, nhưng các nàng đã quyết, tuyệt chẳng tiết lộ nửa lời.</text>
       <text>
-        <p>Còn Lăng Sương, nàng chỉ ngày qua ngày tụng kiếm tâm quyết, se tơ dệt lụa.[\s]</p>
+        <p>Còn Lăng Sương, nàng chỉ ngày qua ngày tụng Kiếm Tâm quyết, se tơ dệt lụa.[\s]</p>
         <p>Chẳng ai biết nàng từ đâu tới, cũng chẳng ai biết nàng sẽ về đâu.</p>
       </text>
       <bgm id="仙灵岛（水灵笛）" looptimes="0"/>

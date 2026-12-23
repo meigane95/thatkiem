@@ -71,20 +71,20 @@
       <motion chara="091" action="img_trans" img="Q版-素裳-微笑"/>
       <motion chara="092" action="img_trans" img="Q版-奥托-思考"/>
       <delay t="0.3"/>
-      <dialog chara="092">「『Thần Châu Chiết Kiếm Lục』 là một bộ tiểu thuyết hình ảnh, kể về câu chuyện [em line]yêu hận tình thù[/em] giữa Xích Diên chân nhân và Thái Hư Thất Kiếm vào cuối thế kỷ mười lăm.」</dialog>
+      <dialog chara="092">「『Thần Châu Chiết Kiếm Lục』 là một bộ tiểu thuyết hình ảnh (Visual Novel), kể về câu chuyện [em line]yêu hận tình thù[/em] giữa Xích Diên Chân Nhân và Thái Hư Thất Kiếm vào cuối thế kỷ mười lăm.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-苦恼"/>
       <dialog chara="091">「Cái gạch ngang kỳ lạ quá……」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-摊手"/>
       <dialog chara="092">「Tố Thường à, chữ đã gạch đi cũng như bát nước hắt đi, thứ không lấy lại được thì chẳng còn đáng để suy nghĩ nữa.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-无语"/>
-      <dialog chara="091">「Ngươi muốn nói 『nước đổ khó hốt』 chứ gì, mà còn dùng sai nữa……」</dialog>
+      <dialog chara="091">「Ngươi muốn nói 『Nước Đổ Khó Hốt』 chứ gì, mà còn dùng sai nữa……」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-标准"/>
       <motion chara="092" action="img_trans" img="Q版-奥托-微笑"/>
       <dialog chara="091">「Nói mới nhớ, câu chuyện này đã có 『Thái Hư Thất Kiếm』……chẳng lẽ mẹ ta và sư phụ đều sẽ xuất hiện sao?」</dialog>
       <dialog chara="092">「Đương nhiên rồi. Trong truyện còn có cả Tố Thường cô nữa.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-微笑"/>
       <dialog chara="091">「Ơ～còn, còn có cả ta à!?」</dialog>
-      <dialog chara="092">「Đâu chỉ 『có cô』, cô là một trong những nhân vật chính của câu chuyện này đấy.」</dialog>
+      <dialog chara="092">「Đâu chỉ 『Có Cô』, cô là một trong những nhân vật chính của câu chuyện này đấy.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-开心"/>
       <dialog chara="091">「Ta muốn xem! La Sát, cho ta xem một chút được không?」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-手指"/>
@@ -124,7 +124,7 @@
       <motion chara="091" action="img_trans" img="Q版-素裳-微笑"/>
       <dialog chara="091">「Vậy thì bao giờ mới được xem đây?」</dialog>
       <dialog chara="092">
-        <p>「『Còn một ít công việc đang hoàn tất, trong tháng sau sẽ gặp mọi người』</p>
+        <p>「『Còn Một Ít Công Việc Đang Hoàn Tất, Trong Tháng Sau Sẽ Gặp Mọi Người』</p>
         <p>——những người có liên quan nói vậy đấy.」</p>
       </dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-标准"/>
@@ -135,7 +135,7 @@
       <dialog chara="091">「Ngươi có tư cách nói câu đó sao, La Sát……」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-标准"/>
       <dialog chara="091">「Từ lúc chúng ta quen nhau, ngươi không phải mở mắt mà ngủ thì là đứng không chẳng làm gì……đừng nói luyện công, ngay cả đi bộ ta cũng chưa từng thấy ngươi đi.」</dialog>
-      <dialog chara="091">「Nghe hai chữ 『cố gắng』 thốt ra từ miệng ngươi……ta thấy khắp người khó chịu.」</dialog>
+      <dialog chara="091">「Nghe hai chữ 『Cố Gắng』 thốt ra từ miệng ngươi……ta thấy khắp người khó chịu.」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-摊手"/>
       <dialog chara="092">「Được rồi, cho phép ta sửa lại lời.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-标准"/>
@@ -196,10 +196,10 @@
       <motion action="show" pos="750,0" chara="092" img="Q版解说-奥托-思考"/>
       <bg img="Q版道馆卷屏"/>
       <bg img="Q版道馆预热篇0" duration="2"/>
-      <dialog chara="092">「Đây là……Xích Diên chân nhân?」</dialog>
+      <dialog chara="092">「Đây là……Xích Diên Chân Nhân?」</dialog>
       <motion chara="091" action="img_trans" img="Q版解说-素裳-尴尬"/>
       <dialog chara="091">
-        <p>「Không biết nữa, ta chưa gặp tiên nhân bao giờ.</p>
+        <p>「Không biết nữa, ta chưa gặp Tiên Nhân bao giờ.</p>
         <p>Chỉ từng nghe kể vài sự tích của người thôi.」</p>
       </dialog>
       <motion chara="092" action="img_trans" img="Q版解说-奥托-手指"/>
@@ -209,7 +209,7 @@
       <motion chara="092" action="img_trans" img="Q版解说-奥托-思考"/>
       <dialog chara="092">
         <p>（Lạ thật, vị Xích Diên này……</p>
-        <p>dường như khác với vị tiên nhân ta từng gặp?）</p>
+        <p>dường như khác với vị Tiên Nhân ta từng gặp?）</p>
       </dialog>
       <bg img="Q版道馆预热篇1" duration="2"/>
       <motion chara="091" action="img_trans" img="Q版解说-素裳-开心"/>
@@ -289,7 +289,7 @@
       <dialog chara="091">「Hồi này ta chịu khổ không ít đâu, bị tát tai, bị giam lỏng, bị chém trọng thương……」</dialog>
       <dialog chara="091">「La Sát ngươi thì sướng rồi, vào ngục cũng có ăn có uống. Đừng nói bị thương, đến móng tay cũng chẳng xước tí nào.」</dialog>
       <dialog chara="091">「Dựa vào đâu mà ngươi được đối xử tốt thế hả?」</dialog>
-      <dialog chara="092">「Tố Thường, Thần Châu có câu cổ ngữ rằng 『Tái ông thất mã, an tri phi phúc; tái ông đắc mã, an tri phi họa.』」</dialog>
+      <dialog chara="092">「Tố Thường, Thần Châu có câu cổ ngữ rằng 『Tái Ông Thất Mã, An Tri Phi Phúc; Tái Ông Đắc Mã, An Tri Phi Họa.』」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-标准"/>
       <motion chara="092" action="img_trans" img="Q版-奥托-叹气"/>
       <dialog chara="092">「Đừng thấy ta lúc này phong quang vô hạn, từ khi đặt chân đến Thần Châu, ta đã có linh cảm như có một sức mạnh chí cao vô thượng nào đó đang theo dõi ta, chỉ chờ cho ta ngã một cú thật đau.」</dialog>
@@ -347,7 +347,7 @@
         <p/>
         <p>Hỏi: Vì sao mấy nghìn năm qua Thần Châu dường như chỉ có Phù Hoa đối kháng Honkai, mà không xuất hiện một tổ chức chuyên nghiệp nào chống Honkai? Xét khả năng thống nhất Thần Châu của chính quyền thế tục, điều này không hợp lẽ thường, châu Âu quanh năm như nắm cát rời mà còn lập ra được Thiên Mệnh.</p>
         <p/>
-        <p>Hỏi: Vì sao Thái Hư kiếm khí không được lược bớt, sửa đổi đôi chút rồi phổ biến dưới dạng “bí kíp võ công”, để tăng cường sức mạnh chống Honkai trong dân gian?</p>
+        <p>Hỏi: Vì sao Thái Hư Kiếm Khí không được lược bớt, sửa đổi đôi chút rồi phổ biến dưới dạng “bí kíp võ công”, để tăng cường sức mạnh chống Honkai trong dân gian?</p>
       </mono>
       <motion chara="091" action="show" pos="left" img="Q版-素裳-标准"/>
       <motion chara="092" action="show" pos="right" img="Q版-奥托-思考"/>
@@ -356,13 +356,13 @@
       <dialog chara="092">「Năm trăm năm nay, Thiên Mệnh luôn kiên trì nguyên tắc tuyệt đối không can thiệp vào công việc của Thần Châu, giao lưu hữu hảo với Thần Châu trên tư cách bình đẳng.」</dialog>
       <dialog chara="092">「Thần Châu hiện đại dốc sức phát triển khoa học kỹ thuật cao, lấy vệ binh cơ giới làm lực lượng chủ chốt chống Honkai.」</dialog>
       <dialog chara="092">
-        <p>「Còn về tổ chức……sáu đại phái võ lâm hiện nay năm trăm năm sau vẫn còn tồn tại.</p>
-        <p>Chẳng hạn như Thái Hư kiếm phái: mấy trăm năm nay luôn lấy việc quét sạch Honkai thú và tử sĩ làm trách nhiệm của mình.」</p>
+        <p>「Còn về tổ chức……Lục đại phái võ lâm hiện nay năm trăm năm sau vẫn còn tồn tại.</p>
+        <p>Chẳng hạn như Thái Hư Kiếm Phái: mấy trăm năm nay luôn lấy việc quét sạch Honkai thú và tử sĩ làm trách nhiệm của mình.」</p>
       </dialog>
       <dialog chara="092">
-        <p>「Thái Hư kiếm khí của Xích Diên chân nhân đến năm trăm năm sau đã thất truyền.</p>
-        <p>Nhưng đệ tử thứ sáu của người là Mã Phi Mã đã để lại rất nhiều công pháp, người ta thường cho rằng chúng được Thái Hư kiếm khí gợi cảm hứng,</p>
-        <p>còn 《Thái Hư Chân Quyết》 của Thái Hư kiếm phái càng được xem là chính thống truyền thừa của Thái Hư kiếm khí.」</p>
+        <p>「Thái Hư Kiếm Khí của Xích Diên Chân Nhân đến năm trăm năm sau đã thất truyền.」</p>
+        <p>Nhưng đệ tử thứ sáu của người là Mã Phi Mã đã để lại rất nhiều công pháp, người ta thường cho rằng chúng được Thái Hư Kiếm Khí gợi cảm hứng,</p>
+        <p>còn 《Thái Hư Chân Quyết》 của Thái Hư Kiếm Phái càng được xem là chính thống truyền thừa của Thái Hư Kiếm Khí.」</p>
       </dialog>
       <dialog chara="092">「Câu trả lời cho ba câu hỏi trên là như vậy.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-沉默"/>
@@ -380,10 +380,10 @@
       <motion chara="092" action="hide"/>
       <mono pageend="true">
         <p/>
-        <p>Hỏi: Kiếm Hiên Viên và kiếm ý có liên hệ gì với nhau?</p>
+        <p>Hỏi: Kiếm Hiên Viên và Kiếm Ý có liên hệ gì với nhau?</p>
         <p/>
         <p/>
-        <p>Hỏi: Thực lực của Lăng Sương rốt cuộc mạnh đến mức nào mà có thể dùng Thái Hư kiếm thần nhưng lại không lĩnh ngộ được kiếm ý? Vậy kiếm ý rốt cuộc là gì, là sự cộng hưởng với Thần chi Kiện sao?</p>
+        <p>Hỏi: Thực lực của Lăng Sương rốt cuộc mạnh đến mức nào mà có thể dùng Thái Hư Kiếm Thần nhưng lại không lĩnh ngộ được Kiếm Ý? Vậy Kiếm Ý rốt cuộc là gì, là sự cộng hưởng với Thần Kiện (Divine Key) sao?</p>
         <p/>
         <p/>
         <p>Hỏi: Bảy đệ tử, vậy là có bảy thanh kiếm Hiên Viên sao? Kiếm Hiên Viên chẳng phải được sản xuất hàng loạt sao, lẽ nào không phải đều giống hệt nhau, chẳng lẽ kiếm Hiên Viên có thể biến đổi hình dạng! </p>
@@ -405,10 +405,10 @@
       <dialog chara="092">「………………」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-标准"/>
       <dialog chara="092">「Rất xin lỗi, ừm……tiếp theo đây ta đành một mình giải đáp cho mọi người vậy.」</dialog>
-      <dialog chara="092">「Muốn giảng giải về kiếm ý, trước hết phải giải thích kiếm Hiên Viên là gì.」</dialog>
-      <dialog chara="092">「Kiếm Hiên Viên là “Chi Phối chi Kiện” có cơ chế đặc biệt; khi nó hình thành cộng hưởng với người nắm giữ, sẽ tập trung năng lượng và biến đổi hình dạng.」</dialog>
-      <dialog chara="092">「Sự biến đổi này được Xích Diên chân nhân đưa vào hệ thống Thái Hư kiếm khí dưới dạng “kiếm ý” để người đời dễ hiểu. Về bản chất, nó không liên quan đến bốn uẩn còn lại, cũng không phải một môn võ học.」</dialog>
-      <dialog chara="092">「Nguyên nhân Lăng Sương không lĩnh ngộ kiếm ý hiện vẫn chưa rõ. Trước khi tiên nhân qua đời, Lăng Sương được gọi là “Tiểu Thượng Tiên”, cảnh giới võ công chỉ đứng sau một mình Xích Diên.」</dialog>
+      <dialog chara="092">「Muốn giảng giải về Kiếm Ý, trước hết phải giải thích Hiên Viên Kiếm là gì.」</dialog>
+      <dialog chara="092">「 Hiên Viên Kiếm là “Chi Phối Kiện” (Key of Domination) có cơ chế đặc biệt; khi nó hình thành cộng hưởng với người nắm giữ, sẽ tập trung năng lượng và biến đổi hình dạng.」</dialog>
+      <dialog chara="092">「Sự biến đổi này được Xích Diên Chân Nhân đưa vào hệ thống Thái Hư Kiếm Khí dưới dạng “Kiếm Ý” để người đời dễ hiểu. Về bản chất, nó không liên quan đến bốn Uẩn còn lại, cũng không phải một môn võ học.」</dialog>
+      <dialog chara="092">「Nguyên nhân Lăng Sương không lĩnh ngộ Kiếm Ý hiện vẫn chưa rõ. Trước khi Tiên Nhân qua đời, Lăng Sương được gọi là “Tiểu Thượng Tiên”, cảnh giới võ công chỉ đứng sau một mình Xích Diên.」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-思考"/>
       <motion chara="093" action="show" img="Q版-符华-标准" duration="1" pos="left"/>
       <delay t="1"/>
@@ -421,11 +421,11 @@
       <motion chara="092" action="img_trans" img="Q版-奥托-尬笑"/>
       <dialog chara="092">「（Vận may của Tố Thường dồn hết vào đây rồi sao……）」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-微笑"/>
-      <dialog chara="092">「Đúng vậy, vậy xin mời Xích Diên chân nhân thay mặt đặt câu hỏi.」</dialog>
+      <dialog chara="092">「Đúng vậy, vậy xin mời Xích Diên Chân Nhân thay mặt đặt câu hỏi.」</dialog>
       <event action="goto" to="002"/>
     </scene>
     <scene id="002" type="block" prev="001" title="Giải đáp 2">
-      <dialog chara="093">「Hỏi: Ngoài tiên nhân Xích Diên ra, người mạnh nhất Thần Châu hiện nay là ai?」</dialog>
+      <dialog chara="093">「Hỏi: Ngoài Tiên Nhân Xích Diên ra, người mạnh nhất Thần Châu hiện nay là ai?」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-思考"/>
       <dialog chara="092">「Ừm, câu hỏi này có thể trả lời được không?」</dialog>
       <motion chara="093" action="img_trans" img="Q版-符华-张口"/>
@@ -443,16 +443,16 @@
       <motion chara="091" action="show" pos="left" img="Q版-素裳-开心" duration="0.5" delay="0.1"/>
       <dialog chara="091">「Cuối cùng cũng có đất diễn cho ta rồi!」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-微笑"/>
-      <dialog chara="091">「Ngoài tiên nhân ra, giang hồ hiện nay thường cho rằng sư phụ ta, “Vô Thượng Tự Tại” Lăng Sương được Xích Diên chân truyền, là thiên hạ đệ nhất.」</dialog>
+      <dialog chara="091">「Ngoài Tiên nhân ra, giang hồ hiện nay thường cho rằng sư phụ ta, “Vô Thượng Tự Tại” Lăng Sương được Xích Diên chân truyền, là Thiên Hạ Đệ Nhất.」</dialog>
       <dialog chara="091">「Nhưng sư phụ đã quy ẩn từ lâu. Ngày nay cuộc tranh luận về thiên hạ đệ nhất chia làm ba phe:」</dialog>
       <dialog chara="091">
-        <p>「Có người cho rằng chưởng môn Thái Hư, đại đệ tử của tiên nhân Lâm Triều Vũ võ công đệ nhất,</p>
-        <p>có người tôn “Vô Song Tiên Tử” Tô My là thiên hạ vô song;」</p>
+        <p>「Có người cho rằng chưởng môn Thái Hư, Đại đệ tử của Tiên Nhân - Lâm Triều Vũ là Võ công đệ nhất,</p>
+        <p>có người tôn “Vô Song Tiên Tử” Tô My là Thiên hạ vô song;」</p>
       </dialog>
       <motion chara="091" action="img_trans" img="素裳-Q版-欢呼"/>
       <dialog chara="091">
         <p>「Nhưng giang hồ phần lớn cho rằng “bất tử” Mã Phi Mã mới là vô địch đương thời,</p>
-        <p>vị đệ tử thứ sáu này không chỉ đánh khắp Trung Nguyên, chiến tích lừng lẫy, mà còn sáng tạo ra nhiều võ công cao minh, nếu chỉ luận cảnh giới võ học thì có thể gọi là nhất đại tông sư!」</p>
+        <p>vị đệ tử thứ sáu này không chỉ đánh khắp Trung Nguyên, chiến tích lừng lẫy, mà còn sáng tạo ra nhiều võ công cao minh, nếu chỉ luận cảnh giới võ học thì có thể gọi là 「 Nhất đại tông sư!」</p>
       </dialog>
       <motion chara="093" action="img_trans" img="Q版-符华-微笑"/>
       <dialog chara="093">「Ồ, nói như vậy……các đồ đệ của ta giờ đều rất giỏi nhỉ.」</dialog>
@@ -467,14 +467,14 @@
       <motion chara="093" action="img_trans" img="Q版-符华-张口"/>
       <dialog chara="093">「Cô bé đã quay về, sân khấu nơi đây xin trả lại cho hai vị. Cáo từ.」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-手指"/>
-      <dialog chara="092">「Tiên nhân xin dừng bước. Độc giả vô cùng mong chờ người xuất hiện, chi bằng trả lời vài câu hỏi rồi hẵng đi, được chăng?」</dialog>
+      <dialog chara="092">「Tiên Nhân xin dừng bước. Độc giả vô cùng mong chờ người xuất hiện, chi bằng trả lời vài câu hỏi rồi hẵng đi, được chăng?」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-微笑"/>
       <motion chara="092" action="img_trans" img="Q版-奥托-思考"/>
       <dialog chara="092">
-        <p>「Hỏi: Bao giờ mới đợi được Phù Hoa ra khỏi thạch thất vậy?</p>
+        <p>「Hỏi: Bao giờ mới đợi được Phù Hoa (Fu Hua) ra khỏi thạch thất vậy?</p>
         <p>Hỏi: Trong tay Phù Hoa vốn có bao nhiêu thanh kiếm Hiên Viên?」</p>
       </dialog>
-      <dialog chara="093">「Hiên Viên à……lúc nhiều nhất có khoảng trăm thanh. Có thanh tặng cho đồng bạn có tư chất, có thanh hư hại trong chiến đấu, còn có thanh dùng để trấn áp Honkai.」</dialog>
+      <dialog chara="093">「Hiên Viên à……lúc nhiều nhất có khoảng trăm thanh. Có thanh tặng cho bạn có tư chất, có thanh hư hại trong chiến đấu, còn có thanh dùng để trấn áp Honkai.」</dialog>
       <dialog chara="091">「Ơ? Bảo vật như thế mà có tới một trăm thanh!」</dialog>
       <motion chara="093" action="img_trans" img="Q版-符华-标准"/>
       <dialog chara="093">「Ừ, tuy là bảo vật, nhưng không dùng hết công năng thì cũng chỉ là đồ trang trí mà thôi.」</dialog>
@@ -507,12 +507,12 @@
       <transition mode="clock" in="1" stop="0.5" out="1" color="#000000"/>
       <motion chara="092" action="img_trans" img="Q版-奥托-思考"/>
       <dialog chara="092">
-        <p>「Hỏi: Otto, Hư Không Vạn Tàng của ông vậy mà không có cả thông tin về các Thần chi Kiện khác lẫn Ngai Vàng Ánh Trăng!</p>
+        <p>「Hỏi: Otto, Hư Không Vạn Tàng của ông vậy mà không có cả thông tin về các Thần Kiện (Divine Key) khác lẫn Nguyệt Quang Vương Toạ (Ngai Vàng Ánh Trăng/Moonlight Throne)!</p>
         <p>Phương pháp huấn luyện chiến binh còn phải học lén từ Phù Hoa!</p>
         <p>Thật quá kém cỏi! Chẳng phải thứ gì thật sự quan trọng cũng không có sao!」</p>
       </dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-手指"/>
-      <dialog chara="092">「Không phải, không phải! Hư Không Vạn Tàng bao la vạn tượng, tư liệu về Thần chi Kiện và Ngai Vàng Ánh Trăng đương nhiên cũng có trong đó.」</dialog>
+      <dialog chara="092">「Không phải, không phải! Hư Không Vạn Tàng bao la vạn tượng, tư liệu về Thần Kiện và Ngai Vàng Ánh Trăng đương nhiên cũng có trong đó.」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-叹气"/>
       <dialog chara="092">「Nhưng, cái tên Hư Không Vạn Tàng đó lấy quyền truy xuất mục lục ra uy hiếp ta, ta cũng đau đầu lắm chứ……」</dialog>
       <dialog chara="092">「Chư vị thử tưởng tượng xem: các vị tìm một cuốn sách trong thư viện, nhưng chẳng có mục lục cũng chẳng có bìa, chỉ có thể lật từng cuốn từng cuốn một……」</dialog>
@@ -524,12 +524,12 @@
       <dialog chara="092">「Chuyện này à, là gia công nghệ thuật……chư vị biết đấy, đồ vật vàng chóe xuất hiện trên khung hình chưa chắc đã đẹp.」</dialog>
       <dialog chara="092">「Để phù hợp với nhu cầu thị giác, đành phải tạm hy sinh một phần thể hiện thiết lập, chỉ vậy thôi.」</dialog>
       <transition mode="clock" in="1" stop="0.5" out="1" color="#000000"/>
-      <dialog chara="092">「Hỏi: Lúc này Otto chắc đã bốn mươi tuổi rồi nhỉ? Ông dùng cơ thể bằng hồn cương sao?」</dialog>
+      <dialog chara="092">「Hỏi: Lúc này Otto chắc đã bốn mươi tuổi rồi nhỉ? Ông dùng cơ thể bằng Hồn Thép (Soulium) sao?」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-微笑"/>
-      <dialog chara="092">「Ồ? Vị khán quan này hiểu ta ghê. Nói chính xác thì vào thời điểm câu chuyện này diễn ra, ta đã gần năm mươi rồi……」</dialog>
+      <dialog chara="092">「Ồ? Vị khán giả này hiểu ta ghê. Nói chính xác thì vào thời điểm câu chuyện này diễn ra, ta đã gần năm mươi rồi……」</dialog>
       <dialog chara="092">「Nhưng thông qua nghiên cứu Hắc Uyên Bạch Hoa, ta đã tìm ra cách giữ cho cơ thể mình ở thời thanh niên.」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-思考"/>
-      <dialog chara="092">「Còn về hồn cương?……tạm thời ta vẫn chưa tìm thấy tư liệu này trong Hư Không Vạn Tàng. Nhưng vị đã nhắc ta rồi đấy.」</dialog>
+      <dialog chara="092">「Còn về Hồn Thép?……tạm thời ta vẫn chưa tìm thấy tư liệu này trong Hư Không Vạn Tàng. Nhưng vị đã nhắc ta rồi đấy.」</dialog>
       <transition mode="clock" in="1" stop="0.5" out="1" color="#000000"/>
       <dialog chara="092">「Hỏi: Otto, mấy năm nay ông bôn ba vì việc hồi sinh Kallen, vậy với tư cách giáo chủ, Thiên Mệnh phải làm sao, ông sẽ không để Otto • Vera quản lý đấy chứ?」</dialog>
       <dialog chara="092">
@@ -549,11 +549,11 @@
       <dialog chara="092">「（Không ai đỡ lời, thì nói tiếp kiểu gì đây.）」</dialog>
       <dialog chara="092">
         <p>「Khụ——xin cho phép ta dùng một câu của tổ tiên gia tộc Apocalypse để trả lời:</p>
-        <p>Bất khả thuyết, bất khả thuyết.」</p>
+        <p>Không tiện nói ra được đâu.」</p>
       </dialog>
       <dialog chara="092">「…………」</dialog>
       <motion chara="092" action="img_trans" img="Q版-奥托-手指"/>
-      <dialog chara="092">「Vậy thì tiểu kịch trường giải đáp hôm nay xin kết thúc tại đây cảm ơn chư vị khán quan đã ủng hộ hẹn gặp lại kỳ sau!」</dialog>
+      <dialog chara="092">「Vậy thì tiểu kịch trường giải đáp hôm nay xin kết thúc tại đây cảm ơn chư vị khách quan đã ủng hộ hẹn gặp lại kỳ sau!」</dialog>
       <dialog chara="092" inline="true">「（Sau này nhất định không diễn một mình nữa!……</dialog>
       <dialog chara="092">
         <p/>
@@ -576,7 +576,7 @@
       <motion chara="093" action="show" pos="right" duration="1" img="Q版-仙人-标准-背手"/>
       <motion chara="091" action="show" pos="left" duration="1" img="Q版-素裳-微笑"/>
       <dialog chara="091">
-        <p>「Cảm ơn sự ủng hộ của mọi người, hồi thứ hai của 『Thần Châu Chiết Kiếm Lục』 cũng đã hữu kinh vô hiểm, khép lại suôn sẻ rồi.</p>
+        <p>「Cảm ơn sự ủng hộ của mọi người, hồi thứ hai của 『Thần Châu Chiết Kiếm Lục』 cũng đã vượt qua khó khăn, khép lại suôn sẻ rồi.</p>
         <p>[em size=36]Còn hồi thứ ba thì khó nói lắm……[/em]」</p>
       </dialog>
       <motion chara="093" action="img_trans" img="Q版-仙人-微笑-背手"/>
@@ -608,17 +608,17 @@
         <p>Ngũ Nhạc nhân lúc ấy kết thành liên minh, thay vào làm đại phái thứ năm.」</p>
       </dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-微笑"/>
-      <dialog chara="091">「Còn Thái Hư kiếm phái do tiên nhân lập nên, tuy người không đông, nhưng giang hồ vì muốn tỏ lòng tôn kính nên cũng xếp vào hàng lục đại tông môn.」</dialog>
+      <dialog chara="091">「Còn Thái Hư Kiếm Phái do Tiên Nhân lập nên, tuy người không đông, nhưng giang hồ vì muốn tỏ lòng tôn kính nên cũng xếp vào hàng lục đại tông môn.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-开心"/>
-      <dialog chara="091">「Về sau Lâm Triều Vũ chưởng môn rộng thu đệ tử, địa vị của Thái Hư kiếm phái lại càng vững chắc.」</dialog>
+      <dialog chara="091">「Về sau Chưởng Môn Lâm Triều Vũ  thu thập đệ tử nhiều hơn, địa vị của Thái Hư Kiếm Phái lại càng vững chắc.」</dialog>
       <motion chara="093" action="img_trans" img="Q版-仙人-微笑-正手"/>
-      <dialog chara="093">「Vậy sao…… Điều này quả thật nằm ngoài dự liệu của ta. Ban đầu Thái Hư kiếm phái chỉ là một ý nghĩ bột phát của My nhi, con bé còn quá nhỏ, lời nó nói ta chẳng để tâm, nào ngờ Triều Vũ lại nghiêm túc làm thật.」</dialog>
+      <dialog chara="093">「Vậy sao…… Điều này quả thật nằm ngoài dự liệu của ta. Ban đầu Thái Hư Kiếm Phái chỉ là một ý nghĩ bột phát của My nhi, con bé còn quá nhỏ, lời nó nói ta chẳng để tâm, nào ngờ Triều Vũ lại nghiêm túc làm thật.」</dialog>
       <motion chara="093" action="img_trans" img="Q版-仙人-标准-正手"/>
-      <dialog chara="093">「Môn phái, quan trọng đến thế sao?」</dialog>
+      <dialog chara="093">「Môn phái, thật sự quan trọng đến thế sao?」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-标准"/>
       <dialog chara="091">「Quan trọng lắm chứ, môn phái là chốn nương thân của người luyện võ, giống như ngôi nhà thứ hai vậy!」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-黑化"/>
-      <dialog chara="091">「Hồi nhỏ con cũng từng nói kiểu 『Con không thèm làm đồ đệ của sư phụ, ra ngoài đến cái tên môn phái cũng chẳng xưng ra được!』…… thế là sư phụ lập ra Vô Thượng Tự Tại môn.」</dialog>
+      <dialog chara="091">「Hồi nhỏ con cũng từng nói kiểu 『Con không thèm làm đồ đệ của sư phụ, ra ngoài đến cái tên môn phái cũng chẳng xưng ra được!』…… thế là sư phụ lập ra Vô Thượng Tự Tại Môn.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-开心"/>
       <dialog chara="091">「…… Tuy chỉ có hai thầy trò, nhưng dẫu sao cũng là một tấm biển hiệu mà.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-微笑"/>
@@ -629,9 +629,9 @@
         <p>Mặc Sơn nổi tiếng về kiếm pháp và kỳ môn, nhưng mấy đời chưởng môn gần đây đều xuất thân từ kiếm tông. À phải, 『Kiếm Thánh』 đời này là Sở Mộ Dung nghe nói còn có chút dây mơ rễ má với Thái Hư phái chúng ta đấy.」</p>
       </dialog>
       <motion chara="093" action="img_trans" img="Q版-仙人-失落-背手"/>
-      <dialog chara="093">「…… Ta nhớ. Đứa trẻ họ Mộ ấy mang mối huyết thù, ba lần cầu ta nhận làm đồ đệ. Nhưng tư chất nó quá kém, ta đã từ chối. Thái Hư kiếm khí không phải để báo thù, thứ nó phải đối mặt là những kẻ địch đáng sợ hơn nhiều, đứa trẻ đó không kham nổi.」</dialog>
+      <dialog chara="093">「…… Ta nhớ. Đứa trẻ họ Mộ ấy mang mối huyết thù, ba lần cầu ta nhận làm đồ đệ. Nhưng tư chất nó quá kém, ta đã từ chối. Thái Hư Kiếm Khí không phải để báo thù, thứ nó phải đối mặt là những kẻ địch đáng sợ hơn nhiều, đứa trẻ đó không kham nổi.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-微笑"/>
-      <dialog chara="091">「Vâng, nên về sau ông ấy đến Mặc Sơn. Nghe nói ông ấy từng lén học được một thức kiếm hình từ chỗ các vị, có lẽ đó cũng là lý do được Mặc Sơn trọng dụng.」</dialog>
+      <dialog chara="091">「Vâng, nên về sau ông ấy đến Mặc Sơn. Nghe nói ông ấy từng lén học được một thức Kiếm Hình từ chỗ các vị, có lẽ đó cũng là lý do được Mặc Sơn trọng dụng.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-无语"/>
       <dialog chara="091">
         <p>「Liên Hoa phái à…… con chẳng có ấn tượng tốt gì với họ, dù sao Mai Chí chưởng môn cũng đã thua Diêm Thế La mà.</p>
@@ -639,9 +639,9 @@
       </dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-标准"/>
       <motion chara="093" action="img_trans" img="Q版-仙人-标准-背手"/>
-      <dialog chara="091">「Lạc gia suy tàn đã lâu, con không rõ; còn Ngũ Nhạc liên minh thì tạp nham quá, thứ gì cũng có, con cũng chẳng nói được gì.」</dialog>
+      <dialog chara="091">「Lạc gia suy tàn đã lâu, con không rõ; còn Ngũ Nhạc Liên Minh thì tạp nham quá, thứ gì cũng có, con cũng chẳng nói được gì.」</dialog>
       <motion chara="091" action="img_trans" img="素裳-Q版-欢呼"/>
-      <dialog chara="091">「Cộng thêm Thái Hư kiếm phái của tổ sư nữa, đó chính là lục đại tông môn của Thần Châu.」</dialog>
+      <dialog chara="091">「Cộng thêm Thái Hư Kiếm Phái của tổ sư nữa, đó chính là Lục Đại Tông Môn của Thần Châu.」</dialog>
       <dialog chara="093">「Ra là vậy.」</dialog>
       <event action="goto" to="004"/>
     </scene>
@@ -653,7 +653,7 @@
       <motion chara="091" action="img_trans" img="Q版-素裳-尴尬"/>
       <dialog chara="091">「Hình như là một bậc tiền bối giang hồ từ rất lâu rồi? Ông ấy mất trước khi con ra đời, cha con có vẻ rất không ưa ông ấy.」</dialog>
       <motion chara="093" action="img_trans" img="Q版-仙人-失落-正手"/>
-      <dialog chara="093">「Ừm, đó là một ông lão gầy gò khô đét, tự xưng 『Đọc võ mà chẳng luyện võ, bụng chứa đầy võ kinh luân』.」</dialog>
+      <dialog chara="093">「Ừm, đó là một ông lão gầy gò khô đét, tự xưng 『Đọc Võ Mà Chẳng Luyện Võ, Bụng Chứa Đầy Võ Kinh Luân』.」</dialog>
       <motion chara="093" action="img_trans" img="Q版-仙人-张口-正手"/>
       <dialog chara="093">
         <p>「Người ấy từng ở núi Thái Hư hai năm, chẳng làm gì cả, chỉ ngồi xem đồ đệ của ta luyện kiếm.</p>
@@ -663,36 +663,36 @@
       <dialog chara="091">「Ơ, có lẽ ông ấy học được rồi chăng……」</dialog>
       <motion chara="093" action="img_trans" img="Q版-仙人-标准-正手"/>
       <dialog chara="093">
-        <p>「Không, ông lão ấy không biết võ công, ông ta chỉ là…… thích bàn về 『võ』.</p>
-        <p>Triều Vũ kể rằng về sau ông ta dùng bốn chữ để tổng kết Thái Hư kiếm khí, đi khắp Thần Châu mà tuyên dương.」</p>
+        <p>「Không, ông lão ấy không biết võ công, ông ta chỉ là…… thích bàn về 『Võ』.</p>
+        <p>Triều Vũ kể rằng về sau ông ta dùng bốn chữ để tổng kết Thái Hư Kiếm Khí, đi khắp Thần Châu mà tuyên dương.」</p>
       </dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-微笑"/>
       <dialog chara="091">
-        <p>「『Nhất võ khái toàn』…… con nhớ là câu ấy.</p>
-        <p>Ý là khen Thái Hư kiếm khí bao la vạn tượng, gồm thâu mọi võ công trong thiên hạ! Lời đánh giá rất cao đấy ạ.」</p>
+        <p>「『Nhất Võ Khái Toàn』…… con nhớ là câu ấy.</p>
+        <p>Ý là khen Thái Hư Kiếm Khí bao la vạn tượng, gồm thâu mọi võ công trong thiên hạ! Lời đánh giá rất cao đấy ạ.」</p>
       </dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-无语"/>
       <dialog chara="091">
-        <p>「Nhân tiện nói luôn, lời phê của ông ấy dành cho Phi Yến Công nhà con là 『Phi yến chẳng phải yến, chỉ là nhà thường dân』……</p>
+        <p>「Nhân tiện nói luôn, lời phê của ông ấy dành cho Phi Yến Công nhà con là 『Phi Yến Chẳng Phải Yến, Chỉ Là Nhà Thường Dân』……</p>
         <p>Cha con đến giờ vẫn canh cánh trong lòng, luôn cho rằng Vũ lão tiên sinh coi thường Lý gia chúng con.」</p>
       </dialog>
       <transition mode="clock" in="1" stop="0.5" out="1" color="#000000"/>
       <motion chara="091" action="img_trans" img="Q版-素裳-标准"/>
-      <dialog chara="091">「Câu hỏi tiếp theo…… ồ, hỏi vì sao cha con Lý Thân lại được gọi là 『Xuyên công tử』!」</dialog>
+      <dialog chara="091">「Câu hỏi tiếp theo…… ồ, hỏi vì sao cha con Lý Thân lại được gọi là 『Xuyên Công Tử』!」</dialog>
       <motion chara="093" action="img_trans" img="Q版-仙人-微笑-正手"/>
       <dialog chara="093">「Phu quân của Tố Y sao?…… Đứa trẻ ấy thân thế côi cút, nay có được một mái nhà cũng tốt.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-开心"/>
       <dialog chara="091">「Vâng～ cha và mẹ thương nhau lắm! Địa vị của mẹ con trong nhà cao lắm nha, việc lớn việc nhỏ đều do mẹ quyết cả.」</dialog>
-      <dialog chara="093">「『Xuyên công tử』 là nói y sống phóng khoáng phong nhã chăng?」</dialog>
+      <dialog chara="093">「『Xuyên Công Tử』 là nói y sống phóng khoáng phong nhã chăng?」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-微笑"/>
       <dialog chara="091">
-        <p>「…… Chắc là nói hồi trẻ cha con anh tuấn tiêu sái chứ ạ?</p>
-        <p>Lý gia chúng con là danh môn đất Xuyên Trung, gọi một tiếng công tử cũng chẳng có gì sai.」</p>
+        <p>「…… Chắc là nói hồi trẻ cha con anh tuấn hào hoa chứ ạ?</p>
+        <p>Lý gia chúng con là danh môn đất Xuyên Trung, gọi một tiếng Công Tử cũng chẳng có gì sai.」</p>
       </dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-标准"/>
       <dialog chara="091">
-        <p>「Hồi ấy có câu 『Cửu sơn lục phái thập tam trại, tứ thánh tứ tiên tam công tử』, cái cuối cùng chính là nói cha con, Lý Thân.</p>
-        <p>Giang hồ xếp ông cùng 『Yên công tử』 Triệu Quân và 『Tương công tử』 Hoa Tạ, gọi chung là 『Tam công tử』.」</p>
+        <p>「Hồi ấy có câu 『Cửu Sơn Lục Phái Thập Tam Trại, Tứ Thánh Tứ Tiên Tam Công Tử』, cái cuối cùng chính là nói cha con, Lý Thân.</p>
+        <p>Giang hồ xếp ông cùng 『Yên Công Tử』 Triệu Quân và 『Tương Công Tử』 Hoa Tạ, gọi chung là 『Tam Công Tử』.」</p>
       </dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-开心"/>
       <dialog chara="091">「Họ còn là bạn rất thân nữa, hồi con còn nhỏ, chú Triệu và chú Hoa đều từng đến nhà làm khách.」</dialog>
@@ -703,11 +703,11 @@
       </dialog>
       <transition mode="clock" in="1" stop="0.5" out="1" color="#000000"/>
       <motion chara="093" action="img_trans" img="Q版-仙人-张口-正手"/>
-      <dialog chara="093">「Tiếp theo là…… 『Diêm Thế La』. Lạ thật, vẫn còn có người nhớ đến cái tên này.」</dialog>
+      <dialog chara="093">「Tiếp theo là…… 『Diêm Thế La』. Lạ thật, vẫn còn có người nhớ đến cái tên này sao?.」</dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-标准"/>
-      <dialog chara="091">「Ơ, ông ta nổi tiếng lắm mà! Bây giờ hễ nhắc đến ông ta là người ta gọi 『Giang hồ quái kiệt』, 『Võ lâm truyền kỳ』 cả đấy.」</dialog>
+      <dialog chara="091">「Ơ, ông ta nổi tiếng lắm mà! Bây giờ hễ nhắc đến ông ta là người ta gọi 『Giang Hồ Quái Kiệt』, 『Võ Lâm Truyền Kỳ』 cả đấy.」</dialog>
       <dialog chara="091">
-        <p>「Dù sao cũng là 『Thiên hạ đệ nhị』 năm xưa, chỉ đứng sau người, việc ông ta làm việc nào cũng kinh thiên động địa.</p>
+        <p>「Dù sao cũng là 『Thiên Hạ Đệ Nhị』 năm xưa, chỉ đứng sau Người, việc ông ta làm việc nào cũng kinh thiên động địa.</p>
         <p>Ở Ngọc Liên Đài phá hỏng hội nghị chính đạo bàn chuyện đánh ma giáo; năm sau lại nhận lời hẹn đấu của Kiếm Thánh Mặc Sơn,</p>
         <p>ngay trước trận sáng tạo bảy chiêu kiếm pháp, lấy kiếm phá kiếm đánh bại Sở Bất Trần, mấy trăm năm nay Mặc Sơn chưa từng thua uất ức đến thế.」</p>
       </dialog>
@@ -724,7 +724,7 @@
       <motion chara="091" action="img_trans" img="Q版-素裳-尴尬"/>
       <dialog chara="091">
         <p>「Vâng, chuyện về Diêm Thế La có lẽ truyền tụng được một thời, nhưng chẳng thể lâu dài.</p>
-        <p>Không như tiên nhân người, dân chúng Thần Châu ai ai cũng biết chuyện của người đó.」</p>
+        <p>Không như Người, dân chúng Thần Châu ai ai cũng biết chuyện của người đó.」</p>
       </dialog>
       <motion chara="091" action="img_trans" img="Q版-素裳-标准"/>
       <dialog chara="093" inline="true">「Chuyện của ta ư……</dialog>
@@ -733,7 +733,7 @@
       <transition mode="clock" in="1" stop="0.5" out="1" color="#000000"/>
       <motion chara="091" action="img_trans" img="素裳-Q版-欢呼"/>
       <motion chara="093" action="img_trans" img="Q版-仙人-微笑-正手"/>
-      <dialog chara="091">「Tiểu kịch trường giải đáp hôm nay đến đây là kết thúc, cảm ơn chư vị khán quan đã cổ vũ, chúng ta hẹn gặp lại kỳ sau!」</dialog>
+      <dialog chara="091">「Tiểu kịch trường giải đáp hôm nay đến đây là kết thúc, cảm ơn chư vị khách quan đã cổ vũ, chúng ta hẹn gặp lại kỳ sau!」</dialog>
       <motion chara="093" action="img_trans" img="Q版-仙人-微笑-背手"/>
       <dialog chara="093">「Hẹn gặp lại.」</dialog>
       <transition mode="fade" in="5" stop="0.5" out="0" color="#000000"/>

@@ -58,11 +58,11 @@
       </mono>
       <mono>
         <p/>
-        <p>Năm ấy, Xích Diên thượng tiên chém yêu thú đảo Ly ở Đông Hải.</p>
+        <p>Năm ấy, Xích Diên Thượng tiên chém yêu thú đảo Ly ở Đông Hải.</p>
       </mono>
       <mono pageend="true">
         <p/>
-        <p>Năm ấy, Tần Tố Y tám tuổi bái nhập núi Thái Hư, trở thành đệ tử của Xích Diên chân nhân, xếp hàng thứ bảy.</p>
+        <p>Năm ấy, Tần Tố Y tám tuổi đến núi Thái Hư, trở thành đệ tử của Xích Diên Chân Nhân, xếp thứ bảy.</p>
       </mono>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <cg/>
@@ -71,7 +71,7 @@
       <delay t="2"/>
       <mono>
         <p/>
-        <p>Đến nơi xa lạ, Tố Y ngơ ngác chẳng biết làm sao, đại sư tỷ Lâm Triều Vũ liền không rời nàng nửa bước, dọn dẹp phòng ốc, mua sắm đồ dùng sinh hoạt giúp nàng.</p>
+        <p>Đến nơi xa lạ, Tố Y ngơ ngác chẳng biết làm sao, Đại sư tỷ Lâm Triều Vũ liền không rời nàng nửa bước, dọn dẹp phòng ốc, mua sắm đồ dùng sinh hoạt giúp nàng.</p>
       </mono>
       <mono pageend="true">
         <p/>
@@ -86,7 +86,7 @@
       <dialog chara="003">「Đúng rồi.」</dialog>
       <text>Đại sư tỷ dịu dàng nói.</text>
       <dialog chara="003">「Từ nay về sau, nơi này chính là nhà của muội.」</dialog>
-      <dialog chara="009">「Nhà……của ta……」</dialog>
+      <dialog chara="009">「Nhà……của muội……」</dialog>
       <text>Tần Tố Y chậm rãi lặp lại.</text>
       <dialog chara="009">「Cảm ơn……sư tỷ……」</dialog>
       <motion chara="003" action="img_trans" img="朝雨-傻笑-标准-中景"/>
@@ -103,13 +103,13 @@
       <bg img="太虚山"/>
       <mono pageend="true">
         <p/>
-        <p>Lâm Triều Vũ ở bên nàng sớm tối ba ngày, rồi phải quay về chăm sóc lục sư huynh của Tố Y, cũng là lục sư đệ của nàng, Mã Ngạn Khanh.</p>
+        <p>Lâm Triều Vũ ở bên nàng sớm tối ba ngày, rồi phải quay về chăm sóc Lục sư huynh của Tố Y, cũng là Lục sư đệ của Triều Vũ, Mã Ngạn Khanh.</p>
       </mono>
-      <dialog chara="003">「Sư tỷ không ở với muội lâu hơn được rồi. Ngạn Khanh còn nhỏ, lâu không thấy ta chắc chắn lại khóc lóc ầm ĩ, nhị muội không quản nổi nó đâu.」</dialog>
+      <dialog chara="003">「Sư tỷ không ở với muội lâu hơn được rồi. Ngạn Khanh còn nhỏ, lâu không thấy ta chắc chắn lại khóc lóc ầm ĩ, Nhị muội không quản nổi nó đâu.」</dialog>
       <mono pageend="true">
         <p/>
-        <p>Đệ tử Thái Hư kiếm phái xếp thứ bậc theo thời gian nhập môn. Tần Tố Y bái sư muộn nhất, nhưng lại không phải nhỏ tuổi nhất.</p>
-        <p>Nàng bằng tuổi ngũ sư tỷ, còn lớn hơn lục sư huynh ba tuổi.</p>
+        <p>Đệ tử Thái Hư Kiếm Phái xếp thứ bậc theo thời gian nhập môn. Tần Tố Y bái sư muộn nhất, nhưng lại không phải nhỏ tuổi nhất.</p>
+        <p>Nàng bằng tuổi Ngũ sư tỷ, còn lớn hơn Lục sư huynh ba tuổi.</p>
       </mono>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#000000"/>
       <bg img="太虚山1"/>
@@ -151,9 +151,9 @@
         <p/>
         <p>Nàng lại nhìn sang bên phải, mới thấy thiếu nữ cuối cùng đứng sau mọi người, tay cầm một thanh kiếm vàng, mặt không chút biểu cảm.</p>
       </mono>
-      <dialog chara="093">「Từ nay nơi này là nhà của con, các nàng chính là người nhà của con.」</dialog>
+      <dialog chara="093">「Từ nay nơi này là nhà của con, họ chính là người nhà của con.」</dialog>
       <text>Sư phụ khẽ nói,</text>
-      <dialog chara="000">「Bắc Hoang lại có ác thú quấy phá, vi sư buộc phải rời đi vài tháng. Triều Vũ, con dọn một gian phòng trống cho Tố Y ở. Có thể dạy nó kiếm hình trước, nhưng không được đọc Kiếm Tâm quyết trước mặt Tố Y, đợi ta về sẽ đích thân truyền thụ.」</dialog>
+      <dialog chara="000">「Bắc Hoang lại có ác thú quấy phá, vi sư buộc phải rời đi vài tháng. Triều Vũ, con dọn một gian phòng trống cho Tố Y ở. Có thể dạy nó Kiếm Hình trước, nhưng không được đọc Kiếm Tâm Quyết trước mặt Tố Y, đợi ta về sẽ đích thân truyền thụ.」</dialog>
       <motion chara="004" action="img_trans" img="苏湄-眨眼-幼年-远景"/>
       <text>Đại sư tỷ và năm đứa trẻ cùng gật đầu, thiếu nữ tóc đỏ còn nháy mắt với nàng.</text>
       <motion chara="003" action="hide"/>
@@ -179,7 +179,7 @@
       </mono>
       <mono>
         <p/>
-        <p>Nàng hình như nhớ thiếu nữ tóc đỏ dẫn theo cậu bé xinh xắn đến thăm nàng. Hai người đặt dưới gối nàng một vật tròn tròn, bảo là có thể trừ bệnh đuổi tà, nhưng khi tỉnh dậy, nàng lại thấy chỗ đó trống không;</p>
+        <p>Nàng hình như nhớ, thiếu nữ tóc đỏ dẫn theo cậu bé xinh xắn đến thăm nàng. Hai người đặt dưới gối nàng một vật tròn tròn, bảo là có thể trừ bệnh đuổi tà, nhưng khi tỉnh dậy, nàng lại thấy chỗ đó trống không;</p>
       </mono>
       <mono>
         <p/>
@@ -205,7 +205,7 @@
         <p>Nàng ngồi dậy, nhìn quanh, không thấy đại sư tỷ, lại thấy cô bé tóc đỏ kia. Cô bé bước những bước nhẹ nhàng, khác hẳn dáng điềm đạm của đại sư tỷ, nhảy chân sáo vào phòng, đi một vòng quanh Tố Y, rồi bất chợt móc từ trong ngực ra một nắm kẹo:</p>
       </mono>
       <motion chara="099" action="img_trans" img="苏湄-吃糖-幼年-中景"/>
-      <dialog chara="099">「Cho này.」</dialog>
+      <dialog chara="099">「Cho muội này.」</dialog>
       <text>Tố Y không nhận.</text>
       <dialog chara="099">「Ôi dào, không có độc đâu.」</dialog>
       <motion chara="099" action="img_trans" img="苏湄-笑-幼年-中景"/>
@@ -228,7 +228,7 @@
       <motion chara="099" action="img_trans" img="苏湄-哀伤-幼年-中景"/>
       <dialog chara="099">「Bọn họ bảo muội quên hết mọi chuyện trước kia rồi.」</dialog>
       <motion chara="099" action="img_trans" img="苏湄-凝视-幼年-中景"/>
-      <text>Cô bé tóc đỏ ghé sát lại, nhìn chằm chằm vào mắt nàng:</text>
+      <text>Cô bé tóc đỏ ghé sát lại, nhìn chằm chằm vào mắt Tố Y:</text>
       <dialog chara="099">「Quên hết là cảm giác thế nào? Chẳng còn ràng buộc gì nữa, có phải rất tự do không?」</dialog>
       <text>Tố Y cũng nhìn thiếu nữ tóc đỏ, ánh mắt hai người giao nhau.</text>
       <dialog chara="009">
@@ -236,10 +236,10 @@
         <p>……rất……buồn……」</p>
       </dialog>
       <dialog chara="009">「Không……tự do……chẳng có……tự do……」</dialog>
-      <dialog chara="009">「……Ta……muốn……nhớ lại……」</dialog>
-      <text>Nàng khó nhọc nói ra từng chữ, từng câu.</text>
+      <dialog chara="009">「…… Muội ……muốn……nhớ lại……」</dialog>
+      <text>Tố Y khó nhọc nói ra từng chữ, từng câu.</text>
       <text>Cô bé tóc đỏ không sốt ruột, cũng không giục giã, chỉ lặng lẽ, bình thản nhìn nàng.</text>
-      <dialog chara="009">「……Ta……muốn……ghi nhớ……」</dialog>
+      <dialog chara="009">「……Muội……muốn……ghi nhớ……」</dialog>
       <motion chara="099" action="hide"/>
       <transition mode="fade" in="1" stop="0.5" out="1" color="#ffffff"/>
       <bg img="BGPureWhite00"/>
@@ -248,7 +248,7 @@
       <mono>Rồi một chuyện nằm ngoài dự liệu của nàng xảy ra.</mono>
       <mono>
         <p/>
-        <p>Cô bé tóc đỏ ôm lấy vai nàng, có thứ gì đó nhỏ từng giọt lên áo nàng.</p>
+        <p>Cô bé tóc đỏ ôm lấy vai Tố Y, có thứ gì đó nhỏ từng giọt lên áo nàng.</p>
       </mono>
       <bg img="BGIntel1" duration="3"/>
       <mono pageend="true">
@@ -257,17 +257,17 @@
       </mono>
       <motion chara="099" action="show" img="苏湄-宿命-幼年-近景" pos="center"/>
       <dialog chara="099">「Sư phụ không làm việc gì vô nghĩa, cho nên đừng nhớ lại, đừng nhớ lại.」</dialog>
-      <text>Cô bé tóc đỏ thì thầm dặn dò bên tai nàng,</text>
+      <text>Cô bé tóc đỏ thì thầm dặn dò bên tai Tố Y,</text>
       <motion chara="099" action="img_trans" img="苏湄-哀伤-幼年-近景"/>
       <dialog chara="099">「Ghi nhớ, chỉ cần ghi nhớ là được. Ghi nhớ chuyện bây giờ, ghi nhớ chuyện sau này. Cất giữ ký ức thật kỹ, mãi mãi đừng quên.」</dialog>
       <dialog chara="009">「……Ghi nhớ……không……quên……」</dialog>
       <motion chara="099" action="img_trans" img="苏湄-笑-幼年-近景"/>
       <dialog chara="099">「Đúng rồi.」</dialog>
       <bg img="太虚山3"/>
-      <text>Cô bé buông nàng ra, lại lấy ngón tay lau đi giọt lệ trên má nàng.</text>
-      <dialog chara="099" inline="true">「Từ bây giờ hãy giữ chặt lấy ký ức nhé, muội có thể bắt đầu từ tên của ta——</dialog>
+      <text>Cô bé buông ra, lại lấy ngón tay lau đi giọt lệ trên má Tố Y.</text>
+      <dialog chara="099" inline="true">「Từ bây giờ hãy giữ chặt lấy ký ức nhé, muội có thể bắt đầu từ tên của tỷ ——</dialog>
       <motion chara="099" action="img_trans" img="苏湄-认真-幼年-近景"/>
-      <dialog chara="004">Ta tên là Tô My.」</dialog>
+      <dialog chara="004">Tỷ tên là Tô My.」</dialog>
       <delay t="2"/>
       <transition mode="fade" in="3" stop="0.5" out="0" color="#000000"/>
       <event action="callback" name="end"/>
