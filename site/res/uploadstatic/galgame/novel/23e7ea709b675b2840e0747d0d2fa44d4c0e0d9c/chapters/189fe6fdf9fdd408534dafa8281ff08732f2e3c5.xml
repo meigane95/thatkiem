@@ -2506,7 +2506,7 @@
       <delay t="3"/>
       <event action="show_ui"/>
       <text>Người mẹ mặc áo trắng ngồi xổm trước mặt nàng, đưa tay khẽ xoa tóc nàng.</text>
-      <dialog chara="009">「Còn nhỏ thế này đã phải vì mẹ mà ra tận tái ngoại học võ…… thật làm khó con rồi. Nhưng mẹ sẽ thu xếp ổn thỏa mọi chuyện. Sau này, đợi con học kiếm thành tài, trên đời sẽ chẳng ai dám ức hiếp mẹ con ta nữa.」</dialog>
+      <dialog chara="009">「Còn nhỏ thế này đã phải vì mẹ mà ra tận biên cương học võ…… thật làm khó con rồi. Nhưng mẹ sẽ thu xếp ổn thỏa mọi chuyện. Sau này, đợi con học kiếm thành tài, trên đời sẽ chẳng ai dám ức hiếp mẹ con ta nữa.」</dialog>
       <dialog chara="009" inline="true">「Mẹ có biết bao nỗi khổ tâm, giờ có nói với con, con cũng chẳng hiểu. Thân ở chốn giang hồ, nhiều chuyện chẳng do mình quyết được.</dialog>
       <dialog chara="009">Nhưng…… con phải sống tiếp, Tố Thường, con phải sống thật tốt. Hứa với mẹ đi.」</dialog>
       <event action="hide_ui"/>
@@ -2747,7 +2747,7 @@
       <mono pageend="true">
         <p/>
         <p>Chưởng môn Thái Hư phái——『Khinh Trần Kiếm』 Lâm Triều Vũ,</p>
-        <p>năm nay năm mươi sáu tuổi, đã qua tuổi tri thiên mệnh.</p>
+        <p>năm nay năm mươi sáu tuổi, đã qua tuổi tri thiên mệnh (Qua 50 tuổi).</p>
       </mono>
       <mono>
         <p/>
@@ -3285,7 +3285,7 @@
         <p>Võ lâm Thần Châu các ngươi có đủ môn đủ phái, còn đất Âu nay chỉ có một mà thôi, gọi là Thiên Mệnh phái.」</p>
       </dialog>
       <motion chara="001" action="img_trans" img="奥托-微笑自信-单空手-中景"/>
-      <dialog chara="001">「Thiên Mệnh phái do ba người cùng sáng lập, nghe nói tổ sư võ công cái thế, thiên hạ vô địch. Chẳng mấy năm, Thiên Mệnh đã thành một thế lực không thể xem thường ở đất Âu, sau lại thôn tính Chúng Thần điện, Anh Linh cung, Kinh Quan môn cùng nhiều phái khác, thanh thế cực lớn.」</dialog>
+      <dialog chara="001">「Thiên Mệnh phái do ba người cùng sáng lập, nghe nói tổ sư võ công cái thế, thiên hạ vô địch. Chẳng mấy năm, Thiên Mệnh đã thành một thế lực không thể xem thường ở châu Âu, sau lại thôn tính Chúng Thần điện, Anh Linh cung, Kinh Quan môn cùng nhiều phái khác, thanh thế cực lớn.」</dialog>
       <motion chara="001" action="img_trans" img="奥托-苦笑-标准-中景"/>
       <dialog chara="001">「Thiên Mệnh cai quản khắp đất Âu, sự vụ bộn bề, một người dốc hết sức cũng chẳng kham nổi. Bởi vậy đại quyền của Thiên Mệnh nằm trong tay ba đại gia tộc… ba đại tông môn, đến nay đã ngót nghìn năm.」</dialog>
       <motion chara="002" action="img_trans" img="素裳-惊讶-抱手-中景"/>

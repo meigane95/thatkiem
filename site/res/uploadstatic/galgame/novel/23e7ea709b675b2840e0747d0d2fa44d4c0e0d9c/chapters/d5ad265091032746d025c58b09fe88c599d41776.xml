@@ -10,7 +10,7 @@
       <cg img="氛围_通用_轩辕剑"/>
       <text>Cổ kiếm - Hiên Viên.</text>
       <text>Kiếm dài hai thước một tấc, thân kiếm màu vàng kim, hai bên đều có lưỡi, chạm trổ hoa văn màu xám tro.</text>
-      <text>Chất liệu không rõ, chẳng phải tinh thiết cũng chẳng phải hàn cương, vậy mà nhẹ tựa không vật, thổi sợi lông qua lưỡi cũng đứt; luận về độ sắc bén và cứng rắn, hoàn toàn xứng với danh kiếm.</text>
+      <text>Chất liệu không rõ, chẳng phải tinh thiết (Sắt tinh luyện) cũng chẳng phải hàn cương (Thép), vậy mà nhẹ tựa như không , thổi sợi lông qua lưỡi cũng đứt; luận về độ sắc bén và cứng rắn, hoàn toàn xứng với danh kiếm.</text>
       <cg/>
       <transition mode="clock" in="1" stop="0.5" out="1" color="#000000"/>
       <bgm id="久远时光中"/>
@@ -947,7 +947,7 @@
       </text>
       <text>Hội tụ đủ cả bốn điều trên, thanh kiếm này hẳn xứng danh thần binh hiếm có trên đời.</text>
       <motion chara="015" action="img_trans" img="老鹰-专注-拔刀预备-近景"/>
-      <dialog chara="015">「Giá trị liên thành, giá trị liên thành……」</dialog>
+      <dialog chara="015">「Giá trị liên thành, giá trị liên thành……」(Quý giá ngang nhiều toà  thành)</dialog>
       <text>“Lão Ưng” lẩm bẩm.</text>
       <motion chara="015" action="hide"/>
       <transition mode="move" in="1" stop="0.5" out="1" color="#000000" direction="left" custom="default"/>
