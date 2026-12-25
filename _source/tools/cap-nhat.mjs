@@ -2,6 +2,10 @@
 //   node _source/tools/cap-nhat.mjs
 // Mỗi file: dòng "Tên: ...", dòng "Giới thiệu: ...", dòng trống, rồi nội dung.
 // Mỗi đoạn (cách nhau bằng dòng trống) là một lần bấm; xuống dòng trong đoạn được giữ nguyên.
+// Lệnh hình ảnh, mỗi lệnh là một đoạn riêng (mã nhân vật 003 = Lâm Triều Vũ..., tên ảnh lấy trong resources.xml):
+//   @hình 003 林朝雨-惊讶-标准-中景   hiện nhân vật, hoặc đổi biểu cảm nếu đang hiện
+//   @ẩn 003                          ẩn nhân vật
+//   @nói 003                         đoạn ngay sau là lời thoại, có bảng tên
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -37,19 +41,35 @@ const items = files.map((f, i) => {
   const cut = src.indexOf('\n\n');
   const head = cut < 0 ? src : src.slice(0, cut), body = cut < 0 ? '' : src.slice(cut);
   const get = (k) => (head.match(new RegExp(`^${k}:[ \\t]*(.*)$`, 'm')) || [])[1]?.trim() || '';
-  const paras = body.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).flatMap(split);
+  const paras = body.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).flatMap((p) => (p.startsWith('@') ? [p] : split(p)));
   if (!get('Tên') || !paras.length) throw new Error(f + ': thiếu tên hoặc nội dung');
   return { n: i + 1, scene: path.basename(f, '.txt'), name: get('Tên'), intro: get('Giới thiệu'), paras };
 });
 
-const text = (p) => {
-  const lines = p.split('\n');
-  return lines.length === 1 ? `      <text>${esc(p)}</text>` : `      <text>\n${lines.map((l) => `        <p>${esc(l)}</p>`).join('\n')}\n      </text>`;
+const text = (p, who) => {
+  const lines = p.split('\n'), open = who ? `dialog chara="${who}"` : 'text', close = who ? 'dialog' : 'text';
+  return lines.length === 1 ? `      <${open}>${esc(p)}</${close}>` : `      <${open}>\n${lines.map((l) => `        <p>${esc(l)}</p>`).join('\n')}\n      </${close}>`;
+};
+const RES = fs.readFileSync(path.join(ROOT, 'site', JSON.parse(fs.readFileSync(path.join(ROOT, 'site', 'data', 'index.json'), 'utf8')).data.xml_url), 'utf8');
+const body = (t) => {
+  const shown = new Set(); let who = '';
+  return t.paras.map((p) => {
+    if (!p.startsWith('@')) { const x = text(p, who); who = ''; return x; }
+    const [cmd, id, img] = p.split(/\s+/);
+    if (cmd === '@nói' && id) { who = id; return ''; }
+    if (cmd === '@ẩn' && id) { shown.delete(id); return `      <motion chara="${id}" action="hide"/>`; }
+    if (cmd === '@hình' && img) {
+      if (!RES.includes(`id="${img}"`)) throw new Error(`${t.scene}: không có ảnh ${img}`);
+      const first = !shown.has(id); shown.add(id);
+      return first ? `      <motion chara="${id}" action="show" pos="center" img="${img}"/>` : `      <motion chara="${id}" action="img_trans" img="${img}"/>`;
+    }
+    throw new Error(`${t.scene}: lệnh sai: ${p}`);
+  }).filter(Boolean).join('\n');
 };
 const scenes = items.map((t) => `    <scene id="${t.scene}" title="${esc(t.name)}">
       <bgm id="${BGM}"/>
       <bg img="${BG}"/>
-${t.paras.map(text).join('\n')}
+${body(t)}
       <event action="callback" name="end"/>
     </scene>`);
 fs.writeFileSync(path.join(ROOT, 'site', XML), `<?xml version="1.0" encoding="utf-8"?>\n<data>\n  <scripts>\n${scenes.join('\n')}\n  </scripts>\n</data>\n`);
@@ -63,4 +83,4 @@ const chapter = {
 };
 index.data.chapters = [...index.data.chapters.filter((c) => c.id !== ID), chapter];
 fs.writeFileSync(file, JSON.stringify(index));
-console.log(`${NAME}: ${items.length} mục, ${items.reduce((a, t) => a + t.paras.length, 0)} đoạn`);
+console.log(`${NAME}: ${items.length} mục, ${items.reduce((a, t) => a + t.paras.filter((p) => !p.startsWith('@')).length, 0)} đoạn`);
