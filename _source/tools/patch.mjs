@@ -13,8 +13,14 @@ const swaps = [
   ['(0,a.get)("index",{isPreview:n,isPublish:o})', '(0,a.get)("index.json",{})'],
   // achievements were saved on the server: no server now, just succeed
   ['(0,a.post)(n,{achievement_key:e})', 'Promise.resolve({})'],
+  // nút chọn tuổi trong "Thông tin" (trường "ages" trong index.json)
+  ['charaStyle:function(){return this.current.img_urls&&', 'charaStyle:function(){if(this.current.ages)return{backgroundImage:"url("+this.current.ages[this.age].img+")"};return this.current.img_urls&&'],
+  ['return{page:1,pageNum:5,list:[],current:{}}', 'return{page:1,pageNum:5,list:[],current:{},age:0}'],
+  ['onSelect:function(e){this.current=e,this.$refs.intro.scrollTop=0}', 'onSelect:function(e){this.current=e,this.age=0,(e.ages||[]).forEach((function(e){(new Image).src=e.img})),this.$refs.intro.scrollTop=0}'],
+  ['n("div",{staticClass:"archive__chara",style:e.charaStyle}),', 'n("div",{staticClass:"archive__chara",style:e.charaStyle}),e.current.ages?n("div",{staticClass:"archive__ages"},e._l(e.current.ages,(function(t,r){return n("div",{key:r,staticClass:"archive__age",class:{"archive__age--on":r===e.age},on:{click:function(t){e.age=r}}},[e._v(e._s(t.label))])})),0):e._e(),'],
 ];
 for (const [a, b] of swaps) {
+  if (s.includes(b)) continue; // already patched
   const n = s.split(a).length - 1;
   if (n === 0) continue; // already patched
   if (n !== 1) throw new Error(`expected 1 match, got ${n}: ${a}`);
