@@ -22,7 +22,13 @@ const split = (p) => {
     const last = out[out.length - 1];
     if (last && last.length + 1 + s.length > MAX) out.push(s); else out[out.length - 1] = last ? last + ' ' + s : s;
   }
-  return out;
+  return out.flatMap(cut);
+};
+// một câu vẫn quá dài: ngắt ở dấu phẩy / gạch ngang gần giữa câu nhất
+const cut = (p) => {
+  if (p.length <= MAX) return [p];
+  const at = [...p.matchAll(/(?<=[,;:]| -|\.\.\.)\s+/g)].map((m) => m.index).sort((a, b) => Math.abs(a - p.length / 2) - Math.abs(b - p.length / 2))[0];
+  return at ? [...cut(p.slice(0, at)), ...cut(p.slice(at).trim())] : [p];
 };
 
 const files = fs.readdirSync(SRC).filter((f) => /^\d+\.txt$/.test(f)).sort();
