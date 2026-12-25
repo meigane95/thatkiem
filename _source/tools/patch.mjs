@@ -14,7 +14,7 @@ const swaps = [
   // achievements were saved on the server: no server now, just succeed
   ['(0,a.post)(n,{achievement_key:e})', 'Promise.resolve({})'],
   // hàng ghi công trên cùng màn hình chính
-  ['return n("div",{staticClass:"home"},[', 'return n("div",{staticClass:"home"},[n("div",{staticClass:"credits"},[n("span",[e._v("Chuyển ngữ tiếng Việt: Meigane")]),n("span",[e._v("Edit: Suitohomu no Kitsune")]),n("span",[e._v("© miHoYo. All Rights Reserved")])]),'],
+  ['return n("div",{staticClass:"home"},[', 'return n("div",{staticClass:"home"},[n("div",{staticClass:"credits"},[n("span",[e._v("Chuyển ngữ tiếng Việt: Meigane")]),n("span",[e._v("Chỉnh sửa hình ảnh: Suitohomu no Kitsune")]),n("span",[e._v("© miHoYo. All Rights Reserved")])]),'],
   // nút chọn tuổi trong "Thông tin" (trường "ages" trong index.json)
   ['charaStyle:function(){return this.current.img_urls&&', 'charaStyle:function(){if(this.current.ages)return{backgroundImage:"url("+this.current.ages[this.age].img+")"};return this.current.img_urls&&'],
   ['return{page:1,pageNum:5,list:[],current:{}}', 'return{page:1,pageNum:5,list:[],current:{},age:0}'],
