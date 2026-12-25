@@ -41,7 +41,11 @@ const items = files.map((f, i) => {
   const cut = src.indexOf('\n\n');
   const head = cut < 0 ? src : src.slice(0, cut), body = cut < 0 ? '' : src.slice(cut);
   const get = (k) => (head.match(new RegExp(`^${k}:[ \\t]*(.*)$`, 'm')) || [])[1]?.trim() || '';
-  const paras = body.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).flatMap((p) => (p.startsWith('@') ? [p] : split(p)));
+  const paras = body.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).flatMap((p, i, all) => {
+    if (p.startsWith('@')) return [p];
+    const say = i && all[i - 1].startsWith('@nói') ? all[i - 1] : '';
+    return split(p).flatMap((x, j) => (say && j ? [say, x] : [x]));
+  });
   if (!get('Tên') || !paras.length) throw new Error(f + ': thiếu tên hoặc nội dung');
   return { n: i + 1, scene: path.basename(f, '.txt'), name: get('Tên'), intro: get('Giới thiệu'), paras };
 });

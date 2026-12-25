@@ -1,30 +1,80 @@
-Tên: Mục 3
+Tên: Lăng Sương & Phi Mã 1
 Giới thiệu: Mã Phi Mã: "Sư tỷ, sư tỷ có định dạy cho Tố Thường trở thành Thần Kiếm tiếp theo không?"
 
-Mã Phi Mã: "Sư tỷ, sư tỷ có định dạy cho Tố Thường trở thành Thần Kiếm tiếp theo không?"
+@hình 007 凌霜-标准-标准-远景 left
 
-Lăng Sương: "Đệ nghĩ ta là tiên nhân, có thể hóa đá thành vàng sao?"
+@hình 008 马非马-疑惑-标准-远景 right
 
-Lăng Sương: " Vô ích, con bé kia căn bản đã hỏng. Kiếm Tâm mà Thất Muội dạy cho cũng không hoàn chỉnh, thật là quá phí công luyện tập... Mà năm nay con bé bao nhiêu tuổi rồi?"
+@nói 008
 
-Lăng Sương: "Mười sáu, hay mười lăm? Kiếm Tâm vẫn còn quá yếu thì còn trông đợi gì vào Kiếm Thần?"
+"Sư tỷ, sư tỷ có định dạy cho Tố Thường trở thành Thần Kiếm tiếp theo không?"
+
+@hình 007 凌霜-嫌弃-标准-远景
+
+@nói 007
+
+"Đệ nghĩ ta là tiên nhân, có thể hóa đá thành vàng sao?"
+
+@hình 007 凌霜-思考-标准-远景
+
+@nói 007
+
+" Vô ích, con bé kia căn bản đã hỏng. Kiếm Tâm mà Thất Muội dạy cho cũng không hoàn chỉnh, thật là quá phí công luyện tập... Mà năm nay con bé bao nhiêu tuổi rồi?"
+
+@hình 007 凌霜-免了-标准-远景
+
+@nói 007
+
+"Mười sáu, hay mười lăm? Kiếm Tâm vẫn còn quá yếu thì còn trông đợi gì vào Kiếm Thần?"
+
+@hình 008 马非马-沉思-标准-远景
 
 Mã Phi Mã cảm thấy kì lạ, bèn hỏi tiếp.
 
+@hình 008 马非马-疑惑-标准-远景
+
+@nói 008
+
 "Vậy sao Sư Tỷ còn đồng ý nhận Tố Thường làm đồ đệ?"
+
+@hình 007 凌霜-思考-标准-远景
+
+@nói 007
 
 "Tại sao ư?" - Lăng Sương nhăn trán suy nghĩ.
 
+@hình 007 凌霜-标准-标准-远景
+
+@nói 007
+
 " Không thể không nhận, ta nợ Thất Muội một món nợ ân tình. Lúc rời khỏi Trung Nguyên, chính muội ấy đã cứu mạng ta."
+
+@hình 008 马非马-微惊-标准-远景
 
 Mã Phi Mã sững sốt.
 
+@nói 008
+
 "Không thể nào, đệ và Đại Tỷ đã theo sát Sư Tỷ lúc Sư Tỷ tiến vào sa mạc. Tố Y biến mất tựa khi nào rồi mà?"
+
+@hình 008 马非马-笑-标准-远景
+
+@nói 008
 
 "Vả lại..." - Mã Phi Mã châm chọc - " Sư Tỷ mà cũng biết trả nợ ân tình của người khác sao?"
 
+@hình 007 凌霜-拒绝-标准-远景
+
 Lăng Sương nhắm mắt lại. Cô dùng Kiếm Tâm trong một khoảnh khắc và lấp đầy nó bằng Thái Hư kiếm khí.
 
+@hình 007 凌霜-哼-标准-远景
+
 Một lúc sau, Lăng Sương mở mắt ra, cong môi bất lực.
+
+@hình 007 凌霜-注视-标准-远景
+
+@hình 008 马非马-认真-标准-远景
+
+@nói 007
 
 "Thất Muội... Là người tốt. Đệ ấy đã dùng Mặc Nhiễm Hương lên người ta."

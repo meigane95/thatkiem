@@ -1,49 +1,85 @@
-Tên: Mục 9
+Tên: Uyển Hề & Quân Diên
 Giới thiệu: Cô gái đang lững thững bước đi trong rừng, bỗng dưng nghe thấy tiếng gọi từ phía sau.
 
+@hình 005 江婉兮-标准-幼年-远景
+
 Cô gái đang lững thững bước đi trong rừng, bỗng dưng nghe thấy tiếng gọi từ phía sau.
+
+@nói 013
 
 "A Hề!"
 
 Nàng dừng lại, ngoáy đầu lại nhìn và thấy một chàng trai đeo chiếc rương tre đang chạy đến. Nàng mỉm cười và đáp:
 
+@nói 005
+
 "Quân Diên huynh."
 
 Liễu Quân Diên - Thầy giáo của làng là người vừa gọi cô gái.
 
+@nói 013
+
 "Đi về à?"
+
+@nói 005
 
 "Huynh đi đâu vậy? Cái này có nặng không?"
 
 Cô gái hỏi rồi đi ra phía sau, đưa tay cân thử chiếc rương.
 
+@nói 005
+
 "Ui, nặng quá."
+
+@nói 013
 
 "Huynh xuống thị trấn học, bên trong toàn là sách thôi."
 
+@nói 005
+
 "Muội biết chút chữ nghĩa, nhưng vậy thì không đủ để đọc sách." - Cô gái lại cười.
 
+@nói 005
+
 "Quân Diên huynh, nếu huynh không vội thì dạy chữ cho muội được không?"
+
+@nói 013
 
 "Tất nhiên là được. Mà tình hình A Như sao rồi?"
 
 Nghe thấy tên em mình, cô gái trừng mắt lên nhưng chàng trai kia không để ý.
 
+@nói 005
+
 "Đã tốt hơn rất nhiều, đa tạ Quân huynh đã lo lắng."
 
+@nói 013
+
 "Huynh đã nói với Cao đại phu. Nếu nghe thấy tin tức gì thì huynh sẽ báo lại cho muội ngay!"
+
+@nói 013
 
 "Thiên hạ rộng lớn, có rất nhiều người tài giỏi. Chắn chắn sẽ có một vị đại phu nào đó có thể chữa được căn bệnh kì lạ này."
 
 Chàng trai cao hứng, tiếp tục kể lể.
 
+@nói 013
+
 "Nhưng đừng lo, dù có đi khắp thiên hạ, huynh cũng sẽ tìm được đại phu có thể chữa cho A Như."
+
+@nói 005
 
 "Cảm ơn huynh" - Cô gái lí nhí đáp.
 
+@nói 005
+
 "Muội sẽ đợi tin tốt từ huynh vậy."
 
+@nói 013
+
 "Huynh sẽ đến, đừng lo!"
+
+@nói 005
 
 "Và đừng quên dạy đọc chữ cho muội nữa!" - Người phụ nữ vẫy tay, tiễn chàng trai kia đi.
 
@@ -56,6 +92,8 @@ Nàng về lại túp lều, đẩy cánh cửa tranh ra và đặt gói đồ x
 Ánh nến tỏa ánh sáng khắp phòng, một đôi mắt đỏ rực mở ra, lập lòe sau ánh lửa.
 
 Một giọng nói phát ra từ hướng đôi mắt kia:
+
+@nói 099
 
 "Tỉ... Tỉ về rồi."
 

@@ -1,24 +1,62 @@
-Tên: Mục 6
+Tên: Lăng Sương & La Sát
 Giới thiệu: Lăng Sương: "Ta là Lăng Sương, và ta tới đây cũng không phải để tâm sự tán gẫu với ngươi."
 
-La Sát: "Tiền bối..."
+@hình 007 凌霜-标准-标准-远景 left
 
-Lăng Sương: "Ai là tiền bối của ngươi?" - Lăng Sương trừng mắt nhìn gã tóc vàng ngoại quốc.
+@hình 001 奥托-伤笑-单空手-远景 right
 
-Lăng Sương: "Không có tiền bối hậu bối gì hết. Ta và ngươi 8 gậy đánh không tới, chẳng liên can gì đến nhau. Chuyện vốn dĩ là giữa ngươi và đệ tử của ta, chẳng dính dáng gì đến ta hết."
+@nói 001
 
-Lăng Sương: "Ta là Lăng Sương, và ta tới đây cũng không phải để tâm sự tán gẫu với ngươi. Cởi đồ ra."
+"Tiền bối..."
+
+@hình 007 凌霜-厌烦-标准-远景
+
+@nói 007
+
+"Ai là tiền bối của ngươi?" - Lăng Sương trừng mắt nhìn gã tóc vàng ngoại quốc.
+
+@hình 007 凌霜-嫌弃-标准-远景
+
+@nói 007
+
+"Không có tiền bối hậu bối gì hết. Ta và ngươi 8 gậy đánh không tới, chẳng liên can gì đến nhau. Chuyện vốn dĩ là giữa ngươi và đệ tử của ta, chẳng dính dáng gì đến ta hết."
+
+@hình 007 凌霜-注视-标准-远景
+
+@nói 007
+
+"Ta là Lăng Sương, và ta tới đây cũng không phải để tâm sự tán gẫu với ngươi. Cởi đồ ra."
+
+@hình 001 奥托-伤严肃-标准-远景
 
 La Sát sửng sốt.
 
-La Sát: "T-tại sao?"
+@nói 001
 
-Lăng Sương: "Để chữa thương cho ngươi chứ còn gì nữa? Đồ đệ ngu ngốc của ta bảo ta hãy truyền chân khí cho ngươi. Con bé còn bảo ngươi có thể thu triển yêu pháp, phục hồi cánh tay đứt lìa của ngươi."
+"T-tại sao?"
 
-Lăng Sương: "Chuyện hay ho như thế ta nghĩ ta phải tận mắt chứng kiến mới được. Nào, đến đây. Để ta xem bọn Tây phương các người có thể làm được những gì với chân khí."
+@hình 007 凌霜-免了-标准-远景
+
+@nói 007
+
+"Để chữa thương cho ngươi chứ còn gì nữa? Đồ đệ ngu ngốc của ta bảo ta hãy truyền chân khí cho ngươi. Con bé còn bảo ngươi có thể thu triển yêu pháp, phục hồi cánh tay đứt lìa của ngươi."
+
+@hình 007 凌霜-看戏-标准-远景
+
+@nói 007
+
+"Chuyện hay ho như thế ta nghĩ ta phải tận mắt chứng kiến mới được. Nào, đến đây. Để ta xem bọn Tây phương các người có thể làm được những gì với chân khí."
 
 La Sát do dự một lúc rồi hồi đáp.
 
-La Sát: "Tôi không muốn làm cô thất vọng, nhưng đây cũng không phải yêu pháp cao siêu gì đâu. Có điều chỉ có tôi mới có thể sử dụng được.
+@hình 001 奥托-伤严肃-单空手-远景
 
-La Sát: "Rồi rồi, ta muốn xem thử cho vui thôi, được chưa? Giờ thì cởi ra!"
+@nói 001
+
+"Tôi không muốn làm cô thất vọng, nhưng đây cũng không phải yêu pháp cao siêu gì đâu. Có điều chỉ có tôi mới có thể sử dụng được.
+
+@hình 007 凌霜-小恶魔-标准-远景
+
+@nói 007
+
+"Rồi rồi, ta muốn xem thử cho vui thôi, được chưa? Giờ thì cởi ra!"

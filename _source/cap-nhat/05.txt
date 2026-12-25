@@ -1,5 +1,7 @@
-Tên: Mục 5
+Tên: Tô My
 Giới thiệu: Theo tin tình báo từ dưới chân núi, sư phụ đang hướng thẳng lên đỉnh Thiên Khung.
+
+@hình 004 苏湄-平静-标准-中景
 
 Tô Mi buộc tóc lên để nó không cản trở tầm nhìn. Đây tuy là chuyện nhỏ, nhưng trận chiến tiếp theo vô cùng quan trọng, cô không muốn bỏ qua bất kì tiểu tiết nào, không hề.
 
@@ -7,29 +9,53 @@ Theo tin tình báo từ dưới chân núi, sư phụ đang hướng thẳng l�
 
 Cho dù đã cẩn thận và lén lút, thu thập đủ mọi thông tin khắp Trung Nguyên suốt 20 năm qua, cô biết quá ít về chuyện sư phụ hồi sinh.
 
+@hình 004 苏湄-忧郁-别过-中景
+
 Chỉ cần sư phụ giữ được 50% công lực - Không, chỉ cần 30% thôi thì Tô Mi hoàn toàn không có cửa thắng. Trận chiến sắp tới quá bất lợi đối với cô - tuy vậy, lòng cô không hề dao động.
+
+@hình 004 苏湄-平静-标准-中景
 
 Đối với Tô Mi, kết cục trận chiến này không quan trọng, mà là thông điệp nó đem lại. Vô Song Tô Mi không bao giờ lên kế hoạch, cô chỉ chờ đợi.
 
+@hình 004 苏湄-标准-标准-中景
+
 Đủ mọi luồng thông tin đến từ khắp mọi hướng, thoạt nhìn sẽ trông vô cùng hỗn loạn - nhưng đối với một người như Tô Mi, nó cũng chỉ là tập hợp của những "Hình" và "Thế"... Rốt cuộc, hãy cố gắng hết sức và tuân theo số phận.
+
+@hình 004 苏湄-自信-标准-中景
+
+@nói 004
 
 "Mình sẽ không chết vào hôm nay."
 
 Tô Mi ra kết luận như vậy dựa vào hai thứ: Thứ nhất là vụ hỏa hoạn ở Ức Kiếm Sơn Trang. Thứ hai là sư phụ đến đỉnh Thiên Khung chứ không phải là Vô Song phái.
 
+@hình 004 苏湄-标准-标准-中景
+
 Ý thứ hai cho cô thấy sư phụ không còn là người trong quá khứ, còn ý đầu chỉ việc sư phụ vẫn chưa biết kẻ chủ mưu thực sự của chuyện xảy ra 20 năm trước.
 
 Xích Diên một mình đến đỉnh Thiên Khung để tìm Lâm Triều Vũ, sư phụ hẳn sẽ không muốn giết ai.
+
+@hình 004 苏湄-自信-标准-中景（带武器）
 
 Tô Mi đưa tay giữ chặt lấy cặp Vô Song kiếm.
 
 20 năm trôi qua, Tô Mi tin rằng mình đã hiểu rõ về Kiếm Ý nhất trong số 7 đồ đệ. Cô thậm chí tự tin có thể giành được chiến thắng trước "Kiếm Thần" của Lăng Sương. Tuy nhiên...
 
+@hình 004 苏湄-瞥视-别过-中景
+
+@nói 004
+
 "Mình có thể đánh lại sư phụ không?"
+
+@hình 004 苏湄-闭目-标准-中景
 
 Tô Mi không tài nào biết được. Cô im lặng, lòng không hề dao động. Gió thổi hiu hiu trước hiên nhà.
 
+@hình 004 苏湄-平静-标准-中景
+
 Cô cất kiếm, bước về phía đỉnh núi Thiên Khung.
+
+@hình 004 苏湄-微笑-别过-中景
 
 Trong suốt 20 năm qua, "Vô Song Tiên Nữ" đã cất giấu trong mình 3 bí mật.
 

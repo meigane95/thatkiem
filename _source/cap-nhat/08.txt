@@ -1,14 +1,44 @@
-Tên: Mục 8
+Tên: Lăng Sương & Phi Mã 3
 Giới thiệu: Lăng Sương: "Thôi thôi, muốn tin sao thì tùy. Mệt quá ta chẳng muốn tranh cãi với đệ nữa."
 
-Lăng Sương: "Thôi thôi, muốn tin sao thì tùy. Mệt quá ta chẳng muốn tranh cãi với đệ nữa."
+@hình 007 凌霜-免了-标准-远景 left
 
-Lăng Sương: "Cái gì? Thế giới này rộng lớn, sư phụ dùng Kiếm Thần được thì tên da trắng tóc vàng này cũng dùng được á?"
+@hình 008 马非马-标准-标准-远景 right
 
-Lăng Sương: "Lục đệ ơi là lục đệ, giờ đệ đã thuộc giới cao thủ võ lâm, mở to đôi mắt mình ra xíu có được không?"
+@nói 007
 
-Lăng Sương: "Thất muội có thể diễn kịch, Tứ Tỷ hát rất hay. Tên tóc vàng này rốt cuộc chỉ tạo ra một thanh kiếm lửa thôi mà?"
+"Thôi thôi, muốn tin sao thì tùy. Mệt quá ta chẳng muốn tranh cãi với đệ nữa."
 
-Lăng Sương: "Hắn giỏi vậy sao đệ chỉ bị cháy nửa cái áo, sao đệ không bị thương?"
+@hình 007 凌霜-吃惊-标准-远景
 
-Lăng Sương: "Hắn giỏi vậy sao chỉ tự thiêu cháy cái mông trần truồng của hắn? Đừng có khen hắn nữa!"
+@nói 007
+
+"Cái gì? Thế giới này rộng lớn, sư phụ dùng Kiếm Thần được thì tên da trắng tóc vàng này cũng dùng được á?"
+
+@hình 007 凌霜-嫌弃-标准-远景
+
+@nói 007
+
+"Lục đệ ơi là lục đệ, giờ đệ đã thuộc giới cao thủ võ lâm, mở to đôi mắt mình ra xíu có được không?"
+
+@hình 007 凌霜-哼-标准-远景
+
+@nói 007
+
+"Thất muội có thể diễn kịch, Tứ Tỷ hát rất hay. Tên tóc vàng này rốt cuộc chỉ tạo ra một thanh kiếm lửa thôi mà?"
+
+@hình 007 凌霜-看戏-标准-远景
+
+@hình 008 马非马-微惊-标准-远景
+
+@nói 007
+
+"Hắn giỏi vậy sao đệ chỉ bị cháy nửa cái áo, sao đệ không bị thương?"
+
+@hình 007 凌霜-厌烦-标准-远景
+
+@hình 008 马非马-苦笑-标准-远景
+
+@nói 007
+
+"Hắn giỏi vậy sao chỉ tự thiêu cháy cái mông trần truồng của hắn? Đừng có khen hắn nữa!"

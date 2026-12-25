@@ -1,42 +1,108 @@
-Tên: Mục 7
+Tên: Xích Diên & Tô My 1
 Giới thiệu: Các chiêu thức của Vô Song đến rất bất ngờ và không thể phán đoán.
+
+@hình 000 赤鸢-认真-垂手-中景 left
 
 Nàng thi triển kiếm tâm, triệu hồi chân khí xung quanh bảo vệ toàn bộ cơ thể mình, không dám khinh suất dù chỉ là một khoảnh khắc.
 
 Các chiêu thức của Vô Song đến rất bất ngờ và không thể phán đoán. Xích Diên truyền chân khí bảo vệ phổi - nơi hiểm yếu nhất. Với tính khí của Tô Mi, cô ta nhất định sẽ tấn công vào đây. Thắng thua sẽ được định đoạt trong một chiêu duy nhất.
 
+@hình 004 苏湄-平静-标准-中景 right
+
 Nhưng Vô Song vẫn bất động.
+
+@hình 004 苏湄-微笑-别过-中景
 
 Chỉ thẳng Âm Dương Kiếm xuống đất, Tô Mi ngẩng mặt lên ngắm nhìn bầu trời cao. Như rằng giữa trận chiến sinh tử này, cô ta phát hiện được một thứ rất thú vị khiến trận chiến này không còn quan trọng nữa.
 
+@hình 004 苏湄-甜笑-标准-中景
+
+@nói 004
+
 "Sư phụ." - Cô ta cất giọng gọi, khuôn mặt nở ra một nụ cười. Nhưng đôi mắt vẫn chăm chú nhìn lên trên.
+
+@nói 004
 
 "Người lại luyện Kiếm Tâm rồi."
 
+@hình 003 朝雨-悲伤-标准-中景
+
+@nói 003
+
 "Sư phụ!" - Lần này người gọi là ảo ảnh của Triều Vũ.
+
+@hình 003 朝雨-冷漠（F）-标准-中景
+
+@nói 003
 
 "Sư phụ nhất định không được nghe lời ả ta. Tô Mi chỉ muốn đầu óc người rối loạn, đừng để ý đến những gì ả ta nói!"
 
+@nói 003
+
 "Đừng nói với con rằng người muốn trở thành lại Xích Diên của ngày xưa sao? Trở lại con đường cũ ấy? Lặp lại đúng kết cục ấy?"
+
+@ẩn 003
+
+@hình 000 赤鸢-标准-垂手-中景
 
 Đây không phải là lần đầu Xích Diên nghe những lời này. Nàng thu kiếm lại nhưng vẫn giữ luồng chân khí bảo vệ mình.
 
+@hình 000 赤鸢-悲伤-垂手-中景
+
+@hình 004 苏湄-瞥视-别过-中景
+
 Trong túp lều tại Ức Kiếm Sơn Trang, khuôn mặt bệnh tật của Tố Y lại hiện lên, trắng bệch như tờ giấy. Thiếu nữ trong kí ức lại nở nụ cười yếu ớt như xưa... Tô Mi vẫn ngước lên bầu trời. Nơi mà cô ta đang nhìn, hình bóng bao con người xếp chồng lên nhau...
+
+@hình 003 朝雨-阴霾（F）-标准-中景
+
+@hình 000 赤鸢-疑惑-垂手-中景
+
+@nói 003
 
 "MẶC KỆ CON HỒ LY ẤY!" - Ảo ánh của Triều Vũ hét to, đưa tâm trí Xích Diên trở về với thực tại.
 
+@ẩn 003
+
+@hình 000 赤鸢-认真-垂手-中景
+
+@hình 004 苏湄-标准-标准-中景
+
 Tô Mi không nhìn trời nữa, xoay người về hướng Xích Diên.
+
+@nói 004
 
 "Chân khí? Sư phụ muốn dùng nó để bảo vệ khỏi Vô Song của con ư?"
 
+@hình 004 苏湄-自信-标准-中景
+
+@nói 004
+
 "Vô ích, từng ấy Chân khí đó không thể cản được Vô Song của con, cũng như cái Kiếm Tâm mới tập luyện lại của Sư Phụ."
+
+@nói 004
 
 "Người nên dùng sức mạnh và kiếm kĩ để ép con không được dùng Vô Song... Giống như khi nãy, người chỉ cần lạnh lùng hơn một chút thì giờ con đã chầu Diêm Vương rồi."
 
+@hình 000 赤鸢-标准-垂手-中景
+
+@nói 000
+
 "Ta đến đây không phải để lấy mạng con."
+
+@hình 004 苏湄-闭目-标准-中景
+
+@nói 004
 
 "Vậy sao?" Tô Mi thở dài.
 
+@hình 004 苏湄-微笑-别过-中景
+
+@nói 004
+
 "Người thay đổi rồi. Khi xưa người chẳng thèm đoái hoài đến việc con sống chết thế nào."
+
+@hình 004 苏湄-忧郁-别过-中景
+
+@nói 004
 
 "Nhưng sư phụ à, con người ai rồi cũng phải chết
