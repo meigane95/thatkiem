@@ -1,16 +1,44 @@
-Tên: Mục 2
+Tên: Lăng Sương & Tố Thường
 Giới thiệu: Tố Thường: "Sư phụ, nếu người đánh nhau với Sư tổ thì kết quả sẽ như thế nào?"
 
-Tố Thường: "Sư phụ, nếu người đánh nhau với Sư tổ thì kết quả sẽ như thế nào?"
+@hình 007 凌霜-标准-标准-远景 left
 
-Lăng Sương: "Ta sẽ thắng trong 10 chiêu, ta sẽ không thua trong 100 chiêu..."
+@hình 002 素裳-笑-普通-远景 right
+
+@nói 002
+
+"Sư phụ, nếu người đánh nhau với Sư tổ thì kết quả sẽ như thế nào?"
+
+@nói 007
+
+"Ta sẽ thắng trong 10 chiêu, ta sẽ không thua trong 100 chiêu..."
+
+@hình 007 凌霜-注视-标准-远景
+
+@nói 007
 
 "Và nếu quá 100 chiêu, ta chắc chắn sẽ mất mạng."
 
-Tố Thường: "Cách biệt giữa hai người là chừng nào ạ?"
+@hình 002 素裳-标准-背手-远景
 
-Lăng Sương: "Tay của ta có thể mọc lại ngay tức khắc nếu như nó bị chặt đứt không?"
+@nói 002
 
-Tố Thường: ".... Không ạ."
+"Cách biệt giữa hai người là chừng nào ạ?"
 
-Lăng Sương: "Đó, cách biệt đó
+@hình 007 凌霜-看戏-标准-远景
+
+@nói 007
+
+"Tay của ta có thể mọc lại ngay tức khắc nếu như nó bị chặt đứt không?"
+
+@hình 002 素裳-嘟嘴-背手-远景
+
+@nói 002
+
+".... Không ạ."
+
+@hình 007 凌霜-对吧-标准-远景
+
+@nói 007
+
+"Đó, cách biệt đó

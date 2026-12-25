@@ -28,16 +28,23 @@
       </text>
       <event action="callback" name="end"/>
     </scene>
-    <scene id="02" title="Mục 2">
+    <scene id="02" title="Lăng Sương &amp; Tố Thường">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
-      <text>Tố Thường: &quot;Sư phụ, nếu người đánh nhau với Sư tổ thì kết quả sẽ như thế nào?&quot;</text>
-      <text>Lăng Sương: &quot;Ta sẽ thắng trong 10 chiêu, ta sẽ không thua trong 100 chiêu...&quot;</text>
-      <text>&quot;Và nếu quá 100 chiêu, ta chắc chắn sẽ mất mạng.&quot;</text>
-      <text>Tố Thường: &quot;Cách biệt giữa hai người là chừng nào ạ?&quot;</text>
-      <text>Lăng Sương: &quot;Tay của ta có thể mọc lại ngay tức khắc nếu như nó bị chặt đứt không?&quot;</text>
-      <text>Tố Thường: &quot;.... Không ạ.&quot;</text>
-      <text>Lăng Sương: &quot;Đó, cách biệt đó</text>
+      <motion chara="007" action="show" pos="left" img="凌霜-标准-标准-远景"/>
+      <motion chara="002" action="show" pos="right" img="素裳-笑-普通-远景"/>
+      <dialog chara="002">&quot;Sư phụ, nếu người đánh nhau với Sư tổ thì kết quả sẽ như thế nào?&quot;</dialog>
+      <dialog chara="007">&quot;Ta sẽ thắng trong 10 chiêu, ta sẽ không thua trong 100 chiêu...&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-注视-标准-远景"/>
+      <dialog chara="007">&quot;Và nếu quá 100 chiêu, ta chắc chắn sẽ mất mạng.&quot;</dialog>
+      <motion chara="002" action="img_trans" img="素裳-标准-背手-远景"/>
+      <dialog chara="002">&quot;Cách biệt giữa hai người là chừng nào ạ?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-看戏-标准-远景"/>
+      <dialog chara="007">&quot;Tay của ta có thể mọc lại ngay tức khắc nếu như nó bị chặt đứt không?&quot;</dialog>
+      <motion chara="002" action="img_trans" img="素裳-嘟嘴-背手-远景"/>
+      <dialog chara="002">&quot;.... Không ạ.&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-对吧-标准-远景"/>
+      <dialog chara="007">&quot;Đó, cách biệt đó</dialog>
       <event action="callback" name="end"/>
     </scene>
     <scene id="03" title="Mục 3">
