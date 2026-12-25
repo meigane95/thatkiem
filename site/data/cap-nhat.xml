@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <scripts>
+    <scene id="01" title="Mục 1">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+    <scene id="02" title="Mục 2">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+    <scene id="03" title="Mục 3">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+    <scene id="04" title="Mục 4">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+    <scene id="05" title="Mục 5">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+    <scene id="06" title="Mục 6">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+    <scene id="07" title="Mục 7">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+    <scene id="08" title="Mục 8">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+    <scene id="09" title="Mục 9">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+    <scene id="10" title="Mục 10">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+    <scene id="11" title="Mục 11">
+      <bgm id="游江湖"/>
+      <bg img="太虚山"/>
+      <text>Nội dung đang được cập nhật.</text>
+      <event action="callback" name="end"/>
+    </scene>
+  </scripts>
+</data>
