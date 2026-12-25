@@ -13,13 +13,25 @@ const XML = 'data/cap-nhat.xml';
 const BG = '太虚山', BGM = '游江湖';
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
+// Khung chữ chứa 3 dòng (khoảng 190 ký tự): đoạn dài hơn được tách ở cuối câu thành nhiều lần bấm.
+const MAX = 190;
+const split = (p) => {
+  if (p.length <= MAX || p.includes('\n')) return [p];
+  const out = [''];
+  for (const s of p.split(/(?<=[.!?…]["”」』]?)\s+(?=[\p{Lu}"“「『])/u)) {
+    const last = out[out.length - 1];
+    if (last && last.length + 1 + s.length > MAX) out.push(s); else out[out.length - 1] = last ? last + ' ' + s : s;
+  }
+  return out;
+};
+
 const files = fs.readdirSync(SRC).filter((f) => /^\d+\.txt$/.test(f)).sort();
 const items = files.map((f, i) => {
   const src = fs.readFileSync(path.join(SRC, f), 'utf8').replace(/^\uFEFF/, '').replace(/\r\n/g, '\n');
   const cut = src.indexOf('\n\n');
   const head = cut < 0 ? src : src.slice(0, cut), body = cut < 0 ? '' : src.slice(cut);
   const get = (k) => (head.match(new RegExp(`^${k}:[ \\t]*(.*)$`, 'm')) || [])[1]?.trim() || '';
-  const paras = body.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
+  const paras = body.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean).flatMap(split);
   if (!get('Tên') || !paras.length) throw new Error(f + ': thiếu tên hoặc nội dung');
   return { n: i + 1, scene: path.basename(f, '.txt'), name: get('Tên'), intro: get('Giới thiệu'), paras };
 });

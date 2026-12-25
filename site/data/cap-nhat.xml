@@ -4,7 +4,21 @@
     <scene id="01" title="Mục 1">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
-      <text>Nội dung đang được cập nhật.</text>
+      <text>Trong một khoảnh khắc ngắn ngủi, Lâm Triều Vũ tưởng mình đã nghe nhầm - nhưng thực tế lại không phải vậy.</text>
+      <text>Thanh gươm [Khánh Trần Liễu] tuột khỏi tay, nhưng Triều Vũ không có vẻ muốn tiếp tục cầm lấy nó.</text>
+      <text>Lưỡi kiếm sắc lạnh như băng, cắt qua hai ngón tay cô nhưng bản thân Triều Vũ có vẻ như không để ý đến.</text>
+      <text>Thanh gươm nổi tiếng của sư phụ rơi xuống đất, âm thanh từ nó vang vọng vào tai của Triều Vũ.</text>
+      <text>Thâm tâm cô nở một nụ cười vô cớ, giống như bản thân đã thoát khỏi mọi sự trói buộc của trần thế, như vừa nếm được hương vị của ảo ảnh tự do...</text>
+      <text>Tuy nhiên cảm giác ấy đến rồi đi rất nhanh.... sau đó chỉ có nỗi đau là còn đọng lại.</text>
+      <text>Lâm Triều Vũ nhìn xuống, xuyên qua thanh gươm [Khánh Trần Liễu]. cô chỉ thấy một làn sương khói mơ hồ.</text>
+      <text>Sư phụ, môn phái, gia đình, người thân, những lá thư tình, danh tiếng, võ công, thanh thế trong giang hồ...</text>
+      <text>Tất cả những thứ Triều Vũ từng muốn &quot;thuộc về mình&quot; hoá ra chỉ là những ảo mộng bọt nước. Là nỗi ám ảnh dối trá cứ dai dẳng bám lấy cô suốt 20 năm qua.</text>
+      <text>&quot;Sư phụ, những thứ con giữ cho người...&quot; - Lâm Triều Vũ nói.</text>
+      <text>&quot;Giờ con xin được trả lại cho người.</text>
+      <text>
+        <p>---------------------------------------</p>
+        <p>Theo mình đoán, đây là chuyện xảy ra trên núi Thái Hư sau khi Hua đã hồi sinh và đến tìm Lâm Triều Vũ.</p>
+      </text>
       <event action="callback" name="end"/>
     </scene>
     <scene id="02" title="Mục 2">
