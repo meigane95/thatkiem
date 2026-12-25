@@ -1,28 +1,76 @@
-Tên: Mục 4
+Tên: Lăng Sương & Phi Mã 2
 Giới thiệu: Lăng Sương: "Vớ vẩn, ta sao lại để ảo ảnh đánh lừa được."
 
-Lăng Sương: "Ảo ảnh?"
+@hình 007 凌霜-吃惊-标准-远景 left
 
-Lăng Sương: "Vớ vẩn, ta sao lại để ảo ảnh đánh lừa được. Thất Muội khi ấy võ công chẳng còn, chỉ có Kiếm Ý là vẫn mạnh. Trừ phi muội ấy để lại cho ta một kí ức giả..."
+@hình 008 马非马-标准-标准-远景 right
 
-Lăng Sương: " Nhìn Hiên Viên kiếm của người ta kìa, xong nhìn lại cái gì Xích Ảnh của đệ - có thấy đáng xấu hổ không?"
+@nói 007
+
+"Ảo ảnh?"
+
+@hình 007 凌霜-嫌弃-标准-远景
+
+@nói 007
+
+"Vớ vẩn, ta sao lại để ảo ảnh đánh lừa được. Thất Muội khi ấy võ công chẳng còn, chỉ có Kiếm Ý là vẫn mạnh. Trừ phi muội ấy để lại cho ta một kí ức giả..."
+
+@hình 007 凌霜-看戏-标准-远景
+
+@nói 007
+
+" Nhìn Hiên Viên kiếm của người ta kìa, xong nhìn lại cái gì Xích Ảnh của đệ - có thấy đáng xấu hổ không?"
+
+@hình 008 马非马-沉思-标准-远景
 
 Mã Phi Mã phớt lờ:
 
+@nói 008
+
 "Đệ nhớ Mặc Nhiễm Hương có khả năng tạo ra ảo ảnh... Nhưng kí ức... Điều này sao có thể?"
 
-Lăng Sương: "Ai biết được? Kiếm Ý vốn ảo diệu, suốt 10 năm qua ta muốn nhưng đã hiểu được đâu? Chẳng phải Xích Ảnh của đệ càng lúc càng mạnh sao? Không chừng đây cũng là một phần của ảo giác."
+@hình 007 凌霜-免了-标准-远景
 
-Lăng Sương: "Thất muội à, muội thật là mưu mô, thủ đoạn thật là gian xảo. Mười năm trước muội ấy đến gặp ta, biết ta không phòng bị đồng môn nên có lẽ vừa gặp mặt là ta đã bị trúng chiêu rồi."
+@nói 007
+
+"Ai biết được? Kiếm Ý vốn ảo diệu, suốt 10 năm qua ta muốn nhưng đã hiểu được đâu? Chẳng phải Xích Ảnh của đệ càng lúc càng mạnh sao? Không chừng đây cũng là một phần của ảo giác."
+
+@hình 007 凌霜-厌烦-标准-远景
+
+@nói 007
+
+"Thất muội à, muội thật là mưu mô, thủ đoạn thật là gian xảo. Mười năm trước muội ấy đến gặp ta, biết ta không phòng bị đồng môn nên có lẽ vừa gặp mặt là ta đã bị trúng chiêu rồi."
+
+@hình 007 凌霜-哼-标准-远景
+
+@nói 007
 
 "Muội ấy tính ra cũng biết điều, chỉ lừa ta thu nhận con gái của muội ấy."
 
+@hình 007 凌霜-微笑-标准-远景
+
 Lăng Sương đang nói, đột nhiên nở nụ cười rạng rỡ.
+
+@nói 007
 
 "Hay lắm! Giờ ta sẽ liền trục xuất Tố Thường ra khỏi sư môn. Từ nay đường ai nấy đi, cả hai không còn mối quan hệ gì nữa!"
 
-Mã Phi Mã: "Khoan, từ từ...!"
+@hình 008 马非马-微惊-标准-远景
 
-Lăng Sương: " Ân tình kia là giả, vậy thì hà cớ gì ta phải trả ơn? Thất Muội bày mưu lừa ta suốt mười năm, ta không tính sổ với Tố Thường đã là đại ân đại lượng rồi."
+@nói 008
+
+"Khoan, từ từ...!"
+
+@hình 007 凌霜-对吧-标准-远景
+
+@nói 007
+
+" Ân tình kia là giả, vậy thì hà cớ gì ta phải trả ơn? Thất Muội bày mưu lừa ta suốt mười năm, ta không tính sổ với Tố Thường đã là đại ân đại lượng rồi."
+
+@hình 007 凌霜-微笑-标准-远景
+
+@hình 008 马非马-苦笑-标准-远景
+
+@nói 007
 
 "Được, Lục Đệ, chuyến đi này của đệ quả thật không uổng phí. Ta nợ đệ lần này."

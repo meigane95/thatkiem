@@ -1,35 +1,69 @@
-Tên: Mục 10
+Tên: Tô My & Ngạn Khanh
 Giới thiệu: "Tại sao vậy, Nhị Tỉ? Tại sao đệ lại không làm đại hiệp được?"
+
+@hình 004 苏湄-笑容-幼年-远景 left
+
+@hình 011 马彦卿-标准-幼年-远景 right
 
 Mã Ngạn Khanh quay đầu lại thì thấy Tô Mi đang đến, vui vẻ cười nói. Cậu cất tiếng gọi, miệng cười tươi tắn:
 
+@nói 011
+
 "Nhị tỉ!"
+
+@nói 004
 
 "Xin chào."
 
+@hình 004 苏湄-凝视-幼年-远景
+
 Tô Mi tiến lại gần Ngạn Khanh, tuy nhiên đôi mắt của cô vẫn chăm chú dõi theo hướng mà Triều Vũ vừa đi khỏi.
+
+@nói 004
 
 "Đệ vừa bảo... Là muốn trở thành một đại hiệp ư?"
 
 Ngạn Khanh gật đầu lia lịa, nhún nhảy nói:
 
+@nói 011
+
 "Đệ muốn lớn lên sẽ làm một đại hiệp! Bay trên mái nhà này, nhảy lên tường này! Đệ muốn lấy thanh kiếm màu vàng của Ngũ Tỉ, đệ muốn rút kiếm bảo vệ kẻ yếu!"
+
+@hình 004 苏湄-眨眼-幼年-远景
+
+@nói 004
 
 "Không được đâu."
 
+@nói 011
+
 " Tại sao?" - Ngạn Khanh nghe vậy thì chưng hửng, nhưng khi thấy Tô Mi đang cười, cậu cũng bất giác cười theo.
+
+@nói 011
 
 "Tại sao vậy, Nhị Tỉ? Tại sao đệ lại không làm đại hiệp được?"
 
+@hình 004 苏湄-笑容-幼年-远景
+
 Tô Mi lắc đầu.
+
+@nói 004
 
 "Đệ không làm đại hiệp được đâu."
 
+@nói 011
+
 "Nhưng võ công của đệ rất cao cường!"
+
+@nói 004
 
 "Đệ có thể giỏi võ công, nhưng đệ không thể trở thành đại hiệp được."
 
+@nói 011
+
 "Đệ có thể giúp đỡ rất nhiều người bằng võ thuật của đệ!"
+
+@nói 004
 
 "Đệ có thể cứu rất nhiều người, nhưng đệ vẫn không thể trở thành đại hiệp."
 
@@ -37,24 +71,44 @@ Mã Ngạn Khanh không hiểu nổi, nhưng thấy Nhị Tỉ cười như vậ
 
 Cậu bé chẳng thể nào tức giận, chỉ biết vừa cười vừa tiếp tục hỏi.
 
+@nói 011
+
 "Tại sao?"
+
+@hình 004 苏湄-凝视-幼年-远景
 
 Tô Mi vẫn nhìn chằm chằm vào hướng Triều Vũ đang rời đi, trả lời:
 
+@nói 004
+
 "Vì đệ không có sự tự do đó."
 
+@nói 011
+
 "Đệ không có?"
+
+@nói 004
 
 "Đúng."
 
 Nói xong, cuối cùng Tô Mi cũng quay lại, nhìn và nói chuyện với Ngạn Khanh.
 
+@nói 004
+
 "Tương lai của đệ đã được định đoạt, đệ hiểu không? Dù đệ có làm gì đi chăng nữa thì nó vẫn không thể thay đổi được. Bảy tỉ muội chúng ta chẳng có lựa chọn nào cho tương lai cả."
+
+@nói 011
 
 "Vậy nên đệ không thể là một đại hiệp?"
 
+@nói 004
+
 "Đúng, vì đệ không có sự tự do đó."
 
+@nói 011
+
 "Tại sao?"
+
+@hình 004 苏湄-笑容-幼年-远景
 
 Mã Ngạn Khanh vẫn không hiểu, còn Tô Mi vẫn cười.

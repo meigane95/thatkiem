@@ -1,44 +1,102 @@
-Tên: Mục 11
+Tên: Xích Diên & Tô My 2
 Giới thiệu: "Thái Hư Thần Kiếm, ngươi lĩnh hội được từ khi nào?"
+
+@hình 000 赤鸢-标准-垂手-中景 left
+
+@hình 004 苏湄-平静-标准-中景 right
 
 Xích Diên không hề kinh ngạc, trái lại trong thâm tâm lại vô cùng hài lòng. Nói gì thì nói, đây cũng là đệ tử do chính tay cô chỉ dạy, tài năng như thế này không hề lạ.
 
 Phải, cô từng đặt rất nhiều kì vọng vào cô ấy.
 
+@nói 000
+
 "Không tệ" - Xích Diên nói, không chút che giấu sự tán thưởng.
+
+@hình 000 赤鸢-认真-垂手-中景
+
+@nói 000
 
 "Thái Hư Thần Kiếm, ngươi lĩnh hội được từ khi nào?"
 
+@hình 004 苏湄-甜笑-标准-中景
+
+@nói 004
+
 - "Đêm trăng tròn, mười bảy năm trước"
+
+@hình 000 赤鸢-标准-垂手-中景
+
+@nói 000
 
 "Ừm, với tài năng của ngươi thì vậy là hợp lí"
 
+@nói 004
+
 - "Đệ tử luôn ghi nhớ lời sư phụ dạy, chưa từng dám lười biếng tập luyện"
+
+@hình 000 赤鸢-闭目（标准）-垂手-中景
+
+@nói 000
 
 "Không cần khách khí. Giữa hai ta, đừng nhắc đến hai chữ sư đồ nữa".
 
+@hình 004 苏湄-闭目-标准-中景
+
 Tô Mi thu lại nụ cười vừa chớm nở, cúi đầu im lặng.
+
+@hình 000 赤鸢-疑惑-垂手-中景
+
+@nói 000
 
 "Nếu đã lĩnh hội được Kiếm Thần, tại sao lại giấu đến tận bây giờ? Ngoài ngươi và Lăng Sương, ta e là khó có người thứ 3 có thể đạt đến cảnh giới này".
 
+@hình 003 朝雨-冷漠（F）-标准-中景
+
+@nói 003
+
 -- "Hừ, giấu con át chủ bài đến tận lúc này... Tất nhiên là để đối phó với người rồi, thưa sư phụ" - Ảo ảnh của Lâm Triều Vũ buông lời mỉa mai.
+
+@ẩn 003
+
+@hình 004 苏湄-微笑-别过-中景
+
+@nói 004
 
 - " Giấu? Con không nghĩ vậy. Lăng Sương không ở đây, không ai có thể ép con sử dụng Kiếm Thần cả."
 
+@hình 004 苏湄-标准-标准-中景
+
 Chuyện lĩnh hội được Kiếm Thần, đối với Tô Mi mà nói thì là lẽ dĩ nhiên, không có gì bất ngờ. Tuy nhiên, một khi Kiếm Thần đã được rút ra, bí mật về Kiếm Tâm không thể giấu được nữa.
 
+@hình 000 赤鸢-认真-垂手-中景
+
+@nói 000
+
 "Ngươi khi còn nhỏ đã lanh lợi khôn khéo, đến nay tâm tư lại càng sâu kín hơn nhiều lần."
+
+@nói 000
 
 "Ta không thích, nhưng giữa ta và ngươi đã không còn nghĩa sư đồ, ta cũng không nên nhiều lời."
 
 Giọng Xích Diên nhẹ nhàng.
 
+@nói 000
+
 " Nhưng, ngươi phạm tội sát sư, làm trái lại đạo trời. Kiếm Tâm của ngươi không những không tan nát, lại còn lĩnh hội được Kiếm Thần."
 
+@nói 000
+
 " Cớ là sao?"
+
+@hình 004 苏湄-平静-标准-中景
 
 Tô Mi ngẩng lên, nhìn thẳng về phía Xích Diên. Trong đôi mắt đen sâu thẳm không chút tì vết ấy, Xích Diên thấy Kiếm Tâm thật sự, vốn chỉ những con người có tâm tư thuần khiết nhất mới có thể đạt tới cảnh giới này.
 
 Vậy mà nó lại đang ở trong người của kẻ nghịch đồ phản sư diệt tổ, đi trái với luân thường đạo lí kia.
+
+@hình 004 苏湄-自信-标准-中景
+
+@nói 004
 
 - " Bởi vì, đệ tử đã biết được cách duy nhất để phá vỡ Kiếm Tâm.... Thế nên, Kiếm Tâm của đệ tử sẽ không bao giờ bị phá vỡ"

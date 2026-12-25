@@ -47,218 +47,316 @@
       <dialog chara="007">&quot;Đó, cách biệt đó</dialog>
       <event action="callback" name="end"/>
     </scene>
-    <scene id="03" title="Mục 3">
+    <scene id="03" title="Lăng Sương &amp; Phi Mã 1">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
-      <text>Mã Phi Mã: &quot;Sư tỷ, sư tỷ có định dạy cho Tố Thường trở thành Thần Kiếm tiếp theo không?&quot;</text>
-      <text>Lăng Sương: &quot;Đệ nghĩ ta là tiên nhân, có thể hóa đá thành vàng sao?&quot;</text>
-      <text>Lăng Sương: &quot; Vô ích, con bé kia căn bản đã hỏng. Kiếm Tâm mà Thất Muội dạy cho cũng không hoàn chỉnh, thật là quá phí công luyện tập... Mà năm nay con bé bao nhiêu tuổi rồi?&quot;</text>
-      <text>Lăng Sương: &quot;Mười sáu, hay mười lăm? Kiếm Tâm vẫn còn quá yếu thì còn trông đợi gì vào Kiếm Thần?&quot;</text>
+      <motion chara="007" action="show" pos="left" img="凌霜-标准-标准-远景"/>
+      <motion chara="008" action="show" pos="right" img="马非马-疑惑-标准-远景"/>
+      <dialog chara="008">&quot;Sư tỷ, sư tỷ có định dạy cho Tố Thường trở thành Thần Kiếm tiếp theo không?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-嫌弃-标准-远景"/>
+      <dialog chara="007">&quot;Đệ nghĩ ta là tiên nhân, có thể hóa đá thành vàng sao?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-思考-标准-远景"/>
+      <dialog chara="007">&quot; Vô ích, con bé kia căn bản đã hỏng. Kiếm Tâm mà Thất Muội dạy cho cũng không hoàn chỉnh, thật là quá phí công luyện tập... Mà năm nay con bé bao nhiêu tuổi rồi?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-免了-标准-远景"/>
+      <dialog chara="007">&quot;Mười sáu, hay mười lăm? Kiếm Tâm vẫn còn quá yếu thì còn trông đợi gì vào Kiếm Thần?&quot;</dialog>
+      <motion chara="008" action="img_trans" img="马非马-沉思-标准-远景"/>
       <text>Mã Phi Mã cảm thấy kì lạ, bèn hỏi tiếp.</text>
-      <text>&quot;Vậy sao Sư Tỷ còn đồng ý nhận Tố Thường làm đồ đệ?&quot;</text>
-      <text>&quot;Tại sao ư?&quot; - Lăng Sương nhăn trán suy nghĩ.</text>
-      <text>&quot; Không thể không nhận, ta nợ Thất Muội một món nợ ân tình. Lúc rời khỏi Trung Nguyên, chính muội ấy đã cứu mạng ta.&quot;</text>
+      <motion chara="008" action="img_trans" img="马非马-疑惑-标准-远景"/>
+      <dialog chara="008">&quot;Vậy sao Sư Tỷ còn đồng ý nhận Tố Thường làm đồ đệ?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-思考-标准-远景"/>
+      <dialog chara="007">&quot;Tại sao ư?&quot; - Lăng Sương nhăn trán suy nghĩ.</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-标准-标准-远景"/>
+      <dialog chara="007">&quot; Không thể không nhận, ta nợ Thất Muội một món nợ ân tình. Lúc rời khỏi Trung Nguyên, chính muội ấy đã cứu mạng ta.&quot;</dialog>
+      <motion chara="008" action="img_trans" img="马非马-微惊-标准-远景"/>
       <text>Mã Phi Mã sững sốt.</text>
-      <text>&quot;Không thể nào, đệ và Đại Tỷ đã theo sát Sư Tỷ lúc Sư Tỷ tiến vào sa mạc. Tố Y biến mất tựa khi nào rồi mà?&quot;</text>
-      <text>&quot;Vả lại...&quot; - Mã Phi Mã châm chọc - &quot; Sư Tỷ mà cũng biết trả nợ ân tình của người khác sao?&quot;</text>
+      <dialog chara="008">&quot;Không thể nào, đệ và Đại Tỷ đã theo sát Sư Tỷ lúc Sư Tỷ tiến vào sa mạc. Tố Y biến mất tựa khi nào rồi mà?&quot;</dialog>
+      <motion chara="008" action="img_trans" img="马非马-笑-标准-远景"/>
+      <dialog chara="008">&quot;Vả lại...&quot; - Mã Phi Mã châm chọc - &quot; Sư Tỷ mà cũng biết trả nợ ân tình của người khác sao?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-拒绝-标准-远景"/>
       <text>Lăng Sương nhắm mắt lại. Cô dùng Kiếm Tâm trong một khoảnh khắc và lấp đầy nó bằng Thái Hư kiếm khí.</text>
+      <motion chara="007" action="img_trans" img="凌霜-哼-标准-远景"/>
       <text>Một lúc sau, Lăng Sương mở mắt ra, cong môi bất lực.</text>
-      <text>&quot;Thất Muội... Là người tốt. Đệ ấy đã dùng Mặc Nhiễm Hương lên người ta.&quot;</text>
+      <motion chara="007" action="img_trans" img="凌霜-注视-标准-远景"/>
+      <motion chara="008" action="img_trans" img="马非马-认真-标准-远景"/>
+      <dialog chara="007">&quot;Thất Muội... Là người tốt. Đệ ấy đã dùng Mặc Nhiễm Hương lên người ta.&quot;</dialog>
       <event action="callback" name="end"/>
     </scene>
-    <scene id="04" title="Mục 4">
+    <scene id="04" title="Lăng Sương &amp; Phi Mã 2">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
-      <text>Lăng Sương: &quot;Ảo ảnh?&quot;</text>
-      <text>Lăng Sương: &quot;Vớ vẩn, ta sao lại để ảo ảnh đánh lừa được. Thất Muội khi ấy võ công chẳng còn, chỉ có Kiếm Ý là vẫn mạnh. Trừ phi muội ấy để lại cho ta một kí ức giả...&quot;</text>
-      <text>Lăng Sương: &quot; Nhìn Hiên Viên kiếm của người ta kìa, xong nhìn lại cái gì Xích Ảnh của đệ - có thấy đáng xấu hổ không?&quot;</text>
+      <motion chara="007" action="show" pos="left" img="凌霜-吃惊-标准-远景"/>
+      <motion chara="008" action="show" pos="right" img="马非马-标准-标准-远景"/>
+      <dialog chara="007">&quot;Ảo ảnh?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-嫌弃-标准-远景"/>
+      <dialog chara="007">&quot;Vớ vẩn, ta sao lại để ảo ảnh đánh lừa được. Thất Muội khi ấy võ công chẳng còn, chỉ có Kiếm Ý là vẫn mạnh. Trừ phi muội ấy để lại cho ta một kí ức giả...&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-看戏-标准-远景"/>
+      <dialog chara="007">&quot; Nhìn Hiên Viên kiếm của người ta kìa, xong nhìn lại cái gì Xích Ảnh của đệ - có thấy đáng xấu hổ không?&quot;</dialog>
+      <motion chara="008" action="img_trans" img="马非马-沉思-标准-远景"/>
       <text>Mã Phi Mã phớt lờ:</text>
-      <text>&quot;Đệ nhớ Mặc Nhiễm Hương có khả năng tạo ra ảo ảnh... Nhưng kí ức... Điều này sao có thể?&quot;</text>
-      <text>Lăng Sương: &quot;Ai biết được? Kiếm Ý vốn ảo diệu, suốt 10 năm qua ta muốn nhưng đã hiểu được đâu? Chẳng phải Xích Ảnh của đệ càng lúc càng mạnh sao?</text>
-      <text>Không chừng đây cũng là một phần của ảo giác.&quot;</text>
-      <text>Lăng Sương: &quot;Thất muội à, muội thật là mưu mô, thủ đoạn thật là gian xảo.</text>
-      <text>Mười năm trước muội ấy đến gặp ta, biết ta không phòng bị đồng môn nên có lẽ vừa gặp mặt là ta đã bị trúng chiêu rồi.&quot;</text>
-      <text>&quot;Muội ấy tính ra cũng biết điều, chỉ lừa ta thu nhận con gái của muội ấy.&quot;</text>
+      <dialog chara="008">&quot;Đệ nhớ Mặc Nhiễm Hương có khả năng tạo ra ảo ảnh... Nhưng kí ức... Điều này sao có thể?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-免了-标准-远景"/>
+      <dialog chara="007">&quot;Ai biết được? Kiếm Ý vốn ảo diệu, suốt 10 năm qua ta muốn nhưng đã hiểu được đâu? Chẳng phải Xích Ảnh của đệ càng lúc càng mạnh sao? Không chừng đây cũng là một phần của ảo giác.&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-厌烦-标准-远景"/>
+      <dialog chara="007">&quot;Thất muội à, muội thật là mưu mô, thủ đoạn thật là gian xảo. Mười năm trước muội ấy đến gặp ta, biết ta không phòng bị đồng môn nên có lẽ vừa gặp mặt là ta đã bị trúng chiêu rồi.&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-哼-标准-远景"/>
+      <dialog chara="007">&quot;Muội ấy tính ra cũng biết điều, chỉ lừa ta thu nhận con gái của muội ấy.&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-微笑-标准-远景"/>
       <text>Lăng Sương đang nói, đột nhiên nở nụ cười rạng rỡ.</text>
-      <text>&quot;Hay lắm! Giờ ta sẽ liền trục xuất Tố Thường ra khỏi sư môn. Từ nay đường ai nấy đi, cả hai không còn mối quan hệ gì nữa!&quot;</text>
-      <text>Mã Phi Mã: &quot;Khoan, từ từ...!&quot;</text>
-      <text>Lăng Sương: &quot; Ân tình kia là giả, vậy thì hà cớ gì ta phải trả ơn? Thất Muội bày mưu lừa ta suốt mười năm, ta không tính sổ với Tố Thường đã là đại ân đại lượng rồi.&quot;</text>
-      <text>&quot;Được, Lục Đệ, chuyến đi này của đệ quả thật không uổng phí. Ta nợ đệ lần này.&quot;</text>
+      <dialog chara="007">&quot;Hay lắm! Giờ ta sẽ liền trục xuất Tố Thường ra khỏi sư môn. Từ nay đường ai nấy đi, cả hai không còn mối quan hệ gì nữa!&quot;</dialog>
+      <motion chara="008" action="img_trans" img="马非马-微惊-标准-远景"/>
+      <dialog chara="008">&quot;Khoan, từ từ...!&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-对吧-标准-远景"/>
+      <dialog chara="007">&quot; Ân tình kia là giả, vậy thì hà cớ gì ta phải trả ơn? Thất Muội bày mưu lừa ta suốt mười năm, ta không tính sổ với Tố Thường đã là đại ân đại lượng rồi.&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-微笑-标准-远景"/>
+      <motion chara="008" action="img_trans" img="马非马-苦笑-标准-远景"/>
+      <dialog chara="007">&quot;Được, Lục Đệ, chuyến đi này của đệ quả thật không uổng phí. Ta nợ đệ lần này.&quot;</dialog>
       <event action="callback" name="end"/>
     </scene>
-    <scene id="05" title="Mục 5">
+    <scene id="05" title="Tô My">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
+      <motion chara="004" action="show" pos="center" img="苏湄-平静-标准-中景"/>
       <text>Tô Mi buộc tóc lên để nó không cản trở tầm nhìn. Đây tuy là chuyện nhỏ, nhưng trận chiến tiếp theo vô cùng quan trọng, cô không muốn bỏ qua bất kì tiểu tiết nào, không hề.</text>
       <text>Theo tin tình báo từ dưới chân núi, sư phụ đang hướng thẳng lên đỉnh Thiên Khung.</text>
       <text>Cho dù đã cẩn thận và lén lút, thu thập đủ mọi thông tin khắp Trung Nguyên suốt 20 năm qua, cô biết quá ít về chuyện sư phụ hồi sinh.</text>
+      <motion chara="004" action="img_trans" img="苏湄-忧郁-别过-中景"/>
       <text>Chỉ cần sư phụ giữ được 50% công lực - Không, chỉ cần 30% thôi thì Tô Mi hoàn toàn không có cửa thắng. Trận chiến sắp tới quá bất lợi đối với cô - tuy vậy, lòng cô không hề dao động.</text>
+      <motion chara="004" action="img_trans" img="苏湄-平静-标准-中景"/>
       <text>Đối với Tô Mi, kết cục trận chiến này không quan trọng, mà là thông điệp nó đem lại. Vô Song Tô Mi không bao giờ lên kế hoạch, cô chỉ chờ đợi.</text>
+      <motion chara="004" action="img_trans" img="苏湄-标准-标准-中景"/>
       <text>Đủ mọi luồng thông tin đến từ khắp mọi hướng, thoạt nhìn sẽ trông vô cùng hỗn loạn - nhưng đối với một người như Tô Mi, nó cũng chỉ là tập hợp của những &quot;Hình&quot; và &quot;Thế&quot;...</text>
       <text>Rốt cuộc, hãy cố gắng hết sức và tuân theo số phận.</text>
-      <text>&quot;Mình sẽ không chết vào hôm nay.&quot;</text>
+      <motion chara="004" action="img_trans" img="苏湄-自信-标准-中景"/>
+      <dialog chara="004">&quot;Mình sẽ không chết vào hôm nay.&quot;</dialog>
       <text>Tô Mi ra kết luận như vậy dựa vào hai thứ: Thứ nhất là vụ hỏa hoạn ở Ức Kiếm Sơn Trang. Thứ hai là sư phụ đến đỉnh Thiên Khung chứ không phải là Vô Song phái.</text>
+      <motion chara="004" action="img_trans" img="苏湄-标准-标准-中景"/>
       <text>Ý thứ hai cho cô thấy sư phụ không còn là người trong quá khứ, còn ý đầu chỉ việc sư phụ vẫn chưa biết kẻ chủ mưu thực sự của chuyện xảy ra 20 năm trước.</text>
       <text>Xích Diên một mình đến đỉnh Thiên Khung để tìm Lâm Triều Vũ, sư phụ hẳn sẽ không muốn giết ai.</text>
+      <motion chara="004" action="img_trans" img="苏湄-自信-标准-中景（带武器）"/>
       <text>Tô Mi đưa tay giữ chặt lấy cặp Vô Song kiếm.</text>
       <text>20 năm trôi qua, Tô Mi tin rằng mình đã hiểu rõ về Kiếm Ý nhất trong số 7 đồ đệ. Cô thậm chí tự tin có thể giành được chiến thắng trước &quot;Kiếm Thần&quot; của Lăng Sương. Tuy nhiên...</text>
-      <text>&quot;Mình có thể đánh lại sư phụ không?&quot;</text>
+      <motion chara="004" action="img_trans" img="苏湄-瞥视-别过-中景"/>
+      <dialog chara="004">&quot;Mình có thể đánh lại sư phụ không?&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-闭目-标准-中景"/>
       <text>Tô Mi không tài nào biết được. Cô im lặng, lòng không hề dao động. Gió thổi hiu hiu trước hiên nhà.</text>
+      <motion chara="004" action="img_trans" img="苏湄-平静-标准-中景"/>
       <text>Cô cất kiếm, bước về phía đỉnh núi Thiên Khung.</text>
+      <motion chara="004" action="img_trans" img="苏湄-微笑-别过-中景"/>
       <text>Trong suốt 20 năm qua, &quot;Vô Song Tiên Nữ&quot; đã cất giấu trong mình 3 bí mật.</text>
       <text>Bí mật thứ nhất cô đã kể cho Triều Vũ. Bí mật thứ hai sắp tới cũng không còn bí mật nữa. Còn khi bí mật thứ ba được hé lộ, mọi chuyện sẽ kết thúc.</text>
       <event action="callback" name="end"/>
     </scene>
-    <scene id="06" title="Mục 6">
+    <scene id="06" title="Lăng Sương &amp; La Sát">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
-      <text>La Sát: &quot;Tiền bối...&quot;</text>
-      <text>Lăng Sương: &quot;Ai là tiền bối của ngươi?&quot; - Lăng Sương trừng mắt nhìn gã tóc vàng ngoại quốc.</text>
-      <text>Lăng Sương: &quot;Không có tiền bối hậu bối gì hết. Ta và ngươi 8 gậy đánh không tới, chẳng liên can gì đến nhau. Chuyện vốn dĩ là giữa ngươi và đệ tử của ta, chẳng dính dáng gì đến ta hết.&quot;</text>
-      <text>Lăng Sương: &quot;Ta là Lăng Sương, và ta tới đây cũng không phải để tâm sự tán gẫu với ngươi. Cởi đồ ra.&quot;</text>
+      <motion chara="007" action="show" pos="left" img="凌霜-标准-标准-远景"/>
+      <motion chara="001" action="show" pos="right" img="奥托-伤笑-单空手-远景"/>
+      <dialog chara="001">&quot;Tiền bối...&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-厌烦-标准-远景"/>
+      <dialog chara="007">&quot;Ai là tiền bối của ngươi?&quot; - Lăng Sương trừng mắt nhìn gã tóc vàng ngoại quốc.</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-嫌弃-标准-远景"/>
+      <dialog chara="007">&quot;Không có tiền bối hậu bối gì hết. Ta và ngươi 8 gậy đánh không tới, chẳng liên can gì đến nhau. Chuyện vốn dĩ là giữa ngươi và đệ tử của ta, chẳng dính dáng gì đến ta hết.&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-注视-标准-远景"/>
+      <dialog chara="007">&quot;Ta là Lăng Sương, và ta tới đây cũng không phải để tâm sự tán gẫu với ngươi. Cởi đồ ra.&quot;</dialog>
+      <motion chara="001" action="img_trans" img="奥托-伤严肃-标准-远景"/>
       <text>La Sát sửng sốt.</text>
-      <text>La Sát: &quot;T-tại sao?&quot;</text>
-      <text>Lăng Sương: &quot;Để chữa thương cho ngươi chứ còn gì nữa? Đồ đệ ngu ngốc của ta bảo ta hãy truyền chân khí cho ngươi.</text>
-      <text>Con bé còn bảo ngươi có thể thu triển yêu pháp, phục hồi cánh tay đứt lìa của ngươi.&quot;</text>
-      <text>Lăng Sương: &quot;Chuyện hay ho như thế ta nghĩ ta phải tận mắt chứng kiến mới được. Nào, đến đây. Để ta xem bọn Tây phương các người có thể làm được những gì với chân khí.&quot;</text>
+      <dialog chara="001">&quot;T-tại sao?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-免了-标准-远景"/>
+      <dialog chara="007">&quot;Để chữa thương cho ngươi chứ còn gì nữa? Đồ đệ ngu ngốc của ta bảo ta hãy truyền chân khí cho ngươi. Con bé còn bảo ngươi có thể thu triển yêu pháp, phục hồi cánh tay đứt lìa của ngươi.&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-看戏-标准-远景"/>
+      <dialog chara="007">&quot;Chuyện hay ho như thế ta nghĩ ta phải tận mắt chứng kiến mới được. Nào, đến đây. Để ta xem bọn Tây phương các người có thể làm được những gì với chân khí.&quot;</dialog>
       <text>La Sát do dự một lúc rồi hồi đáp.</text>
-      <text>La Sát: &quot;Tôi không muốn làm cô thất vọng, nhưng đây cũng không phải yêu pháp cao siêu gì đâu. Có điều chỉ có tôi mới có thể sử dụng được.</text>
-      <text>La Sát: &quot;Rồi rồi, ta muốn xem thử cho vui thôi, được chưa? Giờ thì cởi ra!&quot;</text>
+      <motion chara="001" action="img_trans" img="奥托-伤严肃-单空手-远景"/>
+      <dialog chara="001">&quot;Tôi không muốn làm cô thất vọng, nhưng đây cũng không phải yêu pháp cao siêu gì đâu. Có điều chỉ có tôi mới có thể sử dụng được.</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-小恶魔-标准-远景"/>
+      <dialog chara="007">&quot;Rồi rồi, ta muốn xem thử cho vui thôi, được chưa? Giờ thì cởi ra!&quot;</dialog>
       <event action="callback" name="end"/>
     </scene>
-    <scene id="07" title="Mục 7">
+    <scene id="07" title="Xích Diên &amp; Tô My 1">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
+      <motion chara="000" action="show" pos="left" img="赤鸢-认真-垂手-中景"/>
       <text>Nàng thi triển kiếm tâm, triệu hồi chân khí xung quanh bảo vệ toàn bộ cơ thể mình, không dám khinh suất dù chỉ là một khoảnh khắc.</text>
       <text>Các chiêu thức của Vô Song đến rất bất ngờ và không thể phán đoán. Xích Diên truyền chân khí bảo vệ phổi - nơi hiểm yếu nhất. Với tính khí của Tô Mi, cô ta nhất định sẽ tấn công vào đây.</text>
       <text>Thắng thua sẽ được định đoạt trong một chiêu duy nhất.</text>
+      <motion chara="004" action="show" pos="right" img="苏湄-平静-标准-中景"/>
       <text>Nhưng Vô Song vẫn bất động.</text>
+      <motion chara="004" action="img_trans" img="苏湄-微笑-别过-中景"/>
       <text>Chỉ thẳng Âm Dương Kiếm xuống đất, Tô Mi ngẩng mặt lên ngắm nhìn bầu trời cao.</text>
       <text>Như rằng giữa trận chiến sinh tử này, cô ta phát hiện được một thứ rất thú vị khiến trận chiến này không còn quan trọng nữa.</text>
-      <text>&quot;Sư phụ.&quot; - Cô ta cất giọng gọi, khuôn mặt nở ra một nụ cười. Nhưng đôi mắt vẫn chăm chú nhìn lên trên.</text>
-      <text>&quot;Người lại luyện Kiếm Tâm rồi.&quot;</text>
-      <text>&quot;Sư phụ!&quot; - Lần này người gọi là ảo ảnh của Triều Vũ.</text>
-      <text>&quot;Sư phụ nhất định không được nghe lời ả ta. Tô Mi chỉ muốn đầu óc người rối loạn, đừng để ý đến những gì ả ta nói!&quot;</text>
-      <text>&quot;Đừng nói với con rằng người muốn trở thành lại Xích Diên của ngày xưa sao? Trở lại con đường cũ ấy? Lặp lại đúng kết cục ấy?&quot;</text>
+      <motion chara="004" action="img_trans" img="苏湄-甜笑-标准-中景"/>
+      <dialog chara="004">&quot;Sư phụ.&quot; - Cô ta cất giọng gọi, khuôn mặt nở ra một nụ cười. Nhưng đôi mắt vẫn chăm chú nhìn lên trên.</dialog>
+      <dialog chara="004">&quot;Người lại luyện Kiếm Tâm rồi.&quot;</dialog>
+      <motion chara="003" action="show" pos="center" img="朝雨-悲伤-标准-中景"/>
+      <dialog chara="003">&quot;Sư phụ!&quot; - Lần này người gọi là ảo ảnh của Triều Vũ.</dialog>
+      <motion chara="003" action="img_trans" img="朝雨-冷漠（F）-标准-中景"/>
+      <dialog chara="003">&quot;Sư phụ nhất định không được nghe lời ả ta. Tô Mi chỉ muốn đầu óc người rối loạn, đừng để ý đến những gì ả ta nói!&quot;</dialog>
+      <dialog chara="003">&quot;Đừng nói với con rằng người muốn trở thành lại Xích Diên của ngày xưa sao? Trở lại con đường cũ ấy? Lặp lại đúng kết cục ấy?&quot;</dialog>
+      <motion chara="003" action="hide"/>
+      <motion chara="000" action="img_trans" img="赤鸢-标准-垂手-中景"/>
       <text>Đây không phải là lần đầu Xích Diên nghe những lời này. Nàng thu kiếm lại nhưng vẫn giữ luồng chân khí bảo vệ mình.</text>
+      <motion chara="000" action="img_trans" img="赤鸢-悲伤-垂手-中景"/>
+      <motion chara="004" action="img_trans" img="苏湄-瞥视-别过-中景"/>
       <text>Trong túp lều tại Ức Kiếm Sơn Trang, khuôn mặt bệnh tật của Tố Y lại hiện lên, trắng bệch như tờ giấy. Thiếu nữ trong kí ức lại nở nụ cười yếu ớt như xưa... Tô Mi vẫn ngước lên bầu trời.</text>
       <text>Nơi mà cô ta đang nhìn, hình bóng bao con người xếp chồng lên nhau...</text>
-      <text>&quot;MẶC KỆ CON HỒ LY ẤY!&quot; - Ảo ánh của Triều Vũ hét to, đưa tâm trí Xích Diên trở về với thực tại.</text>
+      <motion chara="003" action="show" pos="center" img="朝雨-阴霾（F）-标准-中景"/>
+      <motion chara="000" action="img_trans" img="赤鸢-疑惑-垂手-中景"/>
+      <dialog chara="003">&quot;MẶC KỆ CON HỒ LY ẤY!&quot; - Ảo ánh của Triều Vũ hét to, đưa tâm trí Xích Diên trở về với thực tại.</dialog>
+      <motion chara="003" action="hide"/>
+      <motion chara="000" action="img_trans" img="赤鸢-认真-垂手-中景"/>
+      <motion chara="004" action="img_trans" img="苏湄-标准-标准-中景"/>
       <text>Tô Mi không nhìn trời nữa, xoay người về hướng Xích Diên.</text>
-      <text>&quot;Chân khí? Sư phụ muốn dùng nó để bảo vệ khỏi Vô Song của con ư?&quot;</text>
-      <text>&quot;Vô ích, từng ấy Chân khí đó không thể cản được Vô Song của con, cũng như cái Kiếm Tâm mới tập luyện lại của Sư Phụ.&quot;</text>
-      <text>&quot;Người nên dùng sức mạnh và kiếm kĩ để ép con không được dùng Vô Song... Giống như khi nãy, người chỉ cần lạnh lùng hơn một chút thì giờ con đã chầu Diêm Vương rồi.&quot;</text>
-      <text>&quot;Ta đến đây không phải để lấy mạng con.&quot;</text>
-      <text>&quot;Vậy sao?&quot; Tô Mi thở dài.</text>
-      <text>&quot;Người thay đổi rồi. Khi xưa người chẳng thèm đoái hoài đến việc con sống chết thế nào.&quot;</text>
-      <text>&quot;Nhưng sư phụ à, con người ai rồi cũng phải chết</text>
+      <dialog chara="004">&quot;Chân khí? Sư phụ muốn dùng nó để bảo vệ khỏi Vô Song của con ư?&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-自信-标准-中景"/>
+      <dialog chara="004">&quot;Vô ích, từng ấy Chân khí đó không thể cản được Vô Song của con, cũng như cái Kiếm Tâm mới tập luyện lại của Sư Phụ.&quot;</dialog>
+      <dialog chara="004">&quot;Người nên dùng sức mạnh và kiếm kĩ để ép con không được dùng Vô Song... Giống như khi nãy, người chỉ cần lạnh lùng hơn một chút thì giờ con đã chầu Diêm Vương rồi.&quot;</dialog>
+      <motion chara="000" action="img_trans" img="赤鸢-标准-垂手-中景"/>
+      <dialog chara="000">&quot;Ta đến đây không phải để lấy mạng con.&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-闭目-标准-中景"/>
+      <dialog chara="004">&quot;Vậy sao?&quot; Tô Mi thở dài.</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-微笑-别过-中景"/>
+      <dialog chara="004">&quot;Người thay đổi rồi. Khi xưa người chẳng thèm đoái hoài đến việc con sống chết thế nào.&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-忧郁-别过-中景"/>
+      <dialog chara="004">&quot;Nhưng sư phụ à, con người ai rồi cũng phải chết</dialog>
       <event action="callback" name="end"/>
     </scene>
-    <scene id="08" title="Mục 8">
+    <scene id="08" title="Lăng Sương &amp; Phi Mã 3">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
-      <text>Lăng Sương: &quot;Thôi thôi, muốn tin sao thì tùy. Mệt quá ta chẳng muốn tranh cãi với đệ nữa.&quot;</text>
-      <text>Lăng Sương: &quot;Cái gì? Thế giới này rộng lớn, sư phụ dùng Kiếm Thần được thì tên da trắng tóc vàng này cũng dùng được á?&quot;</text>
-      <text>Lăng Sương: &quot;Lục đệ ơi là lục đệ, giờ đệ đã thuộc giới cao thủ võ lâm, mở to đôi mắt mình ra xíu có được không?&quot;</text>
-      <text>Lăng Sương: &quot;Thất muội có thể diễn kịch, Tứ Tỷ hát rất hay. Tên tóc vàng này rốt cuộc chỉ tạo ra một thanh kiếm lửa thôi mà?&quot;</text>
-      <text>Lăng Sương: &quot;Hắn giỏi vậy sao đệ chỉ bị cháy nửa cái áo, sao đệ không bị thương?&quot;</text>
-      <text>Lăng Sương: &quot;Hắn giỏi vậy sao chỉ tự thiêu cháy cái mông trần truồng của hắn? Đừng có khen hắn nữa!&quot;</text>
+      <motion chara="007" action="show" pos="left" img="凌霜-免了-标准-远景"/>
+      <motion chara="008" action="show" pos="right" img="马非马-标准-标准-远景"/>
+      <dialog chara="007">&quot;Thôi thôi, muốn tin sao thì tùy. Mệt quá ta chẳng muốn tranh cãi với đệ nữa.&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-吃惊-标准-远景"/>
+      <dialog chara="007">&quot;Cái gì? Thế giới này rộng lớn, sư phụ dùng Kiếm Thần được thì tên da trắng tóc vàng này cũng dùng được á?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-嫌弃-标准-远景"/>
+      <dialog chara="007">&quot;Lục đệ ơi là lục đệ, giờ đệ đã thuộc giới cao thủ võ lâm, mở to đôi mắt mình ra xíu có được không?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-哼-标准-远景"/>
+      <dialog chara="007">&quot;Thất muội có thể diễn kịch, Tứ Tỷ hát rất hay. Tên tóc vàng này rốt cuộc chỉ tạo ra một thanh kiếm lửa thôi mà?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-看戏-标准-远景"/>
+      <motion chara="008" action="img_trans" img="马非马-微惊-标准-远景"/>
+      <dialog chara="007">&quot;Hắn giỏi vậy sao đệ chỉ bị cháy nửa cái áo, sao đệ không bị thương?&quot;</dialog>
+      <motion chara="007" action="img_trans" img="凌霜-厌烦-标准-远景"/>
+      <motion chara="008" action="img_trans" img="马非马-苦笑-标准-远景"/>
+      <dialog chara="007">&quot;Hắn giỏi vậy sao chỉ tự thiêu cháy cái mông trần truồng của hắn? Đừng có khen hắn nữa!&quot;</dialog>
       <event action="callback" name="end"/>
     </scene>
-    <scene id="09" title="Mục 9">
+    <scene id="09" title="Uyển Hề &amp; Quân Diên">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
+      <motion chara="005" action="show" pos="center" img="江婉兮-标准-幼年-远景"/>
       <text>Cô gái đang lững thững bước đi trong rừng, bỗng dưng nghe thấy tiếng gọi từ phía sau.</text>
-      <text>&quot;A Hề!&quot;</text>
+      <dialog chara="013">&quot;A Hề!&quot;</dialog>
       <text>Nàng dừng lại, ngoáy đầu lại nhìn và thấy một chàng trai đeo chiếc rương tre đang chạy đến. Nàng mỉm cười và đáp:</text>
-      <text>&quot;Quân Diên huynh.&quot;</text>
+      <dialog chara="005">&quot;Quân Diên huynh.&quot;</dialog>
       <text>Liễu Quân Diên - Thầy giáo của làng là người vừa gọi cô gái.</text>
-      <text>&quot;Đi về à?&quot;</text>
-      <text>&quot;Huynh đi đâu vậy? Cái này có nặng không?&quot;</text>
+      <dialog chara="013">&quot;Đi về à?&quot;</dialog>
+      <dialog chara="005">&quot;Huynh đi đâu vậy? Cái này có nặng không?&quot;</dialog>
       <text>Cô gái hỏi rồi đi ra phía sau, đưa tay cân thử chiếc rương.</text>
-      <text>&quot;Ui, nặng quá.&quot;</text>
-      <text>&quot;Huynh xuống thị trấn học, bên trong toàn là sách thôi.&quot;</text>
-      <text>&quot;Muội biết chút chữ nghĩa, nhưng vậy thì không đủ để đọc sách.&quot; - Cô gái lại cười.</text>
-      <text>&quot;Quân Diên huynh, nếu huynh không vội thì dạy chữ cho muội được không?&quot;</text>
-      <text>&quot;Tất nhiên là được. Mà tình hình A Như sao rồi?&quot;</text>
+      <dialog chara="005">&quot;Ui, nặng quá.&quot;</dialog>
+      <dialog chara="013">&quot;Huynh xuống thị trấn học, bên trong toàn là sách thôi.&quot;</dialog>
+      <dialog chara="005">&quot;Muội biết chút chữ nghĩa, nhưng vậy thì không đủ để đọc sách.&quot; - Cô gái lại cười.</dialog>
+      <dialog chara="005">&quot;Quân Diên huynh, nếu huynh không vội thì dạy chữ cho muội được không?&quot;</dialog>
+      <dialog chara="013">&quot;Tất nhiên là được. Mà tình hình A Như sao rồi?&quot;</dialog>
       <text>Nghe thấy tên em mình, cô gái trừng mắt lên nhưng chàng trai kia không để ý.</text>
-      <text>&quot;Đã tốt hơn rất nhiều, đa tạ Quân huynh đã lo lắng.&quot;</text>
-      <text>&quot;Huynh đã nói với Cao đại phu. Nếu nghe thấy tin tức gì thì huynh sẽ báo lại cho muội ngay!&quot;</text>
-      <text>&quot;Thiên hạ rộng lớn, có rất nhiều người tài giỏi. Chắn chắn sẽ có một vị đại phu nào đó có thể chữa được căn bệnh kì lạ này.&quot;</text>
+      <dialog chara="005">&quot;Đã tốt hơn rất nhiều, đa tạ Quân huynh đã lo lắng.&quot;</dialog>
+      <dialog chara="013">&quot;Huynh đã nói với Cao đại phu. Nếu nghe thấy tin tức gì thì huynh sẽ báo lại cho muội ngay!&quot;</dialog>
+      <dialog chara="013">&quot;Thiên hạ rộng lớn, có rất nhiều người tài giỏi. Chắn chắn sẽ có một vị đại phu nào đó có thể chữa được căn bệnh kì lạ này.&quot;</dialog>
       <text>Chàng trai cao hứng, tiếp tục kể lể.</text>
-      <text>&quot;Nhưng đừng lo, dù có đi khắp thiên hạ, huynh cũng sẽ tìm được đại phu có thể chữa cho A Như.&quot;</text>
-      <text>&quot;Cảm ơn huynh&quot; - Cô gái lí nhí đáp.</text>
-      <text>&quot;Muội sẽ đợi tin tốt từ huynh vậy.&quot;</text>
-      <text>&quot;Huynh sẽ đến, đừng lo!&quot;</text>
-      <text>&quot;Và đừng quên dạy đọc chữ cho muội nữa!&quot; - Người phụ nữ vẫy tay, tiễn chàng trai kia đi.</text>
+      <dialog chara="013">&quot;Nhưng đừng lo, dù có đi khắp thiên hạ, huynh cũng sẽ tìm được đại phu có thể chữa cho A Như.&quot;</dialog>
+      <dialog chara="005">&quot;Cảm ơn huynh&quot; - Cô gái lí nhí đáp.</dialog>
+      <dialog chara="005">&quot;Muội sẽ đợi tin tốt từ huynh vậy.&quot;</dialog>
+      <dialog chara="013">&quot;Huynh sẽ đến, đừng lo!&quot;</dialog>
+      <dialog chara="005">&quot;Và đừng quên dạy đọc chữ cho muội nữa!&quot; - Người phụ nữ vẫy tay, tiễn chàng trai kia đi.</dialog>
       <text>Nàng đi qua những cánh đồng, ngang qua những hàng rào trúc, vượt qua những khu chợ.</text>
       <text>Rồi nàng đi sâu vào trong núi, ngồi xuống bên dòng suối rửa mặt. Gió lạnh lùa vào khe áo, nàng cười một tiếng, xong rồi lại thở dài.</text>
       <text>Nàng về lại túp lều, đẩy cánh cửa tranh ra và đặt gói đồ xuống, vươn tay thắp lên một ngọn nến.</text>
       <text>Ánh nến tỏa ánh sáng khắp phòng, một đôi mắt đỏ rực mở ra, lập lòe sau ánh lửa.</text>
       <text>Một giọng nói phát ra từ hướng đôi mắt kia:</text>
-      <text>&quot;Tỉ... Tỉ về rồi.&quot;</text>
+      <dialog chara="099">&quot;Tỉ... Tỉ về rồi.&quot;</dialog>
       <text>Giang Uyển Hề nhìn Giang Uyển Như - người có mái tóc bạc phơ, nhưng không trả lời.</text>
       <event action="callback" name="end"/>
     </scene>
-    <scene id="10" title="Mục 10">
+    <scene id="10" title="Tô My &amp; Ngạn Khanh">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
+      <motion chara="004" action="show" pos="left" img="苏湄-笑容-幼年-远景"/>
+      <motion chara="011" action="show" pos="right" img="马彦卿-标准-幼年-远景"/>
       <text>Mã Ngạn Khanh quay đầu lại thì thấy Tô Mi đang đến, vui vẻ cười nói. Cậu cất tiếng gọi, miệng cười tươi tắn:</text>
-      <text>&quot;Nhị tỉ!&quot;</text>
-      <text>&quot;Xin chào.&quot;</text>
+      <dialog chara="011">&quot;Nhị tỉ!&quot;</dialog>
+      <dialog chara="004">&quot;Xin chào.&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-凝视-幼年-远景"/>
       <text>Tô Mi tiến lại gần Ngạn Khanh, tuy nhiên đôi mắt của cô vẫn chăm chú dõi theo hướng mà Triều Vũ vừa đi khỏi.</text>
-      <text>&quot;Đệ vừa bảo... Là muốn trở thành một đại hiệp ư?&quot;</text>
+      <dialog chara="004">&quot;Đệ vừa bảo... Là muốn trở thành một đại hiệp ư?&quot;</dialog>
       <text>Ngạn Khanh gật đầu lia lịa, nhún nhảy nói:</text>
-      <text>&quot;Đệ muốn lớn lên sẽ làm một đại hiệp! Bay trên mái nhà này, nhảy lên tường này! Đệ muốn lấy thanh kiếm màu vàng của Ngũ Tỉ, đệ muốn rút kiếm bảo vệ kẻ yếu!&quot;</text>
-      <text>&quot;Không được đâu.&quot;</text>
-      <text>&quot; Tại sao?&quot; - Ngạn Khanh nghe vậy thì chưng hửng, nhưng khi thấy Tô Mi đang cười, cậu cũng bất giác cười theo.</text>
-      <text>&quot;Tại sao vậy, Nhị Tỉ? Tại sao đệ lại không làm đại hiệp được?&quot;</text>
+      <dialog chara="011">&quot;Đệ muốn lớn lên sẽ làm một đại hiệp! Bay trên mái nhà này, nhảy lên tường này! Đệ muốn lấy thanh kiếm màu vàng của Ngũ Tỉ, đệ muốn rút kiếm bảo vệ kẻ yếu!&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-眨眼-幼年-远景"/>
+      <dialog chara="004">&quot;Không được đâu.&quot;</dialog>
+      <dialog chara="011">&quot; Tại sao?&quot; - Ngạn Khanh nghe vậy thì chưng hửng, nhưng khi thấy Tô Mi đang cười, cậu cũng bất giác cười theo.</dialog>
+      <dialog chara="011">&quot;Tại sao vậy, Nhị Tỉ? Tại sao đệ lại không làm đại hiệp được?&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-笑容-幼年-远景"/>
       <text>Tô Mi lắc đầu.</text>
-      <text>&quot;Đệ không làm đại hiệp được đâu.&quot;</text>
-      <text>&quot;Nhưng võ công của đệ rất cao cường!&quot;</text>
-      <text>&quot;Đệ có thể giỏi võ công, nhưng đệ không thể trở thành đại hiệp được.&quot;</text>
-      <text>&quot;Đệ có thể giúp đỡ rất nhiều người bằng võ thuật của đệ!&quot;</text>
-      <text>&quot;Đệ có thể cứu rất nhiều người, nhưng đệ vẫn không thể trở thành đại hiệp.&quot;</text>
+      <dialog chara="004">&quot;Đệ không làm đại hiệp được đâu.&quot;</dialog>
+      <dialog chara="011">&quot;Nhưng võ công của đệ rất cao cường!&quot;</dialog>
+      <dialog chara="004">&quot;Đệ có thể giỏi võ công, nhưng đệ không thể trở thành đại hiệp được.&quot;</dialog>
+      <dialog chara="011">&quot;Đệ có thể giúp đỡ rất nhiều người bằng võ thuật của đệ!&quot;</dialog>
+      <dialog chara="004">&quot;Đệ có thể cứu rất nhiều người, nhưng đệ vẫn không thể trở thành đại hiệp.&quot;</dialog>
       <text>Mã Ngạn Khanh không hiểu nổi, nhưng thấy Nhị Tỉ cười như vậy, cậu cho rằng Tỉ tỉ của mình chỉ đang đùa thôi.</text>
       <text>Cậu bé chẳng thể nào tức giận, chỉ biết vừa cười vừa tiếp tục hỏi.</text>
-      <text>&quot;Tại sao?&quot;</text>
+      <dialog chara="011">&quot;Tại sao?&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-凝视-幼年-远景"/>
       <text>Tô Mi vẫn nhìn chằm chằm vào hướng Triều Vũ đang rời đi, trả lời:</text>
-      <text>&quot;Vì đệ không có sự tự do đó.&quot;</text>
-      <text>&quot;Đệ không có?&quot;</text>
-      <text>&quot;Đúng.&quot;</text>
+      <dialog chara="004">&quot;Vì đệ không có sự tự do đó.&quot;</dialog>
+      <dialog chara="011">&quot;Đệ không có?&quot;</dialog>
+      <dialog chara="004">&quot;Đúng.&quot;</dialog>
       <text>Nói xong, cuối cùng Tô Mi cũng quay lại, nhìn và nói chuyện với Ngạn Khanh.</text>
-      <text>&quot;Tương lai của đệ đã được định đoạt, đệ hiểu không? Dù đệ có làm gì đi chăng nữa thì nó vẫn không thể thay đổi được. Bảy tỉ muội chúng ta chẳng có lựa chọn nào cho tương lai cả.&quot;</text>
-      <text>&quot;Vậy nên đệ không thể là một đại hiệp?&quot;</text>
-      <text>&quot;Đúng, vì đệ không có sự tự do đó.&quot;</text>
-      <text>&quot;Tại sao?&quot;</text>
+      <dialog chara="004">&quot;Tương lai của đệ đã được định đoạt, đệ hiểu không? Dù đệ có làm gì đi chăng nữa thì nó vẫn không thể thay đổi được. Bảy tỉ muội chúng ta chẳng có lựa chọn nào cho tương lai cả.&quot;</dialog>
+      <dialog chara="011">&quot;Vậy nên đệ không thể là một đại hiệp?&quot;</dialog>
+      <dialog chara="004">&quot;Đúng, vì đệ không có sự tự do đó.&quot;</dialog>
+      <dialog chara="011">&quot;Tại sao?&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-笑容-幼年-远景"/>
       <text>Mã Ngạn Khanh vẫn không hiểu, còn Tô Mi vẫn cười.</text>
       <event action="callback" name="end"/>
     </scene>
-    <scene id="11" title="Mục 11">
+    <scene id="11" title="Xích Diên &amp; Tô My 2">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
+      <motion chara="000" action="show" pos="left" img="赤鸢-标准-垂手-中景"/>
+      <motion chara="004" action="show" pos="right" img="苏湄-平静-标准-中景"/>
       <text>Xích Diên không hề kinh ngạc, trái lại trong thâm tâm lại vô cùng hài lòng. Nói gì thì nói, đây cũng là đệ tử do chính tay cô chỉ dạy, tài năng như thế này không hề lạ.</text>
       <text>Phải, cô từng đặt rất nhiều kì vọng vào cô ấy.</text>
-      <text>&quot;Không tệ&quot; - Xích Diên nói, không chút che giấu sự tán thưởng.</text>
-      <text>&quot;Thái Hư Thần Kiếm, ngươi lĩnh hội được từ khi nào?&quot;</text>
-      <text>- &quot;Đêm trăng tròn, mười bảy năm trước&quot;</text>
-      <text>&quot;Ừm, với tài năng của ngươi thì vậy là hợp lí&quot;</text>
-      <text>- &quot;Đệ tử luôn ghi nhớ lời sư phụ dạy, chưa từng dám lười biếng tập luyện&quot;</text>
-      <text>&quot;Không cần khách khí. Giữa hai ta, đừng nhắc đến hai chữ sư đồ nữa&quot;.</text>
+      <dialog chara="000">&quot;Không tệ&quot; - Xích Diên nói, không chút che giấu sự tán thưởng.</dialog>
+      <motion chara="000" action="img_trans" img="赤鸢-认真-垂手-中景"/>
+      <dialog chara="000">&quot;Thái Hư Thần Kiếm, ngươi lĩnh hội được từ khi nào?&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-甜笑-标准-中景"/>
+      <dialog chara="004">- &quot;Đêm trăng tròn, mười bảy năm trước&quot;</dialog>
+      <motion chara="000" action="img_trans" img="赤鸢-标准-垂手-中景"/>
+      <dialog chara="000">&quot;Ừm, với tài năng của ngươi thì vậy là hợp lí&quot;</dialog>
+      <dialog chara="004">- &quot;Đệ tử luôn ghi nhớ lời sư phụ dạy, chưa từng dám lười biếng tập luyện&quot;</dialog>
+      <motion chara="000" action="img_trans" img="赤鸢-闭目（标准）-垂手-中景"/>
+      <dialog chara="000">&quot;Không cần khách khí. Giữa hai ta, đừng nhắc đến hai chữ sư đồ nữa&quot;.</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-闭目-标准-中景"/>
       <text>Tô Mi thu lại nụ cười vừa chớm nở, cúi đầu im lặng.</text>
-      <text>&quot;Nếu đã lĩnh hội được Kiếm Thần, tại sao lại giấu đến tận bây giờ? Ngoài ngươi và Lăng Sương, ta e là khó có người thứ 3 có thể đạt đến cảnh giới này&quot;.</text>
-      <text>-- &quot;Hừ, giấu con át chủ bài đến tận lúc này... Tất nhiên là để đối phó với người rồi, thưa sư phụ&quot; - Ảo ảnh của Lâm Triều Vũ buông lời mỉa mai.</text>
-      <text>- &quot; Giấu? Con không nghĩ vậy. Lăng Sương không ở đây, không ai có thể ép con sử dụng Kiếm Thần cả.&quot;</text>
+      <motion chara="000" action="img_trans" img="赤鸢-疑惑-垂手-中景"/>
+      <dialog chara="000">&quot;Nếu đã lĩnh hội được Kiếm Thần, tại sao lại giấu đến tận bây giờ? Ngoài ngươi và Lăng Sương, ta e là khó có người thứ 3 có thể đạt đến cảnh giới này&quot;.</dialog>
+      <motion chara="003" action="show" pos="center" img="朝雨-冷漠（F）-标准-中景"/>
+      <dialog chara="003">-- &quot;Hừ, giấu con át chủ bài đến tận lúc này... Tất nhiên là để đối phó với người rồi, thưa sư phụ&quot; - Ảo ảnh của Lâm Triều Vũ buông lời mỉa mai.</dialog>
+      <motion chara="003" action="hide"/>
+      <motion chara="004" action="img_trans" img="苏湄-微笑-别过-中景"/>
+      <dialog chara="004">- &quot; Giấu? Con không nghĩ vậy. Lăng Sương không ở đây, không ai có thể ép con sử dụng Kiếm Thần cả.&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-标准-标准-中景"/>
       <text>Chuyện lĩnh hội được Kiếm Thần, đối với Tô Mi mà nói thì là lẽ dĩ nhiên, không có gì bất ngờ. Tuy nhiên, một khi Kiếm Thần đã được rút ra, bí mật về Kiếm Tâm không thể giấu được nữa.</text>
-      <text>&quot;Ngươi khi còn nhỏ đã lanh lợi khôn khéo, đến nay tâm tư lại càng sâu kín hơn nhiều lần.&quot;</text>
-      <text>&quot;Ta không thích, nhưng giữa ta và ngươi đã không còn nghĩa sư đồ, ta cũng không nên nhiều lời.&quot;</text>
+      <motion chara="000" action="img_trans" img="赤鸢-认真-垂手-中景"/>
+      <dialog chara="000">&quot;Ngươi khi còn nhỏ đã lanh lợi khôn khéo, đến nay tâm tư lại càng sâu kín hơn nhiều lần.&quot;</dialog>
+      <dialog chara="000">&quot;Ta không thích, nhưng giữa ta và ngươi đã không còn nghĩa sư đồ, ta cũng không nên nhiều lời.&quot;</dialog>
       <text>Giọng Xích Diên nhẹ nhàng.</text>
-      <text>&quot; Nhưng, ngươi phạm tội sát sư, làm trái lại đạo trời. Kiếm Tâm của ngươi không những không tan nát, lại còn lĩnh hội được Kiếm Thần.&quot;</text>
-      <text>&quot; Cớ là sao?&quot;</text>
+      <dialog chara="000">&quot; Nhưng, ngươi phạm tội sát sư, làm trái lại đạo trời. Kiếm Tâm của ngươi không những không tan nát, lại còn lĩnh hội được Kiếm Thần.&quot;</dialog>
+      <dialog chara="000">&quot; Cớ là sao?&quot;</dialog>
+      <motion chara="004" action="img_trans" img="苏湄-平静-标准-中景"/>
       <text>Tô Mi ngẩng lên, nhìn thẳng về phía Xích Diên.</text>
       <text>Trong đôi mắt đen sâu thẳm không chút tì vết ấy, Xích Diên thấy Kiếm Tâm thật sự, vốn chỉ những con người có tâm tư thuần khiết nhất mới có thể đạt tới cảnh giới này.</text>
       <text>Vậy mà nó lại đang ở trong người của kẻ nghịch đồ phản sư diệt tổ, đi trái với luân thường đạo lí kia.</text>
-      <text>- &quot; Bởi vì, đệ tử đã biết được cách duy nhất để phá vỡ Kiếm Tâm.... Thế nên, Kiếm Tâm của đệ tử sẽ không bao giờ bị phá vỡ&quot;</text>
+      <motion chara="004" action="img_trans" img="苏湄-自信-标准-中景"/>
+      <dialog chara="004">- &quot; Bởi vì, đệ tử đã biết được cách duy nhất để phá vỡ Kiếm Tâm.... Thế nên, Kiếm Tâm của đệ tử sẽ không bao giờ bị phá vỡ&quot;</dialog>
       <event action="callback" name="end"/>
     </scene>
   </scripts>
