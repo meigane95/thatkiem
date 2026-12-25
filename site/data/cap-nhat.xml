@@ -1,20 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <data>
   <scripts>
-    <scene id="01" title="Mục 1">
+    <scene id="01" title="Triều Vũ">
       <bgm id="游江湖"/>
       <bg img="太虚山"/>
+      <motion chara="003" action="show" pos="center" img="林朝雨-惊讶-标准-中景"/>
       <text>Trong một khoảnh khắc ngắn ngủi, Lâm Triều Vũ tưởng mình đã nghe nhầm - nhưng thực tế lại không phải vậy.</text>
+      <motion chara="003" action="img_trans" img="林朝雨-惊恐-标准-中景"/>
       <text>Thanh gươm [Khánh Trần Liễu] tuột khỏi tay, nhưng Triều Vũ không có vẻ muốn tiếp tục cầm lấy nó.</text>
       <text>Lưỡi kiếm sắc lạnh như băng, cắt qua hai ngón tay cô nhưng bản thân Triều Vũ có vẻ như không để ý đến.</text>
       <text>Thanh gươm nổi tiếng của sư phụ rơi xuống đất, âm thanh từ nó vang vọng vào tai của Triều Vũ.</text>
+      <motion chara="003" action="img_trans" img="林朝雨-微笑-标准-中景"/>
       <text>Thâm tâm cô nở một nụ cười vô cớ, giống như bản thân đã thoát khỏi mọi sự trói buộc của trần thế, như vừa nếm được hương vị của ảo ảnh tự do...</text>
+      <motion chara="003" action="img_trans" img="林朝雨-怅然-标准-中景"/>
       <text>Tuy nhiên cảm giác ấy đến rồi đi rất nhanh.... sau đó chỉ có nỗi đau là còn đọng lại.</text>
       <text>Lâm Triều Vũ nhìn xuống, xuyên qua thanh gươm [Khánh Trần Liễu]. cô chỉ thấy một làn sương khói mơ hồ.</text>
       <text>Sư phụ, môn phái, gia đình, người thân, những lá thư tình, danh tiếng, võ công, thanh thế trong giang hồ...</text>
       <text>Tất cả những thứ Triều Vũ từng muốn &quot;thuộc về mình&quot; hoá ra chỉ là những ảo mộng bọt nước. Là nỗi ám ảnh dối trá cứ dai dẳng bám lấy cô suốt 20 năm qua.</text>
-      <text>&quot;Sư phụ, những thứ con giữ cho người...&quot; - Lâm Triều Vũ nói.</text>
-      <text>&quot;Giờ con xin được trả lại cho người.</text>
+      <motion chara="003" action="img_trans" img="林朝雨-怅然-标准-近景"/>
+      <dialog chara="003">&quot;Sư phụ, những thứ con giữ cho người...&quot; - Lâm Triều Vũ nói.</dialog>
+      <dialog chara="003">&quot;Giờ con xin được trả lại cho người.</dialog>
+      <motion chara="003" action="hide"/>
       <text>
         <p>---------------------------------------</p>
         <p>Theo mình đoán, đây là chuyện xảy ra trên núi Thái Hư sau khi Hua đã hồi sinh và đến tìm Lâm Triều Vũ.</p>
