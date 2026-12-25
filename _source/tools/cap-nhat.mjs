@@ -3,7 +3,7 @@
 // Mỗi file: dòng "Tên: ...", dòng "Giới thiệu: ...", dòng trống, rồi nội dung.
 // Mỗi đoạn (cách nhau bằng dòng trống) là một lần bấm; xuống dòng trong đoạn được giữ nguyên.
 // Lệnh hình ảnh, mỗi lệnh là một đoạn riêng (mã nhân vật 003 = Lâm Triều Vũ..., tên ảnh lấy trong resources.xml):
-//   @hình 003 林朝雨-惊讶-标准-中景   hiện nhân vật, hoặc đổi biểu cảm nếu đang hiện
+//   @hình 003 林朝雨-惊讶-标准-中景   hiện nhân vật, hoặc đổi biểu cảm nếu đang hiện; thêm left / right / center để chọn chỗ đứng
 //   @ẩn 003                          ẩn nhân vật
 //   @nói 003                         đoạn ngay sau là lời thoại, có bảng tên
 import fs from 'node:fs';
@@ -55,13 +55,13 @@ const body = (t) => {
   const shown = new Set(); let who = '';
   return t.paras.map((p) => {
     if (!p.startsWith('@')) { const x = text(p, who); who = ''; return x; }
-    const [cmd, id, img] = p.split(/\s+/);
+    const [cmd, id, img, pos = 'center'] = p.split(/\s+/);
     if (cmd === '@nói' && id) { who = id; return ''; }
     if (cmd === '@ẩn' && id) { shown.delete(id); return `      <motion chara="${id}" action="hide"/>`; }
     if (cmd === '@hình' && img) {
       if (!RES.includes(`id="${img}"`)) throw new Error(`${t.scene}: không có ảnh ${img}`);
       const first = !shown.has(id); shown.add(id);
-      return first ? `      <motion chara="${id}" action="show" pos="center" img="${img}"/>` : `      <motion chara="${id}" action="img_trans" img="${img}"/>`;
+      return first ? `      <motion chara="${id}" action="show" pos="${pos}" img="${img}"/>` : `      <motion chara="${id}" action="img_trans" img="${img}"/>`;
     }
     throw new Error(`${t.scene}: lệnh sai: ${p}`);
   }).filter(Boolean).join('\n');
