@@ -13,7 +13,8 @@ const CJK = /[\u4e00-\u9fff]/;
 fs.mkdirSync(ORIG, { recursive: true });
 
 const index = JSON.parse(fs.readFileSync(path.join(SITE, 'data', 'index.json'), 'utf8')).data;
-const chapters = index.chapters.map((c) => {
+// chapter 201 (Cập Nhật Từ Tác Giả) is built by cap-nhat.mjs, not translated
+const chapters = index.chapters.filter((c) => c.id !== '201').map((c) => {
   const live = path.join(SITE, c.xml_url);
   const orig = path.join(ORIG, path.basename(c.xml_url));
   if (!fs.existsSync(orig)) fs.copyFileSync(live, orig); // first run: keep the Chinese original

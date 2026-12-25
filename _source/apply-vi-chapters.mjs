@@ -8,6 +8,7 @@ const d = index.data;
 const missing = [];
 d.name = vi.novel_name;
 for (const c of d.chapters) {
+  if (c.id === '201') continue; // built by tools/cap-nhat.mjs
   const t = vi.chapters[c.id];
   if (t) Object.assign(c, t); else missing.push('chapter ' + c.id);
   for (const p of c.parts) {
