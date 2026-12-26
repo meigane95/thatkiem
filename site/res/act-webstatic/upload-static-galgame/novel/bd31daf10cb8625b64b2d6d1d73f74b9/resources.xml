@@ -851,6 +851,13 @@
     <etc type="etc" src="res/uploadstatic/contentweb/20191104/2019110416402633412.png" id="飞燕归巢" group="第一章_战斗"></etc>
     <cg src="res/act-webstatic/upload-static-galgame/2026/08/20/47398198abc33af34630e5b69780b5e9_2838580224088231011.jpg" id="第三折_飞镖" group="021" v="true"></cg>
     <cg src="res/act-webstatic/upload-static-galgame/2026/08/20/f113ac8198d67734585833f9b6936088_7655946366708884573.jpg" id="第三折_战斗" group="022" v="true"></cg>
+    <cg src="images/vi/thu-vien/1.jpg" id="ThuVien_1" group="103" v="true"></cg>
+    <cg src="images/vi/thu-vien/2.jpg" id="ThuVien_2" group="104" v="true"></cg>
+    <cg src="images/vi/thu-vien/3.jpg" id="ThuVien_3" group="105" v="true"></cg>
+    <cg src="images/vi/thu-vien/4.jpg" id="ThuVien_4" group="106" v="true"></cg>
+    <cg src="images/vi/thu-vien/6.jpg" id="ThuVien_6" group="107" v="true"></cg>
+    <cg src="images/vi/thu-vien/7.jpg" id="ThuVien_7" group="108" v="true"></cg>
+    <cg src="images/vi/thu-vien/8.jpg" id="ThuVien_8" group="109" v="true"></cg>
   </resource>
   <characters>
     <c id="-1" name=" " color="#FAFAD2" font="Be Vietnam Pro, Microsoft YaHei, Arial, sans-serif"></c>
